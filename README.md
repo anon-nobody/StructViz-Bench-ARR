@@ -238,3 +238,20 @@ with / without the column means). The v1 renderers are byte-identical
   (30 corrected renderings re-judged by the same two raters; 22 repeat v1 items). Each holds the
   items, images, returned sheets (notes withheld until de-anonymisation), a recomputation of every
   disputed key (`analysis/`), and the aggregation scripts; the harness recomputes the appendix counts.
+
+## Additional analyses
+
+- **Precomputation intervention** (`scripts/r4/`, `scripts/analysis/r4_analysis.py` →
+  `r4_results.json`, `r4_table.py`). 600 questions are posed as text, as the same text rendered
+  into an image, and as the native visualization. Each is posed with the data only (P0), with a
+  task-specific intermediate result added (P1), or with an irrelevant quantity of the same length
+  added (C). `r4_build.py` builds the items and images, and `r4_run.py` / `r4_launch.sh` run the
+  open models. Rebuilding needs the ETT data (`scripts/data/rebuild_ett.py`), because some series
+  items are ETT-derived.
+- **Plug-in observer on truncated tables** (`scripts/analysis/plugin_observer.py`). Applies each
+  template's answer function to the rows a truncated table image shows.
+- **Object-disjoint, three-seed LoRA** (`scripts/mitigation/build_object_split.py`,
+  `run_r3_gpu.sh`, `objsplit_analysis.py` → `objsplit_results.json`, per-run records in
+  `r3_objsplit/`). Predictions on ETT-derived questions are withheld in the released records.
+- **Selection-corrected gaps, gap decomposition, sensitivity, ties, latency**
+  (`scripts/analysis/review_acl_r3_stats.py`, `review_acl_r3_tta.py`).

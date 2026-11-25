@@ -26,6 +26,15 @@ def main() -> None:
     for name in ("pairs_all_train.jsonl", "pairs_all_eval.jsonl"):
         with open(os.path.join(HERE, name)) as fh:
             rows += [json.loads(line) for line in fh]
+    # Drop formats whose rendered image is an empty file (one default-suite render failed:
+    # timeseries_000038::difficulty=2-hop text_only); keep questions with >= 2 formats.
+    dropped = 0
+    for r in rows:
+        ok = {f: p for f, p in r["images"].items() if os.path.getsize(p) > 0}
+        dropped += len(r["images"]) - len(ok)
+        r["images"] = ok
+    rows = [r for r in rows if len(r["images"]) >= 2]
+    print(f"dropped {dropped} empty images")
     objs = defaultdict(set)
     for r in rows:
         d, m = q2d[r["question_id"]]

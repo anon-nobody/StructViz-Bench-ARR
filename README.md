@@ -248,6 +248,11 @@ with / without the column means). The v1 renderers are byte-identical
   added (C). `r4_build.py` builds the items and images, and `r4_run.py` / `r4_launch.sh` run the
   open models. Rebuilding needs the ETT data (`scripts/data/rebuild_ett.py`), because some series
   items are ETT-derived.
+- **Panel test and three more models** (`scripts/r5/`, `scripts/analysis/r5_analysis.py` →
+  `r5_results.json`, `r5_tables.py`). This extends the precomputation experiment with two parts.
+  Hybrid conditions keep the data image but move the intermediate into the prompt, and a
+  read-out question asks for one printed panel entry. The experiment also runs on
+  Qwen2.5-VL-32B, InternVL2-8B and LLaVA-OneVision-Qwen2-7B (`llava_ov.py` wraps the last one).
 - **Plug-in observer on truncated tables** (`scripts/analysis/plugin_observer.py`). Applies each
   template's answer function to the rows a truncated table image shows.
 - **Object-disjoint, three-seed LoRA** (`scripts/mitigation/build_object_split.py`,

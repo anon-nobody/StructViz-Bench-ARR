@@ -253,6 +253,11 @@ with / without the column means). The v1 renderers are byte-identical
   Hybrid conditions keep the data image but move the intermediate into the prompt, and a
   read-out question asks for one printed panel entry. The experiment also runs on
   Qwen2.5-VL-32B, InternVL2-8B and LLaVA-OneVision-Qwen2-7B (`llava_ov.py` wraps the last one).
+- **ChartQA line charts** (`scripts/r7/`, `scripts/analysis/r7_analysis.py` → `r7_results.json`).
+  This uses the human-written ChartQA test questions about line charts whose source table parses.
+  Each table is re-rendered with the expressive time-series renderers. ChartQA is GPL-3.0, so only
+  the scripts and aggregate results are released; `r7_build.py` rebuilds the items from a local
+  ChartQA copy.
 - **Plug-in observer on truncated tables** (`scripts/analysis/plugin_observer.py`). Applies each
   template's answer function to the rows a truncated table image shows.
 - **Object-disjoint, three-seed LoRA** (`scripts/mitigation/build_object_split.py`,

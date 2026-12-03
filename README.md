@@ -212,12 +212,18 @@ Les Misérables, Florentine Families), not ETT data, and ship in full.
 The audit in the paper found that many v1 renderings do not encode the queried answer
 (bar charts draw column means only, scatter plots two columns, table/text views the first
 12/14 rows, graph drawings label nodes only below 30 nodes). `scripts/render_suite.py --suite v2`
-re-renders every item so that this "absent" share drops to 21% / 36% / 0% (tables / series /
-graphs; GAF and recurrence plots are kept as deliberately lossy transforms), and
+re-renders every item so that this "absent" share drops to 18% / 42% / 0% (tables / series /
+graphs, strict audit; GAF and recurrence plots are kept as deliberately lossy transforms), and
 `--suite assist` renders the 255 mean-comparison questions in a 2x2 (table / row-level bars,
 with / without the column means). The v1 renderers are byte-identical
 (`scripts/analysis/check_v1_unchanged.py`).
 
+- Renderer size limits: `scripts/analysis/render_sweep.py` re-runs the v1 audit with every
+  size limit (rows, listing lines, labelled nodes) scaled by a common factor and writes
+  `render_sweep.json` (no inference; needs the rebuilt ETT items; `fig_render_sweep.py` draws
+  the curve). Halving to doubling
+  the limits gives 65.5-44.7% absent for tables, 51.5-49.8% for series and 53.1-28.8% for graphs;
+  with no size limit, 42.1% / 35.5% / 0% remain.
 - Manifests with image sha256 and sizes: `benchmark/render_v2/manifest.jsonl`,
   `benchmark/render_assist/manifest.jsonl` (images regenerate deterministically; 1.6 GB, not shipped).
 - Evaluation: `scripts/eval_local_suite.py` (Qwen2.5-VL-7B, revision cc594898, greedy, raw

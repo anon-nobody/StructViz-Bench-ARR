@@ -262,6 +262,8 @@ with / without the column means). The v1 renderers are byte-identical
   Recomputes the precomputation interaction per cell on the log-odds scale and as the change in
   retention (the share of text-correct questions that the image channel also answers), with
   object-cluster bootstrap intervals.
+  `null_model.py` → `null_model.json` compares each cell's interaction with the interaction a
+  reader with fixed per-level reading rates would show, `(r0 - w0 - 1) * (A1 - A0)`.
 - **ChartQA line charts** (`scripts/r7/`, `scripts/analysis/r7_analysis.py` → `r7_results.json`).
   This uses the human-written ChartQA test questions about line charts whose source table parses.
   Each table is re-rendered with the expressive time-series renderers. ChartQA is GPL-3.0, so only

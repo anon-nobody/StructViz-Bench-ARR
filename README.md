@@ -255,9 +255,9 @@ with / without the column means). The v1 renderers are byte-identical
   Qwen2.5-VL-32B, InternVL2-8B and LLaVA-OneVision-Qwen2-7B (`llava_ov.py` wraps the last one).
 - **Scale within Qwen2.5-VL** (`scripts/r6/`, `scripts/analysis/r6_analysis.py` → `r6_results.json`).
   This runs the precomputation experiment and the panel test on Qwen2.5-VL-3B and on
-  Qwen2.5-VL-72B with 4-bit AWQ weights. For 72B the precomputation conditions are complete; the
-  hybrid and read-out conditions were still running at this release, and `r6_results.json` marks
-  them with `partA_complete`.
+  Qwen2.5-VL-72B with 4-bit AWQ weights. Every condition is complete for both models
+  (`partA_complete` and `partB_complete` in `r6_results.json`).
+  `compute_r456.py` → `compute_r456.json` sums the logged per-query model time of these runs.
 - **Scale of measurement** (`scripts/analysis/scale_robustness.py` → `scale_robustness.json`).
   Recomputes the precomputation interaction per cell on the log-odds scale and as the change in
   retention (the share of text-correct questions that the image channel also answers), with

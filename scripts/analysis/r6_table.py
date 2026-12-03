@@ -21,11 +21,14 @@ def rows():
         v = sc.get(k)
         if not v or not v.get("partB_complete"):
             continue
-        i, h = v["interaction_mean6"], v["H_mean6"]
-        ro = v["readout_image_range"]
+        i = v["interaction_mean6"]
+        if v.get("partA_complete"):
+            h, ro = v["H_mean6"], v["readout_image_range"]
+            tail = f"{f(h['est'])} [{f(h['lo'])}, {f(h['hi'])}] & {ro[0]:.0f}--{ro[1]:.0f}"
+        else:  # Part A (hybrid gap, read-out) not finished: Part B columns only
+            tail = "-- & --"
         out.append(f"Qwen2.5-VL-{v['size']} & {f(i['est'])} [{f(i['lo'])}, {f(i['hi'])}] & "
-                   f"{v['n_interaction_ci_lt0']} & {f(h['est'])} [{f(h['lo'])}, {f(h['hi'])}] & "
-                   f"{ro[0]:.0f}--{ro[1]:.0f} \\\\")
+                   f"{v['n_interaction_ci_lt0']} & {tail} \\\\")
     return out
 
 

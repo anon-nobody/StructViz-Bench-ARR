@@ -254,8 +254,14 @@ with / without the column means). The v1 renderers are byte-identical
   read-out question asks for one printed panel entry. The experiment also runs on
   Qwen2.5-VL-32B, InternVL2-8B and LLaVA-OneVision-Qwen2-7B (`llava_ov.py` wraps the last one).
 - **Scale within Qwen2.5-VL** (`scripts/r6/`, `scripts/analysis/r6_analysis.py` → `r6_results.json`).
-  This runs the precomputation experiment and the panel test on Qwen2.5-VL-3B (a 72B AWQ run is
-  configured but optional).
+  This runs the precomputation experiment and the panel test on Qwen2.5-VL-3B and on
+  Qwen2.5-VL-72B with 4-bit AWQ weights. For 72B the precomputation conditions are complete; the
+  hybrid and read-out conditions were still running at this release, and `r6_results.json` marks
+  them with `partA_complete`.
+- **Scale of measurement** (`scripts/analysis/scale_robustness.py` → `scale_robustness.json`).
+  Recomputes the precomputation interaction per cell on the log-odds scale and as the change in
+  retention (the share of text-correct questions that the image channel also answers), with
+  object-cluster bootstrap intervals.
 - **ChartQA line charts** (`scripts/r7/`, `scripts/analysis/r7_analysis.py` → `r7_results.json`).
   This uses the human-written ChartQA test questions about line charts whose source table parses.
   Each table is re-rendered with the expressive time-series renderers. ChartQA is GPL-3.0, so only

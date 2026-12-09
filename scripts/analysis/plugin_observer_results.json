@@ -1,0 +1,261 @@
+{
+ "definition": "Plug-in observer on default-suite truncated tables (ACL draft, Section 4).\n\nThe audit labels a (question, table_image) pair Absent when the table has more than 12 rows\n(text listing: more than 14), because the renderer shows only df.head(12) / df.head(14). This\nscript applies each template's answer function to the visible rows alone, scores the result\nwith canonical_em like a model answer, and compares it with the cross-validated question-only\nprior, with each default-suite model on the same pairs, and with Qwen2.5-VL-7B answering the\nquestion with no image at all. Object-cluster percentile bootstrap, B=5000, random.Random(0).\n\nWrites scripts/analysis/plugin_observer_results.json.\n",
+ "table_image": {
+  "plug_in": {
+   "est": 52.17391304347826,
+   "lo": 47.026022304832715,
+   "hi": 56.75,
+   "n_q": 483,
+   "n_obj": 44
+  },
+  "prior": {
+   "est": 16.86335403726708,
+   "lo": 14.878731343283574,
+   "hi": 19.176072234762977,
+   "n_q": 483,
+   "n_obj": 44
+  },
+  "no_image_qwen7b": {
+   "est": 12.836438923395445,
+   "lo": 10.467289719626168,
+   "hi": 15.649867374005305,
+   "n_q": 483,
+   "n_obj": 44
+  },
+  "models": {
+   "GPT-4o": {
+    "est": 35.196687370600415,
+    "lo": 31.443298969072163,
+    "hi": 38.83495145631068,
+    "n_q": 483,
+    "n_obj": 44
+   },
+   "Gemini-2.0-Flash": {
+    "est": 33.126293995859214,
+    "lo": 28.639618138424822,
+    "hi": 37.8585086042065,
+    "n_q": 483,
+    "n_obj": 44
+   },
+   "Qwen2.5-VL-7B": {
+    "est": 32.298136645962735,
+    "lo": 28.68421052631579,
+    "hi": 35.94646271510516,
+    "n_q": 483,
+    "n_obj": 44
+   },
+   "Claude Sonnet 4": {
+    "est": 20.082815734989648,
+    "lo": 16.083916083916083,
+    "hi": 23.80952380952381,
+    "n_q": 483,
+    "n_obj": 44
+   },
+   "Gemini-2.5-Flash": {
+    "est": 30.22774327122153,
+    "lo": 25.67287784679089,
+    "hi": 34.80278422273782,
+    "n_q": 483,
+    "n_obj": 44
+   },
+   "Qwen2.5-VL-32B": {
+    "est": 25.46583850931677,
+    "lo": 21.04208416833667,
+    "hi": 29.802513464991023,
+    "n_q": 483,
+    "n_obj": 44
+   },
+   "InternVL2.5-8B": {
+    "est": 18.840579710144926,
+    "lo": 14.928057553956835,
+    "hi": 22.929936305732483,
+    "n_q": 483,
+    "n_obj": 44
+   }
+  },
+  "by_task_plug_in": {
+   "ranking": {
+    "est": 68.88888888888889,
+    "lo": 56.043956043956044,
+    "hi": 79.56989247311827,
+    "n_q": 90,
+    "n_obj": 20
+   },
+   "trend_analysis": {
+    "est": 68.4931506849315,
+    "lo": 57.142857142857146,
+    "hi": 80.0,
+    "n_q": 73,
+    "n_obj": 44
+   },
+   "aggregation": {
+    "est": 4.761904761904762,
+    "lo": 1.1627906976744187,
+    "hi": 9.183673469387756,
+    "n_q": 84,
+    "n_obj": 44
+   },
+   "filtering": {
+    "est": 3.076923076923077,
+    "lo": 0.0,
+    "hi": 8.064516129032258,
+    "n_q": 65,
+    "n_obj": 35
+   },
+   "comparison": {
+    "est": 93.10344827586206,
+    "lo": 82.75862068965517,
+    "hi": 100.0,
+    "n_q": 29,
+    "n_obj": 29
+   },
+   "outlier_detection": {
+    "est": 78.35051546391753,
+    "lo": 67.67676767676768,
+    "hi": 88.11881188118812,
+    "n_q": 97,
+    "n_obj": 43
+   },
+   "correlation": {
+    "est": 68.88888888888889,
+    "lo": 55.319148936170215,
+    "hi": 82.22222222222223,
+    "n_q": 45,
+    "n_obj": 20
+   }
+  },
+  "uncovered": {
+   "comparison": 29,
+   "counterfactual": 64
+  }
+ },
+ "text_only": {
+  "plug_in": {
+   "est": 57.20164609053498,
+   "lo": 52.19399538106236,
+   "hi": 62.735849056603776,
+   "n_q": 486,
+   "n_obj": 45
+  },
+  "prior": {
+   "est": 16.75925925925926,
+   "lo": 14.901960784313726,
+   "hi": 18.961813842482098,
+   "n_q": 486,
+   "n_obj": 45
+  },
+  "no_image_qwen7b": {
+   "est": 12.345679012345679,
+   "lo": 10.359408033826638,
+   "hi": 14.588235294117647,
+   "n_q": 486,
+   "n_obj": 45
+  },
+  "models": {
+   "GPT-4o": {
+    "est": 30.864197530864196,
+    "lo": 27.57201646090535,
+    "hi": 34.36213991769547,
+    "n_q": 486,
+    "n_obj": 45
+   },
+   "Gemini-2.0-Flash": {
+    "est": 37.242798353909464,
+    "lo": 33.601609657947684,
+    "hi": 40.856031128404666,
+    "n_q": 486,
+    "n_obj": 45
+   },
+   "Qwen2.5-VL-7B": {
+    "est": 34.15637860082305,
+    "lo": 29.934924078091107,
+    "hi": 38.30275229357798,
+    "n_q": 486,
+    "n_obj": 45
+   },
+   "Claude Sonnet 4": {
+    "est": 20.987654320987655,
+    "lo": 17.94871794871795,
+    "hi": 23.99232245681382,
+    "n_q": 486,
+    "n_obj": 45
+   },
+   "Gemini-2.5-Flash": {
+    "est": 34.36213991769547,
+    "lo": 29.29936305732484,
+    "hi": 39.053254437869825,
+    "n_q": 486,
+    "n_obj": 45
+   },
+   "Qwen2.5-VL-32B": {
+    "est": 26.954732510288064,
+    "lo": 23.448275862068964,
+    "hi": 30.612244897959183,
+    "n_q": 486,
+    "n_obj": 45
+   },
+   "InternVL2.5-8B": {
+    "est": 16.049382716049383,
+    "lo": 12.577319587628866,
+    "hi": 19.730941704035875,
+    "n_q": 486,
+    "n_obj": 45
+   }
+  },
+  "by_task_plug_in": {
+   "ranking": {
+    "est": 68.88888888888889,
+    "lo": 56.666666666666664,
+    "hi": 79.56989247311827,
+    "n_q": 90,
+    "n_obj": 20
+   },
+   "trend_analysis": {
+    "est": 77.14285714285714,
+    "lo": 67.14285714285714,
+    "hi": 86.76470588235294,
+    "n_q": 70,
+    "n_obj": 45
+   },
+   "aggregation": {
+    "est": 14.117647058823529,
+    "lo": 7.0588235294117645,
+    "hi": 22.78481012658228,
+    "n_q": 85,
+    "n_obj": 45
+   },
+   "filtering": {
+    "est": 17.142857142857142,
+    "lo": 8.641975308641975,
+    "hi": 27.941176470588236,
+    "n_q": 70,
+    "n_obj": 40
+   },
+   "comparison": {
+    "est": 92.0,
+    "lo": 80.0,
+    "hi": 100.0,
+    "n_q": 25,
+    "n_obj": 25
+   },
+   "outlier_detection": {
+    "est": 81.18811881188118,
+    "lo": 72.81553398058253,
+    "hi": 88.65979381443299,
+    "n_q": 101,
+    "n_obj": 43
+   },
+   "correlation": {
+    "est": 73.33333333333333,
+    "lo": 60.0,
+    "hi": 85.71428571428571,
+    "n_q": 45,
+    "n_obj": 20
+   }
+  },
+  "uncovered": {
+   "comparison": 25,
+   "counterfactual": 60
+  }
+ }
+}

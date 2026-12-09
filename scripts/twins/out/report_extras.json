@@ -1,0 +1,559 @@
+{
+ "definition": "see scripts/twins/report_extras.py",
+ "agreement": {
+  "audit": {
+   "v1|ALL": {
+    "A|uncert": 2739,
+    "A|cert": 6753,
+    "C|uncert": 879,
+    "C|cert": 4,
+    "VD|uncert": 6098,
+    "VD|cert": 237
+   },
+   "v1|graph": {
+    "A|uncert": 460,
+    "A|cert": 706,
+    "C|uncert": 604,
+    "C|cert": 4,
+    "VD|uncert": 855,
+    "VD|cert": 11
+   },
+   "v1|tabular": {
+    "A|uncert": 1296,
+    "A|cert": 3721,
+    "VD|uncert": 3670,
+    "VD|cert": 138
+   },
+   "v1|timeseries": {
+    "A|uncert": 983,
+    "A|cert": 2326,
+    "C|uncert": 275,
+    "VD|uncert": 1573,
+    "VD|cert": 88
+   },
+   "v2|ALL": {
+    "A|uncert": 1904,
+    "A|cert": 1956,
+    "C|uncert": 1035,
+    "VD|uncert": 12352,
+    "VD|cert": 123
+   },
+   "v2|graph": {
+    "C|uncert": 760,
+    "VD|uncert": 2540
+   },
+   "v2|tabular": {
+    "A|uncert": 966,
+    "A|cert": 460,
+    "VD|uncert": 7365,
+    "VD|cert": 34
+   },
+   "v2|timeseries": {
+    "A|uncert": 938,
+    "A|cert": 1496,
+    "C|uncert": 275,
+    "VD|uncert": 2447,
+    "VD|cert": 89
+   }
+  },
+  "audit_strict": {
+   "v1|ALL": {
+    "A|uncert": 3109,
+    "A|cert": 6804,
+    "C|uncert": 879,
+    "C|cert": 4,
+    "VD|uncert": 5728,
+    "VD|cert": 186
+   },
+   "v1|graph": {
+    "A|uncert": 460,
+    "A|cert": 706,
+    "C|uncert": 604,
+    "C|cert": 4,
+    "VD|uncert": 855,
+    "VD|cert": 11
+   },
+   "v1|tabular": {
+    "A|uncert": 1296,
+    "A|cert": 3721,
+    "VD|uncert": 3670,
+    "VD|cert": 138
+   },
+   "v1|timeseries": {
+    "A|uncert": 1353,
+    "A|cert": 2377,
+    "C|uncert": 275,
+    "VD|uncert": 1203,
+    "VD|cert": 37
+   },
+   "v2|ALL": {
+    "A|uncert": 2442,
+    "A|cert": 2007,
+    "C|uncert": 1035,
+    "VD|uncert": 11814,
+    "VD|cert": 72
+   },
+   "v2|graph": {
+    "C|uncert": 760,
+    "VD|uncert": 2540
+   },
+   "v2|tabular": {
+    "A|uncert": 1134,
+    "A|cert": 460,
+    "VD|uncert": 7197,
+    "VD|cert": 34
+   },
+   "v2|timeseries": {
+    "A|uncert": 1308,
+    "A|cert": 1547,
+    "C|uncert": 275,
+    "VD|uncert": 2077,
+    "VD|cert": 38
+   }
+  }
+ },
+ "VD_mechanisms_direct": {
+  "v1|graph|text_only|isol": 7,
+  "v1|graph|text_only|lines": 4,
+  "v1|tabular|heatmap|limit": 13,
+  "v1|tabular|heatmap|prec": 41,
+  "v1|tabular|table_image|limit": 20,
+  "v1|tabular|table_image|prec": 8,
+  "v1|tabular|text_only|clip": 41,
+  "v1|tabular|text_only|limit": 6,
+  "v1|tabular|text_only|prec": 9,
+  "v1|timeseries|heatmap|prec": 36,
+  "v1|timeseries|line_plot|prec": 1,
+  "v2|tabular|bar_chart|prec": 7,
+  "v2|tabular|heatmap|prec": 9,
+  "v2|tabular|table_image|prec": 9,
+  "v2|tabular|text_only|prec": 9,
+  "v2|timeseries|heatmap|prec": 36,
+  "v2|timeseries|line_plot|prec": 1,
+  "v2|timeseries|text_only|prec": 1
+ },
+ "renderer_fact_counterexamples": {
+  "clip": [
+   {
+    "question_id": "tabular_000633::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000634::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000635::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000636::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000637::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001011::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001012::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001013::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001014::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001015::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000569::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000570::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000571::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000572::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000573::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001428::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001429::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001430::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001431::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001432::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001566::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001567::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001568::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000533::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000534::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000535::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000536::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000537::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000641::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000642::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_000643::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001250::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001251::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001252::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001253::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001254::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001610::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001611::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001612::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001613::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "tabular_001614::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   }
+  ],
+  "isol": [
+   {
+    "question_id": "graph_000340::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "graph_000345::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "V"
+   },
+   {
+    "question_id": "graph_000009::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "graph_000015::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "graph_000020::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "V"
+   },
+   {
+    "question_id": "graph_001525::difficulty=2-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   },
+   {
+    "question_id": "graph_001526::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "D"
+   }
+  ],
+  "lines": [
+   {
+    "question_id": "graph_000078::difficulty=1-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "V"
+   },
+   {
+    "question_id": "graph_000093::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "V"
+   },
+   {
+    "question_id": "graph_000478::difficulty=1-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "V"
+   },
+   {
+    "question_id": "graph_000493::difficulty=3-hop",
+    "suite": "v1",
+    "format": "text_only",
+    "audit": "V"
+   }
+  ]
+ },
+ "budget": {
+  "v1|graph": {
+   "tried": {
+    "median": 320.0,
+    "min": 121,
+    "max": 606
+   },
+   "inv": {
+    "median": 42.0,
+    "min": 0,
+    "max": 285
+   },
+   "ach": {
+    "median": 5.0,
+    "min": 0,
+    "max": 473
+   }
+  },
+  "v1|tabular": {
+   "tried": {
+    "median": 369,
+    "min": 28,
+    "max": 1450
+   },
+   "inv": {
+    "median": 123,
+    "min": 0,
+    "max": 1120
+   },
+   "ach": {
+    "median": 11,
+    "min": 0,
+    "max": 297
+   }
+  },
+  "v1|timeseries": {
+   "tried": {
+    "median": 527,
+    "min": 69,
+    "max": 573
+   },
+   "inv": {
+    "median": 134,
+    "min": 0,
+    "max": 419
+   },
+   "ach": {
+    "median": 25,
+    "min": 0,
+    "max": 394
+   }
+  },
+  "v2|graph": {
+   "tried": {
+    "median": 281.0,
+    "min": 121,
+    "max": 563
+   },
+   "inv": {
+    "median": 0.0,
+    "min": 0,
+    "max": 0
+   },
+   "ach": {
+    "median": 5.0,
+    "min": 0,
+    "max": 473
+   }
+  },
+  "v2|tabular": {
+   "tried": {
+    "median": 373,
+    "min": 28,
+    "max": 1444
+   },
+   "inv": {
+    "median": 2,
+    "min": 0,
+    "max": 736
+   },
+   "ach": {
+    "median": 11,
+    "min": 0,
+    "max": 297
+   }
+  },
+  "v2|timeseries": {
+   "tried": {
+    "median": 517,
+    "min": 69,
+    "max": 569
+   },
+   "inv": {
+    "median": 55,
+    "min": 0,
+    "max": 236
+   },
+   "ach": {
+    "median": 25,
+    "min": 0,
+    "max": 394
+   }
+  }
+ }
+}

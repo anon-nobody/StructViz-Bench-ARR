@@ -1,0 +1,343 @@
+{
+ "prior": {
+  "graph_connectivity": 0.5,
+  "graph_maxflow": 0.1328125,
+  "graph_isomorphism": 0.5
+ },
+ "gpt-5-nano": {
+  "n_items": 384,
+  "join_mismatch": 256,
+  "graph_connectivity": {
+   "n_all": 128,
+   "n_audited": 121,
+   "n_absent": 17,
+   "G_all_allitems": 0.046875,
+   "G_all": 0.049586776859504134,
+   "G_all_ci": [
+    0.01652892561983471,
+    0.09090909090909091
+   ],
+   "G_present": 0.04807692307692308,
+   "G_present_ci": [
+    0.00980392156862745,
+    0.09345794392523364
+   ],
+   "share": 0.03044871794871795,
+   "share_ci": [
+    -0.2222222222222221,
+    0.44495412844036697
+   ],
+   "verdict": "mixed",
+   "absent_image_acc": 0.9411764705882353,
+   "absent_text_acc": 1.0,
+   "absent_prior": 0.5,
+   "present_image_acc": 0.9519230769230769,
+   "present_text_acc": 1.0
+  },
+  "graph_maxflow": {
+   "n_all": 128,
+   "n_audited": 123,
+   "n_absent": 5,
+   "G_all_allitems": 0.3984375,
+   "G_all": 0.3821138211382114,
+   "G_all_ci": [
+    0.3008130081300813,
+    0.4715447154471545
+   ],
+   "G_present": 0.3559322033898305,
+   "G_present_ci": [
+    0.2711864406779661,
+    0.4444444444444444
+   ],
+   "share": 0.06851785070320959,
+   "share_ci": [
+    0.015249714067861242,
+    0.1386554621848739
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.0,
+   "absent_text_acc": 1.0,
+   "absent_prior": 0.1328125,
+   "present_image_acc": 0.6440677966101694,
+   "present_text_acc": 1.0
+  },
+  "graph_isomorphism": {
+   "n_all": 128,
+   "n_audited": 124,
+   "n_absent": 54,
+   "G_all_allitems": 0.3984375,
+   "G_all": 0.3870967741935484,
+   "G_all_ci": [
+    0.2903225806451613,
+    0.47580645161290325
+   ],
+   "G_present": 0.4,
+   "G_present_ci": [
+    0.2786833367918655,
+    0.52
+   ],
+   "share": -0.03333333333333344,
+   "share_ci": [
+    -0.2836599378881988,
+    0.19575471698113212
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.5555555555555556,
+   "absent_text_acc": 0.9259259259259259,
+   "absent_prior": 0.5,
+   "present_image_acc": 0.5857142857142857,
+   "present_text_acc": 0.9857142857142858
+  },
+  "pooled": {
+   "n_all": 384,
+   "n_audited": 368,
+   "n_absent": 76,
+   "G_all_allitems": 0.28125,
+   "G_all": 0.27445652173913043,
+   "G_all_ci": [
+    0.22826086956521738,
+    0.3233695652173913
+   ],
+   "G_present": 0.2568493150684932,
+   "G_present_ci": [
+    0.20761245674740483,
+    0.3097666808934414
+   ],
+   "share": 0.0641529906415298,
+   "share_ci": [
+    -0.03562763728404523,
+    0.1651124118329758
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.6052631578947368,
+   "absent_text_acc": 0.9473684210526315,
+   "absent_prior": 0.4758429276315789,
+   "present_image_acc": 0.7397260273972602,
+   "present_text_acc": 0.9965753424657534
+  }
+ },
+ "gemini-2.5-flash": {
+  "n_items": 384,
+  "join_mismatch": 256,
+  "graph_connectivity": {
+   "n_all": 128,
+   "n_audited": 121,
+   "n_absent": 17,
+   "G_all_allitems": 0.0078125,
+   "G_all": 0.008264462809917356,
+   "G_all_ci": [
+    0.0,
+    0.024793388429752067
+   ],
+   "G_present": 0.009615384615384616,
+   "G_present_ci": [
+    0.0,
+    0.03
+   ],
+   "share": -0.16346153846153855,
+   "share_ci": [
+    -0.24742268041237114,
+    -0.09009009009009006
+   ],
+   "verdict": "no gap to decompose",
+   "absent_image_acc": 1.0,
+   "absent_text_acc": 1.0,
+   "absent_prior": 0.5,
+   "present_image_acc": 0.9903846153846154,
+   "present_text_acc": 1.0
+  },
+  "graph_maxflow": {
+   "n_all": 128,
+   "n_audited": 123,
+   "n_absent": 5,
+   "G_all_allitems": 0.3515625,
+   "G_all": 0.3252032520325203,
+   "G_all_ci": [
+    0.24390243902439024,
+    0.4146341463414634
+   ],
+   "G_present": 0.3135593220338983,
+   "G_present_ci": [
+    0.23076923076923078,
+    0.39669421487603307
+   ],
+   "share": 0.035805084745762716,
+   "share_ci": [
+    -0.023616734143049767,
+    0.11091855174273098
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.4,
+   "absent_text_acc": 1.0,
+   "absent_prior": 0.1328125,
+   "present_image_acc": 0.6864406779661016,
+   "present_text_acc": 1.0
+  },
+  "graph_isomorphism": {
+   "n_all": 128,
+   "n_audited": 124,
+   "n_absent": 54,
+   "G_all_allitems": 0.2109375,
+   "G_all": 0.20161290322580644,
+   "G_all_ci": [
+    0.12903225806451613,
+    0.28225806451612906
+   ],
+   "G_present": 0.05714285714285714,
+   "G_present_ci": [
+    0.0,
+    0.12905320485965616
+   ],
+   "share": 0.7165714285714286,
+   "share_ci": [
+    0.41678214330741176,
+    1.0
+   ],
+   "verdict": "H supported",
+   "absent_image_acc": 0.5925925925925926,
+   "absent_text_acc": 0.9814814814814815,
+   "absent_prior": 0.5,
+   "present_image_acc": 0.9285714285714286,
+   "present_text_acc": 0.9857142857142858
+  },
+  "pooled": {
+   "n_all": 384,
+   "n_audited": 368,
+   "n_absent": 76,
+   "G_all_allitems": 0.19010416666666666,
+   "G_all": 0.1793478260869565,
+   "G_all_ci": [
+    0.14130434782608695,
+    0.22017663043478164
+   ],
+   "G_present": 0.14383561643835616,
+   "G_present_ci": [
+    0.1040268456375839,
+    0.1872961956521738
+   ],
+   "share": 0.19800747198007473,
+   "share_ci": [
+    0.061564235156049425,
+    0.33985799393151706
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.6710526315789473,
+   "absent_text_acc": 0.9868421052631579,
+   "absent_prior": 0.4758429276315789,
+   "present_image_acc": 0.8527397260273972,
+   "present_text_acc": 0.9965753424657534
+  }
+ },
+ "gemini-2.5-flash-lite": {
+  "n_items": 384,
+  "join_mismatch": 256,
+  "graph_connectivity": {
+   "n_all": 128,
+   "n_audited": 121,
+   "n_absent": 17,
+   "G_all_allitems": 0.1640625,
+   "G_all": 0.1652892561983471,
+   "G_all_ci": [
+    0.09917355371900827,
+    0.2396694214876033
+   ],
+   "G_present": 0.14423076923076922,
+   "G_present_ci": [
+    0.07547169811320754,
+    0.2202052148720422
+   ],
+   "share": 0.12740384615384626,
+   "share_ci": [
+    -0.05997304582210239,
+    0.352458850512682
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.7058823529411765,
+   "absent_text_acc": 1.0,
+   "absent_prior": 0.5,
+   "present_image_acc": 0.8461538461538461,
+   "present_text_acc": 0.9903846153846154
+  },
+  "graph_maxflow": {
+   "n_all": 128,
+   "n_audited": 123,
+   "n_absent": 5,
+   "G_all_allitems": 0.4609375,
+   "G_all": 0.43902439024390244,
+   "G_all_ci": [
+    0.34959349593495936,
+    0.5284552845528455
+   ],
+   "G_present": 0.4406779661016949,
+   "G_present_ci": [
+    0.3474576271186441,
+    0.5344827586206896
+   ],
+   "share": -0.0037664783427495685,
+   "share_ci": [
+    -0.04421594358789802,
+    0.03920856994234683
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.2,
+   "absent_text_acc": 0.6,
+   "absent_prior": 0.1328125,
+   "present_image_acc": 0.5084745762711864,
+   "present_text_acc": 0.9491525423728814
+  },
+  "graph_isomorphism": {
+   "n_all": 128,
+   "n_audited": 124,
+   "n_absent": 54,
+   "G_all_allitems": 0.265625,
+   "G_all": 0.25806451612903225,
+   "G_all_ci": [
+    0.18548387096774194,
+    0.33064516129032256
+   ],
+   "G_present": 0.08571428571428572,
+   "G_present_ci": [
+    0.028159233176838813,
+    0.15492957746478872
+   ],
+   "share": 0.6678571428571429,
+   "share_ci": [
+    0.43953851696831714,
+    0.8812430213464694
+   ],
+   "verdict": "H supported",
+   "absent_image_acc": 0.2037037037037037,
+   "absent_text_acc": 0.6851851851851852,
+   "absent_prior": 0.5,
+   "present_image_acc": 0.8571428571428571,
+   "present_text_acc": 0.9428571428571428
+  },
+  "pooled": {
+   "n_all": 384,
+   "n_audited": 368,
+   "n_absent": 76,
+   "G_all_allitems": 0.296875,
+   "G_all": 0.28804347826086957,
+   "G_all_ci": [
+    0.2391304347826087,
+    0.33695652173913043
+   ],
+   "G_present": 0.25,
+   "G_present_ci": [
+    0.19998310810810813,
+    0.30333333333333334
+   ],
+   "share": 0.13207547169811318,
+   "share_ci": [
+    0.04498269896193774,
+    0.22797954795479528
+   ],
+   "verdict": "H dead",
+   "absent_image_acc": 0.3157894736842105,
+   "absent_text_acc": 0.75,
+   "absent_prior": 0.4758429276315789,
+   "present_image_acc": 0.7123287671232876,
+   "present_text_acc": 0.9623287671232876
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "n_rows": {
+  "control": 755,
+  "neutral": 755,
+  "paired": 755,
+  "half": 735,
+  "east_grid": 20
+ },
+ "dedupe": {
+  "control": {
+   "rows_read": 755,
+   "keys_ok": 755,
+   "duplicates_replaced": 0,
+   "keys_error_only": 0,
+   "error_rows_total": 0
+  },
+  "neutral": {
+   "rows_read": 755,
+   "keys_ok": 755,
+   "duplicates_replaced": 0,
+   "keys_error_only": 0,
+   "error_rows_total": 0
+  }
+ },
+ "half": {
+  "control": {
+   "em": 51.42857142857143,
+   "says_first_pct": 14.149659863945578,
+   "east_grid_em": 35.0,
+   "em_any_wording": 52.38095238095238,
+   "verbatim_key_pct": 78.2312925170068
+  },
+  "neutral": {
+   "em": 35.374149659863946,
+   "says_first_pct": 5.98639455782313,
+   "east_grid_em": 40.0,
+   "em_any_wording": 49.795918367346935,
+   "verbatim_key_pct": 65.85034013605443
+  },
+  "diff_em_any_wording": {
+   "est": -2.5850340136054424,
+   "lo": -6.928104575163399,
+   "hi": 1.6296296296296295,
+   "n": 735,
+   "n_obj": 107
+  },
+  "key_first_pct": 50.34013605442177,
+  "diff_em": {
+   "est": -16.05442176870748,
+   "lo": -19.245283018867923,
+   "hi": -12.366412213740459,
+   "n": 735,
+   "n_obj": 107
+  },
+  "diff_says_first": {
+   "est": -8.16326530612245,
+   "lo": -11.304347826086957,
+   "hi": -4.817518248175182,
+   "n": 735,
+   "n_obj": 107
+  },
+  "answers_changed_pct": 32.925170068027214
+ },
+ "by_format": {
+  "gaf": {
+   "control": 52.38095238095238,
+   "neutral": 26.53061224489796,
+   "diff": {
+    "est": -25.85034013605442,
+    "lo": -31.292517006802722,
+    "hi": -20.408163265306122,
+    "n": 147,
+    "n_obj": 107
+   }
+  },
+  "heatmap": {
+   "control": 51.02040816326531,
+   "neutral": 38.095238095238095,
+   "diff": {
+    "est": -12.92517006802721,
+    "lo": -16.770186335403725,
+    "hi": -8.633093525179856,
+    "n": 147,
+    "n_obj": 107
+   }
+  },
+  "line_plot": {
+   "control": 49.65986394557823,
+   "neutral": 34.69387755102041,
+   "diff": {
+    "est": -14.965986394557824,
+    "lo": -19.727891156462587,
+    "hi": -9.929078014184396,
+    "n": 147,
+    "n_obj": 107
+   }
+  },
+  "recurrence_plot": {
+   "control": 52.38095238095238,
+   "neutral": 38.775510204081634,
+   "diff": {
+    "est": -13.605442176870747,
+    "lo": -17.177914110429448,
+    "hi": -9.16030534351145,
+    "n": 147,
+    "n_obj": 107
+   }
+  },
+  "text_only": {
+   "control": 51.70068027210884,
+   "neutral": 38.775510204081634,
+   "diff": {
+    "est": -12.92517006802721,
+    "lo": -16.56441717791411,
+    "hi": -8.661417322834646,
+    "n": 147,
+    "n_obj": 107
+   }
+  }
+ },
+ "by_key": {
+  "first half": {
+   "control": {
+    "em": 14.864864864864865,
+    "n": 370
+   },
+   "neutral": {
+    "em": 0.0,
+    "n": 370
+   }
+  },
+  "second half": {
+   "control": {
+    "em": 88.4931506849315,
+    "n": 365
+   },
+   "neutral": {
+    "em": 71.23287671232876,
+    "n": 365
+   }
+  }
+ },
+ "by_format_any_wording": {
+  "gaf": {
+   "control": 52.38095238095238,
+   "neutral": 49.65986394557823
+  },
+  "heatmap": {
+   "control": 51.02040816326531,
+   "neutral": 48.29931972789116
+  },
+  "line_plot": {
+   "control": 54.42176870748299,
+   "neutral": 52.38095238095238
+  },
+  "recurrence_plot": {
+   "control": 52.38095238095238,
+   "neutral": 49.65986394557823
+  },
+  "text_only": {
+   "control": 51.70068027210884,
+   "neutral": 48.97959183673469
+  }
+ },
+ "gap_nonlossy3": {
+  "control": {
+   "gap": 2.04081632653061,
+   "best": "text_only",
+   "worst": "line_plot"
+  },
+  "neutral": {
+   "gap": 4.081632653061227,
+   "best": "text_only",
+   "worst": "line_plot"
+  }
+ },
+ "control_vs_stored": {
+  "n": 755,
+  "same_prediction_pct": 100.0
+ }
+}

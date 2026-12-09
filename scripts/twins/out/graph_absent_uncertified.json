@@ -1,0 +1,944 @@
+{
+ "n_graph_A": 1166,
+ "n_A_uncert": 460,
+ "n_A_cert": 706,
+ "A_uncert_pooled": {
+  "n_pairs": 460,
+  "acc": 30.496894409937887,
+  "prior": 20.119565217391305,
+  "diff": 10.377329192546581
+ },
+ "A_cert_pooled": {
+  "n_pairs": 706,
+  "acc": 8.39740995548361,
+  "prior": 17.060906515580736,
+  "diff": -8.663496560097126
+ },
+ "cells": [
+  {
+   "format": "text_only",
+   "task": "community",
+   "template": "If one bridge edge were removed, would the number of connected components likely increase?",
+   "n_pairs": 29,
+   "acc": 74.8768472906404,
+   "prior": 11.379310344827585,
+   "diff": 63.497536945812804,
+   "share_of_excess": 38.57549004937903,
+   "points_of_the_10.4": 4.003105590062112
+  },
+  {
+   "format": "text_only",
+   "task": "counterfactual",
+   "template": "If the edge between node N and node N were removed, would the number of connected components increase?",
+   "n_pairs": 17,
+   "acc": 77.3109243697479,
+   "prior": 0.0,
+   "diff": 77.31092436974791,
+   "share_of_excess": 27.53254526410295,
+   "points_of_the_10.4": 2.857142857142857
+  },
+  {
+   "format": "circular_layout",
+   "task": "counterfactual",
+   "template": "If the edge between node N and node N were removed, would the number of connected components increase?",
+   "n_pairs": 17,
+   "acc": 61.34453781512605,
+   "prior": 0.0,
+   "diff": 61.34453781512605,
+   "share_of_excess": 21.846476133472994,
+   "points_of_the_10.4": 2.267080745341615
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "counterfactual",
+   "template": "If the edge between node N and node N were removed, would the number of connected components increase?",
+   "n_pairs": 19,
+   "acc": 51.8796992481203,
+   "prior": 10.526315789473685,
+   "diff": 41.35338345864662,
+   "share_of_excess": 16.459673799191982,
+   "points_of_the_10.4": 1.7080745341614907
+  },
+  {
+   "format": "text_only",
+   "task": "degree_query",
+   "template": "Which node has the highest degree?",
+   "n_pairs": 13,
+   "acc": 76.92307692307692,
+   "prior": 18.84615384615385,
+   "diff": 58.07692307692308,
+   "share_of_excess": 15.81625018704175,
+   "points_of_the_10.4": 1.641304347826087
+  },
+  {
+   "format": "node_link",
+   "task": "counterfactual",
+   "template": "If the edge between node N and node N were removed, would the number of connected components increase?",
+   "n_pairs": 17,
+   "acc": 41.1764705882353,
+   "prior": 0.0,
+   "diff": 41.17647058823529,
+   "share_of_excess": 14.66407302109831,
+   "points_of_the_10.4": 1.5217391304347827
+  },
+  {
+   "format": "text_only",
+   "task": "shortest_path",
+   "template": "What is the shortest path length between node N and node N?",
+   "n_pairs": 26,
+   "acc": 45.05494505494506,
+   "prior": 34.80769230769231,
+   "diff": 10.24725274725275,
+   "share_of_excess": 5.581325751907827,
+   "points_of_the_10.4": 0.579192546583851
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "degree_query",
+   "template": "Which node has the highest degree?",
+   "n_pairs": 21,
+   "acc": 23.80952380952381,
+   "prior": 12.619047619047619,
+   "diff": 11.19047619047619,
+   "share_of_excess": 4.922938799940147,
+   "points_of_the_10.4": 0.5108695652173914
+  },
+  {
+   "format": "text_only",
+   "task": "community",
+   "template": "How many nodes are in the largest connected component?",
+   "n_pairs": 5,
+   "acc": 17.142857142857142,
+   "prior": 0.0,
+   "diff": 17.142857142857142,
+   "share_of_excess": 1.7956007780936707,
+   "points_of_the_10.4": 0.18633540372670807
+  },
+  {
+   "format": "circular_layout",
+   "task": "degree_query",
+   "template": "What is the average degree of the graph?",
+   "n_pairs": 19,
+   "acc": 4.511278195488722,
+   "prior": 0.0,
+   "diff": 4.511278195488721,
+   "share_of_excess": 1.7956007780936707,
+   "points_of_the_10.4": 0.18633540372670807
+  },
+  {
+   "format": "text_only",
+   "task": "diameter",
+   "template": "What is the diameter of the graph (or largest component)?",
+   "n_pairs": 4,
+   "acc": 21.428571428571427,
+   "prior": 6.25,
+   "diff": 15.178571428571427,
+   "share_of_excess": 1.2718838844830167,
+   "points_of_the_10.4": 0.13198757763975155
+  },
+  {
+   "format": "node_link",
+   "task": "degree_query",
+   "template": "What is the average degree of the graph?",
+   "n_pairs": 19,
+   "acc": 2.255639097744361,
+   "prior": 0.0,
+   "diff": 2.2556390977443606,
+   "share_of_excess": 0.8978003890468353,
+   "points_of_the_10.4": 0.09316770186335403
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "degree_query",
+   "template": "What is the average degree of the graph?",
+   "n_pairs": 19,
+   "acc": 2.255639097744361,
+   "prior": 0.0,
+   "diff": 2.2556390977443606,
+   "share_of_excess": 0.8978003890468353,
+   "points_of_the_10.4": 0.09316770186335403
+  },
+  {
+   "format": "node_link",
+   "task": "degree_query",
+   "template": "What is the degree of node N?",
+   "n_pairs": 12,
+   "acc": 20.238095238095237,
+   "prior": 17.083333333333332,
+   "diff": 3.1547619047619047,
+   "share_of_excess": 0.7930570103247047,
+   "points_of_the_10.4": 0.08229813664596275
+  },
+  {
+   "format": "text_only",
+   "task": "edge_count",
+   "template": "How many edges does this graph have?",
+   "n_pairs": 1,
+   "acc": 28.571428571428573,
+   "prior": 0.0,
+   "diff": 28.57142857142857,
+   "share_of_excess": 0.5985335926978902,
+   "points_of_the_10.4": 0.062111801242236024
+  },
+  {
+   "format": "circular_layout",
+   "task": "shortest_path",
+   "template": "What is the shortest path length between node N and node N?",
+   "n_pairs": 3,
+   "acc": 9.523809523809524,
+   "prior": 0.0,
+   "diff": 9.523809523809524,
+   "share_of_excess": 0.5985335926978902,
+   "points_of_the_10.4": 0.062111801242236024
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "degree_query",
+   "template": "What is the average degree among node N, node N, and node N?",
+   "n_pairs": 7,
+   "acc": 2.0408163265306123,
+   "prior": 0.0,
+   "diff": 2.0408163265306123,
+   "share_of_excess": 0.2992667963489451,
+   "points_of_the_10.4": 0.031055900621118012
+  },
+  {
+   "format": "circular_layout",
+   "task": "degree_query",
+   "template": "Which node has the highest degree?",
+   "n_pairs": 1,
+   "acc": 0.0,
+   "prior": 0.0,
+   "diff": 0.0,
+   "share_of_excess": 0.0,
+   "points_of_the_10.4": 0.0
+  },
+  {
+   "format": "text_only",
+   "task": "centrality",
+   "template": "Which node has the highest betweenness centrality?",
+   "n_pairs": 13,
+   "acc": 52.747252747252745,
+   "prior": 53.46153846153846,
+   "diff": -0.7142857142857117,
+   "share_of_excess": -0.19452341762681424,
+   "points_of_the_10.4": -0.020186335403726698
+  },
+  {
+   "format": "node_link",
+   "task": "degree_query",
+   "template": "How many immediate neighbors does node N have?",
+   "n_pairs": 3,
+   "acc": 19.047619047619047,
+   "prior": 30.0,
+   "diff": -10.952380952380953,
+   "share_of_excess": -0.6883136316025739,
+   "points_of_the_10.4": -0.07142857142857144
+  },
+  {
+   "format": "circular_layout",
+   "task": "centrality",
+   "template": "Which node has the highest betweenness centrality?",
+   "n_pairs": 3,
+   "acc": 0.0,
+   "prior": 28.333333333333332,
+   "diff": -28.333333333333332,
+   "share_of_excess": -1.7806374382762233,
+   "points_of_the_10.4": -0.18478260869565216
+  },
+  {
+   "format": "text_only",
+   "task": "clustering",
+   "template": "What is the approximate clustering coefficient of the graph?",
+   "n_pairs": 1,
+   "acc": 14.285714285714286,
+   "prior": 100.0,
+   "diff": -85.71428571428572,
+   "share_of_excess": -1.7956007780936707,
+   "points_of_the_10.4": -0.18633540372670807
+  },
+  {
+   "format": "text_only",
+   "task": "degree_query",
+   "template": "What is the degree of node N?",
+   "n_pairs": 1,
+   "acc": 0.0,
+   "prior": 90.0,
+   "diff": -90.0,
+   "share_of_excess": -1.8853808169983541,
+   "points_of_the_10.4": -0.1956521739130435
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "degree_query",
+   "template": "How many immediate neighbors does node N have?",
+   "n_pairs": 29,
+   "acc": 10.83743842364532,
+   "prior": 15.172413793103448,
+   "diff": -4.334975369458127,
+   "share_of_excess": -2.633547807870717,
+   "points_of_the_10.4": -0.2732919254658385
+  },
+  {
+   "format": "circular_layout",
+   "task": "degree_query",
+   "template": "What is the degree of node N?",
+   "n_pairs": 21,
+   "acc": 12.92517006802721,
+   "prior": 21.666666666666668,
+   "diff": -8.741496598639456,
+   "share_of_excess": -3.8455783330839446,
+   "points_of_the_10.4": -0.39906832298136646
+  },
+  {
+   "format": "text_only",
+   "task": "bipartite_check",
+   "template": "Is this graph bipartite?",
+   "n_pairs": 12,
+   "acc": 63.095238095238095,
+   "prior": 79.16666666666667,
+   "diff": -16.07142857142857,
+   "share_of_excess": -4.040101750710759,
+   "points_of_the_10.4": -0.4192546583850932
+  },
+  {
+   "format": "circular_layout",
+   "task": "degree_query",
+   "template": "How many immediate neighbors does node N have?",
+   "n_pairs": 6,
+   "acc": 19.047619047619047,
+   "prior": 56.666666666666664,
+   "diff": -37.61904761904762,
+   "share_of_excess": -4.728415382313333,
+   "points_of_the_10.4": -0.4906832298136646
+  },
+  {
+   "format": "text_only",
+   "task": "cycle_detection",
+   "template": "Does this graph contain a cycle?",
+   "n_pairs": 16,
+   "acc": 76.78571428571429,
+   "prior": 93.75,
+   "diff": -16.964285714285708,
+   "share_of_excess": -5.686069130629957,
+   "points_of_the_10.4": -0.5900621118012422
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "degree_query",
+   "template": "What is the degree of node N?",
+   "n_pairs": 67,
+   "acc": 10.23454157782516,
+   "prior": 15.298507462686567,
+   "diff": -5.063965884861407,
+   "share_of_excess": -7.1075864132874464,
+   "points_of_the_10.4": -0.7375776397515528
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "shortest_path",
+   "template": "What is the shortest path length between node N and node N?",
+   "n_pairs": 18,
+   "acc": 14.285714285714286,
+   "prior": 33.333333333333336,
+   "diff": -19.047619047619047,
+   "share_of_excess": -7.182403112374683,
+   "points_of_the_10.4": -0.7453416149068323
+  },
+  {
+   "format": "adjacency_matrix",
+   "task": "centrality",
+   "template": "Which node has the highest betweenness centrality?",
+   "n_pairs": 21,
+   "acc": 4.761904761904762,
+   "prior": 33.80952380952381,
+   "diff": -29.04761904761905,
+   "share_of_excess": -12.778692204099956,
+   "points_of_the_10.4": -1.326086956521739
+  }
+ ],
+ "by_format": {
+  "node_link": {
+   "n_pairs": 51,
+   "acc": 20.448179271708682,
+   "prior": 5.784313725490196,
+   "diff": 14.663865546218489
+  },
+  "circular_layout": {
+   "n_pairs": 70,
+   "acc": 22.040816326530614,
+   "prior": 12.571428571428571,
+   "diff": 9.46938775510204
+  },
+  "adjacency_matrix": {
+   "n_pairs": 201,
+   "acc": 14.427860696517413,
+   "prior": 16.119402985074625,
+   "diff": -1.691542288557213
+  },
+  "text_only": {
+   "n_pairs": 138,
+   "acc": 61.904761904761905,
+   "prior": 35.072463768115945,
+   "diff": 26.832298136645967
+  }
+ },
+ "drivers": {
+  "rule": "A-uncertified cells with accuracy - prior > +5 points and >= 5 pairs",
+  "n_pairs": 164,
+  "cells": [
+   [
+    "adjacency_matrix",
+    "If the edge between node N and node N were removed, would the number of connected components increase?"
+   ],
+   [
+    "adjacency_matrix",
+    "Which node has the highest degree?"
+   ],
+   [
+    "circular_layout",
+    "If the edge between node N and node N were removed, would the number of connected components increase?"
+   ],
+   [
+    "node_link",
+    "If the edge between node N and node N were removed, would the number of connected components increase?"
+   ],
+   [
+    "text_only",
+    "How many nodes are in the largest connected component?"
+   ],
+   [
+    "text_only",
+    "If one bridge edge were removed, would the number of connected components likely increase?"
+   ],
+   [
+    "text_only",
+    "If the edge between node N and node N were removed, would the number of connected components increase?"
+   ],
+   [
+    "text_only",
+    "What is the shortest path length between node N and node N?"
+   ],
+   [
+    "text_only",
+    "Which node has the highest degree?"
+   ]
+  ],
+  "stat": {
+   "n_pairs": 164,
+   "acc": 54.70383275261324,
+   "prior": 11.859756097560975,
+   "diff": 42.84407665505226
+  },
+  "rest_stat": {
+   "n_pairs": 296,
+   "acc": 17.084942084942085,
+   "prior": 24.695945945945947,
+   "diff": -7.611003861003862
+  }
+ },
+ "graph_absent_minus_prior_per_model": {
+  "GPT-4o": {
+   "all_A": 3.687821612349915,
+   "A_cert_only": -6.154390934844193,
+   "A_uncert_only": 18.793478260869563,
+   "all_A_minus_drivers": -5.244510978043914
+  },
+  "Gemini-2.0-Flash": {
+   "all_A": 0.600343053173244,
+   "A_cert_only": -10.403682719546744,
+   "A_uncert_only": 17.48913043478261,
+   "all_A_minus_drivers": -9.236526946107787
+  },
+  "Qwen2.5-VL-7B": {
+   "all_A": -6.6037735849056585,
+   "A_cert_only": -12.811614730878187,
+   "A_uncert_only": 2.923913043478263,
+   "all_A_minus_drivers": -11.531936127744514
+  },
+  "Claude Sonnet 4": {
+   "all_A": 1.3722126929674117,
+   "A_cert_only": -9.128895184135978,
+   "A_uncert_only": 17.48913043478261,
+   "all_A_minus_drivers": -8.53792415169661
+  },
+  "Gemini-2.5-Flash": {
+   "all_A": 1.8867924528301883,
+   "A_cert_only": -6.720963172804534,
+   "A_uncert_only": 15.097826086956525,
+   "all_A_minus_drivers": -7.040918163672657
+  },
+  "Qwen2.5-VL-32B": {
+   "all_A": 2.7444253859348207,
+   "A_cert_only": -4.454674220963173,
+   "A_uncert_only": 13.793478260869566,
+   "all_A_minus_drivers": -4.346307385229545
+  },
+  "InternVL2.5-8B": {
+   "all_A": -11.749571183533448,
+   "A_cert_only": -10.970254957507084,
+   "A_uncert_only": -12.945652173913041,
+   "all_A_minus_drivers": -12.52994011976048
+  }
+ },
+ "graph_absent_minus_prior_range": {
+  "all_A": [
+   -11.749571183533448,
+   3.687821612349915
+  ],
+  "A_cert_only": [
+   -12.811614730878187,
+   -4.454674220963173
+  ],
+  "A_uncert_only": [
+   -12.945652173913041,
+   18.793478260869563
+  ],
+  "all_A_minus_drivers": [
+   -12.52994011976048,
+   -4.346307385229545
+  ]
+ },
+ "decomposition": {
+  "manuscript_labels": {
+   "pooled_range": {
+    "w_A_b_VD": {
+     "min": 61.75468483816014,
+     "max": 94.23592493297588
+    },
+    "both_A": {
+     "min": 5.898123324396783,
+     "max": 28.960817717206133
+    },
+    "both_VD": {
+     "min": -0.23980815347721823,
+     "max": 13.916500994035784
+    },
+    "other": {
+     "min": -2.982107355864811,
+     "max": 9.91207034372502
+    }
+   },
+   "graph": {
+    "GPT-4o": {
+     "w_A_b_VD": 45.39473684210526,
+     "both_VD": 5.921052631578948,
+     "both_A": 21.05263157894737,
+     "other": 27.63157894736842
+    },
+    "Gemini-2.0-Flash": {
+     "w_A_b_VD": 52.44755244755245,
+     "both_VD": 4.895104895104895,
+     "both_A": 23.076923076923077,
+     "other": 19.58041958041958
+    },
+    "Qwen2.5-VL-7B": {
+     "w_A_b_VD": 58.16326530612245,
+     "both_VD": 4.081632653061225,
+     "both_A": 34.69387755102041,
+     "other": 3.061224489795918
+    },
+    "Claude Sonnet 4": {
+     "w_A_b_VD": 67.70833333333333,
+     "both_VD": 7.291666666666667,
+     "both_A": 22.916666666666668,
+     "other": 2.0833333333333335
+    },
+    "Gemini-2.5-Flash": {
+     "w_A_b_VD": 41.91919191919192,
+     "both_VD": 1.0101010101010102,
+     "both_A": 24.242424242424242,
+     "other": 32.82828282828283
+    },
+    "Qwen2.5-VL-32B": {
+     "w_A_b_VD": 44.5945945945946,
+     "both_VD": 9.45945945945946,
+     "both_A": 19.594594594594593,
+     "other": 26.35135135135135
+    },
+    "InternVL2.5-8B": {
+     "w_A_b_VD": 84.0,
+     "both_VD": 10.0,
+     "both_A": 24.0,
+     "other": -18.0
+    }
+   },
+   "pooled": {
+    "GPT-4o": {
+     "w_A_b_VD": 61.75468483816014,
+     "both_VD": 0.42589437819420783,
+     "both_A": 28.960817717206133,
+     "other": 8.858603066439523
+    },
+    "Gemini-2.0-Flash": {
+     "w_A_b_VD": 69.53762466001814,
+     "both_VD": 0.6346328195829556,
+     "both_A": 21.57751586582049,
+     "other": 8.250226654578423
+    },
+    "Qwen2.5-VL-7B": {
+     "w_A_b_VD": 74.5119305856833,
+     "both_VD": 0.5422993492407809,
+     "both_A": 20.715835140997832,
+     "other": 4.2299349240780915
+    },
+    "Claude Sonnet 4": {
+     "w_A_b_VD": 94.23592493297588,
+     "both_VD": 1.0723860589812333,
+     "both_A": 5.898123324396783,
+     "other": -1.2064343163538873
+    },
+    "Gemini-2.5-Flash": {
+     "w_A_b_VD": 62.11031175059952,
+     "both_VD": -0.23980815347721823,
+     "both_A": 28.21742605915268,
+     "other": 9.91207034372502
+    },
+    "Qwen2.5-VL-32B": {
+     "w_A_b_VD": 69.76744186046511,
+     "both_VD": 1.314459049544995,
+     "both_A": 19.817997977755308,
+     "other": 9.100101112234581
+    },
+    "InternVL2.5-8B": {
+     "w_A_b_VD": 80.11928429423459,
+     "both_VD": 13.916500994035784,
+     "both_A": 8.946322067594433,
+     "other": -2.982107355864811
+    }
+   },
+   "pooled_ci_w_A_b_VD": {
+    "GPT-4o": [
+     56.32075689938479,
+     67.13909258102629
+    ],
+    "Gemini-2.0-Flash": [
+     64.60493073810282,
+     74.35287139167716
+    ],
+    "Qwen2.5-VL-7B": [
+     69.57965256872131,
+     79.41192317444218
+    ],
+    "Claude Sonnet 4": [
+     90.45284479014491,
+     98.24798335530328
+    ],
+    "Gemini-2.5-Flash": [
+     57.07651048534722,
+     67.20815295815295
+    ],
+    "Qwen2.5-VL-32B": [
+     64.66279374051395,
+     74.81943841480998
+    ],
+    "InternVL2.5-8B": [
+     74.37988445799567,
+     85.92440865234983
+    ]
+   }
+  },
+  "drivers_relabelled_D": {
+   "pooled_range": {
+    "w_A_b_VD": {
+     "min": 62.77683134582624,
+     "max": 96.51474530831099
+    },
+    "both_A": {
+     "min": 3.6193029490616624,
+     "max": 27.17206132879046
+    },
+    "both_VD": {
+     "min": 0.6814310051107325,
+     "max": 13.717693836978132
+    },
+    "other": {
+     "min": -3.2171581769436997,
+     "max": 9.672262190247801
+    }
+   },
+   "graph": {
+    "GPT-4o": {
+     "w_A_b_VD": 53.28947368421053,
+     "both_VD": 7.894736842105263,
+     "both_A": 7.2368421052631575,
+     "other": 31.57894736842105
+    },
+    "Gemini-2.0-Flash": {
+     "w_A_b_VD": 60.83916083916084,
+     "both_VD": 5.594405594405594,
+     "both_A": 8.391608391608392,
+     "other": 25.174825174825173
+    },
+    "Qwen2.5-VL-7B": {
+     "w_A_b_VD": 61.224489795918366,
+     "both_VD": 24.489795918367346,
+     "both_A": 11.224489795918368,
+     "other": 3.061224489795918
+    },
+    "Claude Sonnet 4": {
+     "w_A_b_VD": 85.41666666666667,
+     "both_VD": 22.916666666666668,
+     "both_A": 5.208333333333333,
+     "other": -13.541666666666666
+    },
+    "Gemini-2.5-Flash": {
+     "w_A_b_VD": 53.03030303030303,
+     "both_VD": 9.595959595959595,
+     "both_A": 6.0606060606060606,
+     "other": 31.31313131313131
+    },
+    "Qwen2.5-VL-32B": {
+     "w_A_b_VD": 48.648648648648646,
+     "both_VD": 20.27027027027027,
+     "both_A": 4.72972972972973,
+     "other": 26.35135135135135
+    },
+    "InternVL2.5-8B": {
+     "w_A_b_VD": 90.0,
+     "both_VD": 8.0,
+     "both_A": 18.0,
+     "other": -16.0
+    }
+   },
+   "pooled": {
+    "GPT-4o": {
+     "w_A_b_VD": 62.77683134582624,
+     "both_VD": 0.6814310051107325,
+     "both_A": 27.17206132879046,
+     "other": 9.369676320272573
+    },
+    "Gemini-2.0-Flash": {
+     "w_A_b_VD": 70.62556663644605,
+     "both_VD": 0.7252946509519492,
+     "both_A": 19.673617407071625,
+     "other": 8.975521305530371
+    },
+    "Qwen2.5-VL-7B": {
+     "w_A_b_VD": 74.83731019522777,
+     "both_VD": 2.7114967462039044,
+     "both_A": 18.22125813449024,
+     "other": 4.2299349240780915
+    },
+    "Claude Sonnet 4": {
+     "w_A_b_VD": 96.51474530831099,
+     "both_VD": 3.0831099195710454,
+     "both_A": 3.6193029490616624,
+     "other": -3.2171581769436997
+    },
+    "Gemini-2.5-Flash": {
+     "w_A_b_VD": 63.86890487609912,
+     "both_VD": 1.1191047162270185,
+     "both_A": 25.33972821742606,
+     "other": 9.672262190247801
+    },
+    "Qwen2.5-VL-32B": {
+     "w_A_b_VD": 70.37411526794742,
+     "both_VD": 2.9322548028311424,
+     "both_A": 17.593528816986854,
+     "other": 9.100101112234581
+    },
+    "InternVL2.5-8B": {
+     "w_A_b_VD": 80.71570576540755,
+     "both_VD": 13.717693836978132,
+     "both_A": 8.34990059642147,
+     "other": -2.783300198807157
+    }
+   },
+   "pooled_ci_w_A_b_VD": {
+    "GPT-4o": [
+     57.32002360346184,
+     68.15773240392325
+    ],
+    "Gemini-2.0-Flash": [
+     65.77323522227651,
+     75.41561971961298
+    ],
+    "Qwen2.5-VL-7B": [
+     69.95577485380117,
+     79.63606915861111
+    ],
+    "Claude Sonnet 4": [
+     92.91540424580097,
+     100.396542508978
+    ],
+    "Gemini-2.5-Flash": [
+     58.84693730594232,
+     68.88155472005433
+    ],
+    "Qwen2.5-VL-32B": [
+     65.32343335841166,
+     75.30888381035295
+    ],
+    "InternVL2.5-8B": [
+     75.10460251046025,
+     86.32174921724697
+    ]
+   }
+  },
+  "all_A_uncert_graph_relabelled_D": {
+   "pooled_range": {
+    "w_A_b_VD": {
+     "min": 57.06984667802385,
+     "max": 96.11260053619303
+    },
+    "both_A": {
+     "min": 3.0831099195710454,
+     "max": 26.320272572402043
+    },
+    "both_VD": {
+     "min": 1.5987210231814548,
+     "max": 15.705765407554672
+    },
+    "other": {
+     "min": -2.783300198807157,
+     "max": 10.311750599520384
+    }
+   },
+   "graph": {
+    "GPT-4o": {
+     "w_A_b_VD": 9.210526315789474,
+     "both_VD": 58.55263157894737,
+     "both_A": 0.6578947368421053,
+     "other": 31.57894736842105
+    },
+    "Gemini-2.0-Flash": {
+     "w_A_b_VD": 15.384615384615385,
+     "both_VD": 57.34265734265734,
+     "both_A": 2.797202797202797,
+     "other": 24.475524475524477
+    },
+    "Qwen2.5-VL-7B": {
+     "w_A_b_VD": 11.224489795918368,
+     "both_VD": 82.65306122448979,
+     "both_A": 3.061224489795918,
+     "other": 3.061224489795918
+    },
+    "Claude Sonnet 4": {
+     "w_A_b_VD": 82.29166666666667,
+     "both_VD": 17.708333333333332,
+     "both_A": 1.0416666666666667,
+     "other": -1.0416666666666667
+    },
+    "Gemini-2.5-Flash": {
+     "w_A_b_VD": 47.97979797979798,
+     "both_VD": 12.626262626262626,
+     "both_A": 4.040404040404041,
+     "other": 35.35353535353536
+    },
+    "Qwen2.5-VL-32B": {
+     "w_A_b_VD": 7.4324324324324325,
+     "both_VD": 67.56756756756756,
+     "both_A": -0.6756756756756757,
+     "other": 25.675675675675677
+    },
+    "InternVL2.5-8B": {
+     "w_A_b_VD": 84.0,
+     "both_VD": 28.0,
+     "both_A": 4.0,
+     "other": -16.0
+    }
+   },
+   "pooled": {
+    "GPT-4o": {
+     "w_A_b_VD": 57.06984667802385,
+     "both_VD": 7.240204429301533,
+     "both_A": 26.320272572402043,
+     "other": 9.369676320272573
+    },
+    "Gemini-2.0-Flash": {
+     "w_A_b_VD": 64.73254759746146,
+     "both_VD": 7.43427017225748,
+     "both_A": 18.948322756119673,
+     "other": 8.884859474161377
+    },
+    "Qwen2.5-VL-7B": {
+     "w_A_b_VD": 69.5227765726681,
+     "both_VD": 8.893709327548807,
+     "both_A": 17.35357917570499,
+     "other": 4.2299349240780915
+    },
+    "Claude Sonnet 4": {
+     "w_A_b_VD": 96.11260053619303,
+     "both_VD": 2.4128686327077746,
+     "both_A": 3.0831099195710454,
+     "other": -1.6085790884718498
+    },
+    "Gemini-2.5-Flash": {
+     "w_A_b_VD": 63.069544364508396,
+     "both_VD": 1.5987210231814548,
+     "both_A": 25.019984012789767,
+     "other": 10.311750599520384
+    },
+    "Qwen2.5-VL-32B": {
+     "w_A_b_VD": 64.20626895854399,
+     "both_VD": 10.010111223458038,
+     "both_A": 16.78463094034378,
+     "other": 8.998988877654195
+    },
+    "InternVL2.5-8B": {
+     "w_A_b_VD": 80.11928429423459,
+     "both_VD": 15.705765407554672,
+     "both_A": 6.958250497017892,
+     "other": -2.783300198807157
+    }
+   },
+   "pooled_ci_w_A_b_VD": {
+    "GPT-4o": [
+     51.33307939053729,
+     62.71526038738692
+    ],
+    "Gemini-2.0-Flash": [
+     59.30811881522347,
+     69.9732350685446
+    ],
+    "Qwen2.5-VL-7B": [
+     64.21590966616981,
+     74.8641379575298
+    ],
+    "Claude Sonnet 4": [
+     92.385724441562,
+     100.0
+    ],
+    "Gemini-2.5-Flash": [
+     58.061748669160345,
+     68.12473036513462
+    ],
+    "Qwen2.5-VL-32B": [
+     58.426781316393075,
+     69.83546490941615
+    ],
+    "InternVL2.5-8B": [
+     74.36439641447477,
+     85.96121783941496
+    ]
+   }
+  }
+ },
+ "template_prior_check": {
+  "A_uncert": {
+   "n_pairs": 460,
+   "acc": 30.496894409937887,
+   "task_prior": 20.119565217391305,
+   "template_prior": 41.73913043478261
+  },
+  "A_cert": {
+   "n_pairs": 706,
+   "acc": 8.39740995548361,
+   "task_prior": 17.060906515580736,
+   "template_prior": 17.847025495750707
+  },
+  "drivers": {
+   "n_pairs": 164,
+   "acc": 54.70383275261324,
+   "task_prior": 11.859756097560975,
+   "template_prior": 73.17073170731707
+  },
+  "A_uncert_minus_drivers": {
+   "n_pairs": 296,
+   "acc": 17.084942084942085,
+   "task_prior": 24.695945945945944,
+   "template_prior": 24.324324324324323
+  }
+ }
+}

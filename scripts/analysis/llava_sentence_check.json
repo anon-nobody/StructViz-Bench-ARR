@@ -1,0 +1,91 @@
+{
+ "file": "results/review/v2sub_llava_ov_7b.jsonl",
+ "n_rows": 5480,
+ "dedupe": {
+  "rows_read": 5480,
+  "keys_ok": 5480,
+  "duplicates_replaced": 0,
+  "keys_error_only": 0,
+  "error_rows_total": 0
+ },
+ "sentence_rule": "more than 6 whitespace tokens",
+ "modalities": {
+  "tabular": {
+   "n_q_all": 354,
+   "n_q_gap_set": 185,
+   "per_format": {
+    "table_image": {
+     "sentence_rate": 19.774011299435028,
+     "em": 12.972972972972974,
+     "contain": 18.91891891891892
+    },
+    "text_only": {
+     "sentence_rate": 14.40677966101695,
+     "em": 15.135135135135135,
+     "contain": 18.37837837837838
+    },
+    "heatmap": {
+     "sentence_rate": 16.949152542372882,
+     "em": 21.08108108108108,
+     "contain": 21.62162162162162
+    },
+    "bar_chart": {
+     "sentence_rate": 53.954802259887,
+     "em": 2.7027027027027026,
+     "contain": 15.135135135135135
+    },
+    "scatter_plot": {
+     "sentence_rate": 61.5819209039548,
+     "em": 3.7837837837837838,
+     "contain": 15.135135135135135
+    }
+   },
+   "gap_em": {
+    "est": 18.37837837837838,
+    "best": "heatmap",
+    "worst": "bar_chart"
+   },
+   "gap_contain": {
+    "est": 6.486486486486486,
+    "best": "heatmap",
+    "worst": "bar_chart"
+   }
+  },
+  "graph": {
+   "n_q_all": 528,
+   "n_q_gap_set": 508,
+   "per_format": {
+    "node_link": {
+     "sentence_rate": 61.36363636363637,
+     "em": 9.05511811023622,
+     "contain": 18.11023622047244
+    },
+    "circular_layout": {
+     "sentence_rate": 61.93181818181818,
+     "em": 10.826771653543307,
+     "contain": 21.062992125984252
+    },
+    "adjacency_matrix": {
+     "sentence_rate": 75.18939393939394,
+     "em": 6.692913385826771,
+     "contain": 16.338582677165356
+    },
+    "text_only": {
+     "sentence_rate": 59.46969696969697,
+     "em": 8.26771653543307,
+     "contain": 18.89763779527559
+    }
+   },
+   "gap_em": {
+    "est": 4.133858267716536,
+    "best": "circular_layout",
+    "worst": "adjacency_matrix"
+   },
+   "gap_contain": {
+    "est": 4.724409448818896,
+    "best": "circular_layout",
+    "worst": "adjacency_matrix"
+   }
+  }
+ }
+}

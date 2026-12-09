@@ -1,0 +1,31 @@
+{
+ "subset_runs": {
+  "InternVL3.5-8B": {
+   "n_rows": 5480,
+   "hours": 1.1563905555555556
+  },
+  "Gemma-4-E4B": {
+   "n_rows": 5480,
+   "hours": 1.9538255555555555
+  },
+  "Qwen2.5-VL-3B": {
+   "n_rows": 5480,
+   "hours": 5.667671944444444
+  },
+  "Qwen2.5-VL-72B (AWQ)": {
+   "n_rows": 5480,
+   "hours": 10.745773055555556
+  },
+  "LLaVA-OneVision-7B": {
+   "n_rows": 5480,
+   "hours": 5.075286111111111
+  }
+ },
+ "subset_total_hours": 24.598947222222222,
+ "subset_queries_per_run": 5480,
+ "robustcqa_run": {
+  "n_queries": 6320,
+  "seconds": 7805,
+  "hours": 2.1680555555555556
+ }
+}

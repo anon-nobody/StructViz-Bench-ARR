@@ -1,0 +1,174 @@
+{
+ "definition": "see scripts/twins/scorer_check.py",
+ "n_pairs": 34080,
+ "scorer_vs_pairs_jsonl_mismatches": 0,
+ "by_suite_modality_class": {
+  "v1|graph|A": {
+   "n": 1166,
+   "raw": 706,
+   "scorer": 706,
+   "tolerant": 611
+  },
+  "v1|graph|C": {
+   "n": 608,
+   "raw": 4,
+   "scorer": 4,
+   "tolerant": 4
+  },
+  "v1|graph|D": {
+   "n": 749,
+   "raw": 5,
+   "scorer": 5,
+   "tolerant": 2
+  },
+  "v1|graph|V": {
+   "n": 117,
+   "raw": 6,
+   "scorer": 6,
+   "tolerant": 4
+  },
+  "v1|tabular|A": {
+   "n": 5017,
+   "raw": 3721,
+   "scorer": 3721,
+   "tolerant": 3622
+  },
+  "v1|tabular|D": {
+   "n": 2412,
+   "raw": 95,
+   "scorer": 95,
+   "tolerant": 80
+  },
+  "v1|tabular|V": {
+   "n": 1396,
+   "raw": 43,
+   "scorer": 43,
+   "tolerant": 4
+  },
+  "v1|timeseries|A": {
+   "n": 3309,
+   "raw": 2326,
+   "scorer": 2326,
+   "tolerant": 1839
+  },
+  "v1|timeseries|C": {
+   "n": 275,
+   "raw": 0,
+   "scorer": 0,
+   "tolerant": 0
+  },
+  "v1|timeseries|D": {
+   "n": 1114,
+   "raw": 36,
+   "scorer": 36,
+   "tolerant": 18
+  },
+  "v1|timeseries|V": {
+   "n": 547,
+   "raw": 52,
+   "scorer": 52,
+   "tolerant": 0
+  },
+  "v2|graph|C": {
+   "n": 760,
+   "raw": 0,
+   "scorer": 0,
+   "tolerant": 0
+  },
+  "v2|graph|D": {
+   "n": 2332,
+   "raw": 0,
+   "scorer": 0,
+   "tolerant": 0
+  },
+  "v2|graph|V": {
+   "n": 208,
+   "raw": 0,
+   "scorer": 0,
+   "tolerant": 0
+  },
+  "v2|tabular|A": {
+   "n": 1426,
+   "raw": 460,
+   "scorer": 460,
+   "tolerant": 448
+  },
+  "v2|tabular|D": {
+   "n": 5534,
+   "raw": 7,
+   "scorer": 7,
+   "tolerant": 3
+  },
+  "v2|tabular|V": {
+   "n": 1865,
+   "raw": 27,
+   "scorer": 27,
+   "tolerant": 2
+  },
+  "v2|timeseries|A": {
+   "n": 2434,
+   "raw": 1496,
+   "scorer": 1496,
+   "tolerant": 1020
+  },
+  "v2|timeseries|C": {
+   "n": 275,
+   "raw": 0,
+   "scorer": 0,
+   "tolerant": 0
+  },
+  "v2|timeseries|D": {
+   "n": 1664,
+   "raw": 37,
+   "scorer": 37,
+   "tolerant": 19
+  },
+  "v2|timeseries|V": {
+   "n": 872,
+   "raw": 52,
+   "scorer": 52,
+   "tolerant": 0
+  }
+ },
+ "scorer_certified_lost_under_tolerance": {
+  "v1|graph|A|clustering": 18,
+  "v1|graph|A|community": 38,
+  "v1|graph|A|degree_query": 22,
+  "v1|graph|A|edge_count": 17,
+  "v1|graph|D|clustering": 1,
+  "v1|graph|D|community": 2,
+  "v1|graph|V|degree_query": 2,
+  "v1|tabular|A|aggregation": 65,
+  "v1|tabular|A|value_extraction": 34,
+  "v1|tabular|D|aggregation": 15,
+  "v1|tabular|V|value_extraction": 39,
+  "v1|timeseries|A|forecasting": 16,
+  "v1|timeseries|A|mean_shift_magnitude": 18,
+  "v1|timeseries|A|oscillation_count": 16,
+  "v1|timeseries|A|peak_identification": 17,
+  "v1|timeseries|A|range_query": 92,
+  "v1|timeseries|A|threshold_count": 9,
+  "v1|timeseries|A|value_lookup": 319,
+  "v1|timeseries|D|oscillation_count": 5,
+  "v1|timeseries|D|peak_identification": 13,
+  "v1|timeseries|V|forecasting": 3,
+  "v1|timeseries|V|oscillation_count": 1,
+  "v1|timeseries|V|value_lookup": 48,
+  "v2|tabular|A|aggregation": 10,
+  "v2|tabular|A|value_extraction": 2,
+  "v2|tabular|D|aggregation": 4,
+  "v2|tabular|V|value_extraction": 25,
+  "v2|timeseries|A|forecasting": 16,
+  "v2|timeseries|A|mean_shift_magnitude": 18,
+  "v2|timeseries|A|oscillation_count": 7,
+  "v2|timeseries|A|peak_identification": 15,
+  "v2|timeseries|A|range_query": 92,
+  "v2|timeseries|A|threshold_count": 9,
+  "v2|timeseries|A|value_lookup": 319,
+  "v2|timeseries|D|oscillation_count": 5,
+  "v2|timeseries|D|peak_identification": 13,
+  "v2|timeseries|V|forecasting": 3,
+  "v2|timeseries|V|oscillation_count": 1,
+  "v2|timeseries|V|value_lookup": 48
+ }
+}

@@ -1,0 +1,1146 @@
+{
+ "n_scored": 6384,
+ "n_manifest": 6384,
+ "n_questions_mapped": 234,
+ "n_questions_all": 399,
+ "repo_metric": {
+  "family_acc_all": {
+   "annotations": [
+    0.8367346938775511,
+    245
+   ],
+   "area_plot": [
+    0.7014925373134329,
+    134
+   ],
+   "benchmark": [
+    0.8421052631578947,
+    399
+   ],
+   "color_random": [
+    0.7272727272727273,
+    264
+   ],
+   "color_scheme": [
+    0.6976744186046512,
+    258
+   ],
+   "data_pivot": [
+    0.6887966804979253,
+    241
+   ],
+   "font": [
+    0.6877637130801688,
+    237
+   ],
+   "grid": [
+    0.688,
+    250
+   ],
+   "hatching": [
+    0.6563706563706564,
+    259
+   ],
+   "horizontal": [
+    0.728,
+    125
+   ],
+   "horizontal_grouped": [
+    0.7027027027027027,
+    111
+   ],
+   "horizontal_stacked": [
+    0.4380165289256198,
+    121
+   ],
+   "legend_position": [
+    0.6872586872586872,
+    259
+   ],
+   "line_representation": [
+    0.6903765690376569,
+    239
+   ],
+   "log_scale": [
+    0.49173553719008267,
+    242
+   ],
+   "normal": [
+    0.6771653543307087,
+    254
+   ],
+   "only_data_color_scheme": [
+    0.631578947368421,
+    114
+   ],
+   "replacing_legend_with_labels": [
+    0.6240601503759399,
+    266
+   ],
+   "scaling": [
+    0.6483050847457628,
+    236
+   ],
+   "scatter_representation": [
+    0.6274509803921569,
+    255
+   ],
+   "stacked": [
+    0.5151515151515151,
+    99
+   ],
+   "stacked_area": [
+    0.37606837606837606,
+    117
+   ],
+   "stair_plot_normal": [
+    0.5758754863813229,
+    257
+   ],
+   "stair_plot_with_marker": [
+    0.6287878787878788,
+    264
+   ],
+   "stem_plot": [
+    0.691358024691358,
+    243
+   ],
+   "tick_orientation": [
+    0.7086614173228346,
+    254
+   ],
+   "tick_position": [
+    0.6033057851239669,
+    242
+   ]
+  },
+  "no_image_acc": 0.09774436090225563,
+  "annotated_vs_unannotated": {
+   "G_all_fullset": 0.19605332011347046,
+   "G_all_fullset_ci": [
+    0.16249277038750726,
+    0.22946135944256243
+   ],
+   "n_q_mapped": 234,
+   "primary": {
+    "G_all": 0.26745405591559435,
+    "G_all_ci": [
+     0.22021070097993176,
+     0.3167032575686422
+    ],
+    "G_present": 0.26738361353745965,
+    "G_present_ci": [
+     0.22014025860179706,
+     0.3166328151905075
+    ],
+    "share": 0.00026338122969771227,
+    "share_ci": [
+     0.0,
+     0.0008683145020494856
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1,
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.26745405591559435,
+    "G_all_ci": [
+     0.22021070097993176,
+     0.3167032575686422
+    ],
+    "G_present": 0.16417391250724583,
+    "G_present_ci": [
+     0.10867187092783043,
+     0.22075274120975594
+    ],
+    "share": 0.38616031846958654,
+    "share_ci": [
+     0.22486760655596014,
+     0.5584385583879068
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1694,
+    "verdict": "mixed"
+   },
+   "single_cell_secondary": {
+    "n_q": 188,
+    "G_all": 0.27412126880211984,
+    "G_present": 0.16687481643233854,
+    "share": 0.3912372536375476,
+    "share_ci": [
+     0.22739796646259872,
+     0.564892187387882
+    ]
+   }
+  },
+  "best_vs_worst": {
+   "d_F": {
+    "horizontal_grouped": 0.14285714285714285,
+    "normal": 0.21830985915492956,
+    "hatching": 0.2483221476510067,
+    "line_representation": 0.20437956204379562,
+    "scatter_representation": 0.2905405405405405,
+    "stem_plot": 0.23404255319148937,
+    "stair_plot_with_marker": 0.27631578947368424,
+    "data_pivot": 0.2642857142857143,
+    "legend_position": 0.22077922077922077,
+    "tick_orientation": 0.2,
+    "tick_position": 0.3049645390070922,
+    "grid": 0.19594594594594594,
+    "horizontal_stacked": 0.47435897435897434,
+    "only_data_color_scheme": 0.26153846153846155,
+    "color_random": 0.1794871794871795,
+    "color_scheme": 0.18181818181818182,
+    "stacked_area": 0.5068493150684932,
+    "annotations": 0.035211267605633804,
+    "scaling": 0.22916666666666666,
+    "stair_plot_normal": 0.3904109589041096,
+    "log_scale": 0.4864864864864865,
+    "font": 0.21739130434782608,
+    "horizontal": 0.18571428571428572,
+    "area_plot": 0.22666666666666666
+   },
+   "n_pairs": {
+    "horizontal_grouped": 63,
+    "normal": 142,
+    "hatching": 149,
+    "line_representation": 137,
+    "scatter_representation": 148,
+    "stem_plot": 141,
+    "stair_plot_with_marker": 152,
+    "data_pivot": 140,
+    "legend_position": 154,
+    "tick_orientation": 150,
+    "tick_position": 141,
+    "grid": 148,
+    "horizontal_stacked": 78,
+    "only_data_color_scheme": 65,
+    "color_random": 156,
+    "color_scheme": 154,
+    "stacked_area": 73,
+    "annotations": 142,
+    "scaling": 144,
+    "stair_plot_normal": 146,
+    "log_scale": 148,
+    "font": 138,
+    "horizontal": 70,
+    "area_plot": 75
+   },
+   "best": "annotations",
+   "worst": "stacked_area",
+   "primary": {
+    "G_all": 0.47163804746285937,
+    "G_all_ci": [
+     0.356586312679897,
+     0.5863182003807001
+    ],
+    "G_present": 0.47163804746285937,
+    "G_present_ci": [
+     0.356586312679897,
+     0.5863182003807001
+    ],
+    "share": 0.0,
+    "share_ci": [
+     0.0,
+     0.0
+    ],
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.47163804746285937,
+    "G_all_ci": [
+     0.356586312679897,
+     0.5863182003807001
+    ],
+    "G_present": 0.6368159203980099,
+    "G_present_ci": [
+     -0.03075748678802114,
+     0.9925345079115699
+    ],
+    "share": -0.35022168763464334,
+    "share_ci": [
+     -1.446742844943896,
+     1.0679549744041257
+    ],
+    "verdict": "mixed"
+   }
+  },
+  "acc_by_label": {
+   "A": {
+    "n": 1,
+    "acc": 0.0,
+    "prior_same_q": 0.0
+   },
+   "D": {
+    "n": 1650,
+    "acc": 0.5193939393939394,
+    "prior_same_q": 0.03515151515151515
+   },
+   "R": {
+    "n": 1387,
+    "acc": 0.7599134823359769,
+    "prior_same_q": 0.033886085075702954
+   },
+   "V": {
+    "n": 358,
+    "acc": 0.9050279329608939,
+    "prior_same_q": 0.027932960893854747
+   }
+  }
+ },
+ "chartqa_relaxed": {
+  "family_acc_all": {
+   "annotations": [
+    0.7836734693877551,
+    245
+   ],
+   "area_plot": [
+    0.7313432835820896,
+    134
+   ],
+   "benchmark": [
+    0.8070175438596491,
+    399
+   ],
+   "color_random": [
+    0.7234848484848485,
+    264
+   ],
+   "color_scheme": [
+    0.6976744186046512,
+    258
+   ],
+   "data_pivot": [
+    0.7053941908713693,
+    241
+   ],
+   "font": [
+    0.7130801687763713,
+    237
+   ],
+   "grid": [
+    0.68,
+    250
+   ],
+   "hatching": [
+    0.6640926640926641,
+    259
+   ],
+   "horizontal": [
+    0.752,
+    125
+   ],
+   "horizontal_grouped": [
+    0.7117117117117117,
+    111
+   ],
+   "horizontal_stacked": [
+    0.4214876033057851,
+    121
+   ],
+   "legend_position": [
+    0.667953667953668,
+    259
+   ],
+   "line_representation": [
+    0.6903765690376569,
+    239
+   ],
+   "log_scale": [
+    0.49173553719008267,
+    242
+   ],
+   "normal": [
+    0.6889763779527559,
+    254
+   ],
+   "only_data_color_scheme": [
+    0.6578947368421053,
+    114
+   ],
+   "replacing_legend_with_labels": [
+    0.6390977443609023,
+    266
+   ],
+   "scaling": [
+    0.6652542372881356,
+    236
+   ],
+   "scatter_representation": [
+    0.6313725490196078,
+    255
+   ],
+   "stacked": [
+    0.5050505050505051,
+    99
+   ],
+   "stacked_area": [
+    0.38461538461538464,
+    117
+   ],
+   "stair_plot_normal": [
+    0.5680933852140078,
+    257
+   ],
+   "stair_plot_with_marker": [
+    0.6287878787878788,
+    264
+   ],
+   "stem_plot": [
+    0.7037037037037037,
+    243
+   ],
+   "tick_orientation": [
+    0.7047244094488189,
+    254
+   ],
+   "tick_position": [
+    0.6198347107438017,
+    242
+   ]
+  },
+  "no_image_acc": 0.13784461152882205,
+  "annotated_vs_unannotated": {
+   "G_all_fullset": 0.15593929879644167,
+   "G_all_fullset_ci": [
+    0.12478724283235561,
+    0.18937660084276622
+   ],
+   "n_q_mapped": 234,
+   "primary": {
+    "G_all": 0.20431420431420433,
+    "G_all_ci": [
+     0.15787575138536677,
+     0.2525243808897655
+    ],
+    "G_present": 0.20424376193606963,
+    "G_present_ci": [
+     0.15780707006668548,
+     0.2524820176262484
+    ],
+    "share": 0.0003447747471652107,
+    "share_ci": [
+     0.0,
+     0.0011709805147591232
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1,
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.20431420431420433,
+    "G_all_ci": [
+     0.15787575138536677,
+     0.2525243808897655
+    ],
+    "G_present": 0.09608188108188108,
+    "G_present_ci": [
+     0.04189781863278235,
+     0.15153707614573875
+    ],
+    "share": 0.529734697573343,
+    "share_ci": [
+     0.31664685331339165,
+     0.7666156472259996
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1694,
+    "verdict": "H supported"
+   },
+   "single_cell_secondary": {
+    "n_q": 188,
+    "G_all": 0.1971689657859871,
+    "G_present": 0.09437548685336296,
+    "share": 0.5213471527978656,
+    "share_ci": [
+     0.28853790617379266,
+     0.782525618489451
+    ]
+   }
+  },
+  "best_vs_worst": {
+   "d_F": {
+    "horizontal_grouped": 0.1111111111111111,
+    "normal": 0.1267605633802817,
+    "hatching": 0.18120805369127516,
+    "line_representation": 0.145985401459854,
+    "scatter_representation": 0.22972972972972974,
+    "stem_plot": 0.1702127659574468,
+    "stair_plot_with_marker": 0.21052631578947367,
+    "data_pivot": 0.19285714285714287,
+    "legend_position": 0.15584415584415584,
+    "tick_orientation": 0.15333333333333332,
+    "tick_position": 0.23404255319148937,
+    "grid": 0.16216216216216217,
+    "horizontal_stacked": 0.41025641025641024,
+    "only_data_color_scheme": 0.15384615384615385,
+    "color_random": 0.12179487179487179,
+    "color_scheme": 0.12337662337662338,
+    "stacked_area": 0.4657534246575342,
+    "annotations": 0.056338028169014086,
+    "scaling": 0.1597222222222222,
+    "stair_plot_normal": 0.3356164383561644,
+    "log_scale": 0.43243243243243246,
+    "font": 0.15217391304347827,
+    "horizontal": 0.1,
+    "area_plot": 0.12
+   },
+   "n_pairs": {
+    "horizontal_grouped": 63,
+    "normal": 142,
+    "hatching": 149,
+    "line_representation": 137,
+    "scatter_representation": 148,
+    "stem_plot": 141,
+    "stair_plot_with_marker": 152,
+    "data_pivot": 140,
+    "legend_position": 154,
+    "tick_orientation": 150,
+    "tick_position": 141,
+    "grid": 148,
+    "horizontal_stacked": 78,
+    "only_data_color_scheme": 65,
+    "color_random": 156,
+    "color_scheme": 154,
+    "stacked_area": 73,
+    "annotations": 142,
+    "scaling": 144,
+    "stair_plot_normal": 146,
+    "log_scale": 148,
+    "font": 138,
+    "horizontal": 70,
+    "area_plot": 75
+   },
+   "best": "annotations",
+   "worst": "stacked_area",
+   "primary": {
+    "G_all": 0.40941539648852016,
+    "G_all_ci": [
+     0.29609498382328653,
+     0.5227300128949065
+    ],
+    "G_present": 0.40941539648852016,
+    "G_present_ci": [
+     0.29609498382328653,
+     0.5227300128949065
+    ],
+    "share": 0.0,
+    "share_ci": [
+     0.0,
+     0.0
+    ],
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.40941539648852016,
+    "G_all_ci": [
+     0.29609498382328653,
+     0.5227300128949065
+    ],
+    "G_present": 0.2810945273631841,
+    "G_present_ci": [
+     -0.08396679656221641,
+     0.9571274409044193
+    ],
+    "share": 0.3134246299135801,
+    "share_ci": [
+     -1.4337421127067538,
+     1.2333707772357336
+    ],
+    "verdict": "mixed"
+   }
+  },
+  "acc_by_label": {
+   "A": {
+    "n": 1,
+    "acc": 0.0,
+    "prior_same_q": 0.0
+   },
+   "D": {
+    "n": 1650,
+    "acc": 0.5230303030303031,
+    "prior_same_q": 0.03333333333333333
+   },
+   "R": {
+    "n": 1387,
+    "acc": 0.7527036770007209,
+    "prior_same_q": 0.035328046142754144
+   },
+   "V": {
+    "n": 358,
+    "acc": 0.8268156424581006,
+    "prior_same_q": 0.027932960893854747
+   }
+  }
+ },
+ "repo_metric_normalised": {
+  "family_acc_all": {
+   "annotations": [
+    0.8367346938775511,
+    245
+   ],
+   "area_plot": [
+    0.7238805970149254,
+    134
+   ],
+   "benchmark": [
+    0.8521303258145363,
+    399
+   ],
+   "color_random": [
+    0.7537878787878788,
+    264
+   ],
+   "color_scheme": [
+    0.7170542635658915,
+    258
+   ],
+   "data_pivot": [
+    0.7178423236514523,
+    241
+   ],
+   "font": [
+    0.7088607594936709,
+    237
+   ],
+   "grid": [
+    0.708,
+    250
+   ],
+   "hatching": [
+    0.6795366795366795,
+    259
+   ],
+   "horizontal": [
+    0.76,
+    125
+   ],
+   "horizontal_grouped": [
+    0.7297297297297297,
+    111
+   ],
+   "horizontal_stacked": [
+    0.4793388429752066,
+    121
+   ],
+   "legend_position": [
+    0.722007722007722,
+    259
+   ],
+   "line_representation": [
+    0.702928870292887,
+    239
+   ],
+   "log_scale": [
+    0.5082644628099173,
+    242
+   ],
+   "normal": [
+    0.7047244094488189,
+    254
+   ],
+   "only_data_color_scheme": [
+    0.6578947368421053,
+    114
+   ],
+   "replacing_legend_with_labels": [
+    0.6541353383458647,
+    266
+   ],
+   "scaling": [
+    0.6610169491525424,
+    236
+   ],
+   "scatter_representation": [
+    0.6470588235294118,
+    255
+   ],
+   "stacked": [
+    0.5252525252525253,
+    99
+   ],
+   "stacked_area": [
+    0.38461538461538464,
+    117
+   ],
+   "stair_plot_normal": [
+    0.5875486381322957,
+    257
+   ],
+   "stair_plot_with_marker": [
+    0.6439393939393939,
+    264
+   ],
+   "stem_plot": [
+    0.7037037037037037,
+    243
+   ],
+   "tick_orientation": [
+    0.7362204724409449,
+    254
+   ],
+   "tick_position": [
+    0.6198347107438017,
+    242
+   ]
+  },
+  "no_image_acc": 0.11027568922305764,
+  "annotated_vs_unannotated": {
+   "G_all_fullset": 0.18451348150596272,
+   "G_all_fullset_ci": [
+    0.1529217962488639,
+    0.2159395742102509
+   ],
+   "n_q_mapped": 234,
+   "primary": {
+    "G_all": 0.24291271406656023,
+    "G_all_ci": [
+     0.19914021164021165,
+     0.2886593641401333
+    ],
+    "G_present": 0.24263094455402145,
+    "G_present_ci": [
+     0.19881412213142982,
+     0.2885044887448733
+    ],
+    "share": 0.0011599619790241267,
+    "share_ci": [
+     0.0,
+     0.003966811016599142
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1,
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.24291271406656023,
+    "G_all_ci": [
+     0.19914021164021165,
+     0.2886593641401333
+    ],
+    "G_present": 0.13869692036358702,
+    "G_present_ci": [
+     0.09208699169065283,
+     0.18714881227762897
+    ],
+    "share": 0.42902568563956334,
+    "share_ci": [
+     0.2698758326233695,
+     0.5944491018540481
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1694,
+    "verdict": "mixed"
+   },
+   "single_cell_secondary": {
+    "n_q": 188,
+    "G_all": 0.2450948873821214,
+    "G_present": 0.13965572284156355,
+    "share": 0.43019732343975925,
+    "share_ci": [
+     0.2751128896174263,
+     0.5877568682914379
+    ]
+   }
+  },
+  "best_vs_worst": {
+   "d_F": {
+    "horizontal_grouped": 0.09523809523809523,
+    "normal": 0.18309859154929578,
+    "hatching": 0.2214765100671141,
+    "line_representation": 0.20437956204379562,
+    "scatter_representation": 0.2702702702702703,
+    "stem_plot": 0.23404255319148937,
+    "stair_plot_with_marker": 0.2565789473684211,
+    "data_pivot": 0.22142857142857142,
+    "legend_position": 0.18181818181818182,
+    "tick_orientation": 0.16666666666666666,
+    "tick_position": 0.2907801418439716,
+    "grid": 0.17567567567567569,
+    "horizontal_stacked": 0.41025641025641024,
+    "only_data_color_scheme": 0.2153846153846154,
+    "color_random": 0.15384615384615385,
+    "color_scheme": 0.16883116883116883,
+    "stacked_area": 0.4931506849315068,
+    "annotations": 0.035211267605633804,
+    "scaling": 0.2222222222222222,
+    "stair_plot_normal": 0.3698630136986301,
+    "log_scale": 0.47297297297297297,
+    "font": 0.18840579710144928,
+    "horizontal": 0.15714285714285714,
+    "area_plot": 0.21333333333333335
+   },
+   "n_pairs": {
+    "horizontal_grouped": 63,
+    "normal": 142,
+    "hatching": 149,
+    "line_representation": 137,
+    "scatter_representation": 148,
+    "stem_plot": 141,
+    "stair_plot_with_marker": 152,
+    "data_pivot": 140,
+    "legend_position": 154,
+    "tick_orientation": 150,
+    "tick_position": 141,
+    "grid": 148,
+    "horizontal_stacked": 78,
+    "only_data_color_scheme": 65,
+    "color_random": 156,
+    "color_scheme": 154,
+    "stacked_area": 73,
+    "annotations": 142,
+    "scaling": 144,
+    "stair_plot_normal": 146,
+    "log_scale": 148,
+    "font": 138,
+    "horizontal": 70,
+    "area_plot": 75
+   },
+   "best": "annotations",
+   "worst": "stacked_area",
+   "primary": {
+    "G_all": 0.457939417325873,
+    "G_all_ci": [
+     0.3443791368595449,
+     0.5708067810457517
+    ],
+    "G_present": 0.457939417325873,
+    "G_present_ci": [
+     0.3443791368595449,
+     0.5708067810457517
+    ],
+    "share": 0.0,
+    "share_ci": [
+     0.0,
+     0.0
+    ],
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.457939417325873,
+    "G_all_ci": [
+     0.3443791368595449,
+     0.5708067810457517
+    ],
+    "G_present": 0.6368159203980099,
+    "G_present_ci": [
+     -0.03075748678802114,
+     0.9925345079115699
+    ],
+    "share": -0.3906117191585783,
+    "share_ci": [
+     -1.5399821165365395,
+     1.070280315459436
+    ],
+    "verdict": "mixed"
+   }
+  },
+  "acc_by_label": {
+   "A": {
+    "n": 1,
+    "acc": 0.0,
+    "prior_same_q": 0.0
+   },
+   "D": {
+    "n": 1650,
+    "acc": 0.5484848484848485,
+    "prior_same_q": 0.06484848484848485
+   },
+   "R": {
+    "n": 1387,
+    "acc": 0.7966834895457823,
+    "prior_same_q": 0.043258832011535686
+   },
+   "V": {
+    "n": 358,
+    "acc": 0.9106145251396648,
+    "prior_same_q": 0.05307262569832402
+   }
+  }
+ },
+ "chartqa_relaxed_normalised": {
+  "family_acc_all": {
+   "annotations": [
+    0.8,
+    245
+   ],
+   "area_plot": [
+    0.753731343283582,
+    134
+   ],
+   "benchmark": [
+    0.8245614035087719,
+    399
+   ],
+   "color_random": [
+    0.7575757575757576,
+    264
+   ],
+   "color_scheme": [
+    0.7248062015503876,
+    258
+   ],
+   "data_pivot": [
+    0.7385892116182573,
+    241
+   ],
+   "font": [
+    0.7383966244725738,
+    237
+   ],
+   "grid": [
+    0.712,
+    250
+   ],
+   "hatching": [
+    0.6911196911196911,
+    259
+   ],
+   "horizontal": [
+    0.784,
+    125
+   ],
+   "horizontal_grouped": [
+    0.7387387387387387,
+    111
+   ],
+   "horizontal_stacked": [
+    0.47107438016528924,
+    121
+   ],
+   "legend_position": [
+    0.7142857142857143,
+    259
+   ],
+   "line_representation": [
+    0.7071129707112971,
+    239
+   ],
+   "log_scale": [
+    0.5165289256198347,
+    242
+   ],
+   "normal": [
+    0.7244094488188977,
+    254
+   ],
+   "only_data_color_scheme": [
+    0.6842105263157895,
+    114
+   ],
+   "replacing_legend_with_labels": [
+    0.6729323308270677,
+    266
+   ],
+   "scaling": [
+    0.6779661016949152,
+    236
+   ],
+   "scatter_representation": [
+    0.6549019607843137,
+    255
+   ],
+   "stacked": [
+    0.5252525252525253,
+    99
+   ],
+   "stacked_area": [
+    0.39316239316239315,
+    117
+   ],
+   "stair_plot_normal": [
+    0.5836575875486382,
+    257
+   ],
+   "stair_plot_with_marker": [
+    0.6477272727272727,
+    264
+   ],
+   "stem_plot": [
+    0.7160493827160493,
+    243
+   ],
+   "tick_orientation": [
+    0.7401574803149606,
+    254
+   ],
+   "tick_position": [
+    0.6446280991735537,
+    242
+   ]
+  },
+  "no_image_acc": 0.15037593984962405,
+  "annotated_vs_unannotated": {
+   "G_all_fullset": 0.14665785342477072,
+   "G_all_fullset_ci": [
+    0.1173121677820926,
+    0.1768166983392547
+   ],
+   "n_q_mapped": 234,
+   "primary": {
+    "G_all": 0.1834319526627219,
+    "G_all_ci": [
+     0.14162577095269402,
+     0.22829689896997588
+    ],
+    "G_present": 0.18315018315018317,
+    "G_present_ci": [
+     0.14138881061957984,
+     0.22808077784039324
+    ],
+    "share": 0.001536098310291778,
+    "share_ci": [
+     0.0,
+     0.005354895893436944
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1,
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.1834319526627219,
+    "G_all_ci": [
+     0.14162577095269402,
+     0.22829689896997588
+    ],
+    "G_present": 0.07458917625584292,
+    "G_present_ci": [
+     0.034176990733564006,
+     0.11673940552412035
+    ],
+    "share": 0.5933686842826628,
+    "share_ci": [
+     0.40119609301228837,
+     0.7944608924313341
+    ],
+    "n_contrast_pairs": 3020,
+    "n_contrast_pairs_with_absent": 1694,
+    "verdict": "H supported"
+   },
+   "single_cell_secondary": {
+    "n_q": 188,
+    "G_all": 0.17269698386719665,
+    "G_present": 0.07191638253585156,
+    "share": 0.5835689719332041,
+    "share_ci": [
+     0.3665088342959533,
+     0.8060898895906962
+    ]
+   }
+  },
+  "best_vs_worst": {
+   "d_F": {
+    "horizontal_grouped": 0.07936507936507936,
+    "normal": 0.09859154929577464,
+    "hatching": 0.1610738255033557,
+    "line_representation": 0.15328467153284672,
+    "scatter_representation": 0.21621621621621623,
+    "stem_plot": 0.1773049645390071,
+    "stair_plot_with_marker": 0.19736842105263158,
+    "data_pivot": 0.15714285714285714,
+    "legend_position": 0.11038961038961038,
+    "tick_orientation": 0.12,
+    "tick_position": 0.2198581560283688,
+    "grid": 0.12837837837837837,
+    "horizontal_stacked": 0.3333333333333333,
+    "only_data_color_scheme": 0.1076923076923077,
+    "color_random": 0.09615384615384616,
+    "color_scheme": 0.1038961038961039,
+    "stacked_area": 0.4657534246575342,
+    "annotations": 0.04929577464788732,
+    "scaling": 0.16666666666666666,
+    "stair_plot_normal": 0.3219178082191781,
+    "log_scale": 0.42567567567567566,
+    "font": 0.13043478260869565,
+    "horizontal": 0.08571428571428572,
+    "area_plot": 0.12
+   },
+   "n_pairs": {
+    "horizontal_grouped": 63,
+    "normal": 142,
+    "hatching": 149,
+    "line_representation": 137,
+    "scatter_representation": 148,
+    "stem_plot": 141,
+    "stair_plot_with_marker": 152,
+    "data_pivot": 140,
+    "legend_position": 154,
+    "tick_orientation": 150,
+    "tick_position": 141,
+    "grid": 148,
+    "horizontal_stacked": 78,
+    "only_data_color_scheme": 65,
+    "color_random": 156,
+    "color_scheme": 154,
+    "stacked_area": 73,
+    "annotations": 142,
+    "scaling": 144,
+    "stair_plot_normal": 146,
+    "log_scale": 148,
+    "font": 138,
+    "horizontal": 70,
+    "area_plot": 75
+   },
+   "best": "annotations",
+   "worst": "stacked_area",
+   "primary": {
+    "G_all": 0.4164576500096469,
+    "G_all_ci": [
+     0.30235063178241495,
+     0.5306176197855959
+    ],
+    "G_present": 0.4164576500096469,
+    "G_present_ci": [
+     0.30235063178241495,
+     0.5306176197855959
+    ],
+    "share": 0.0,
+    "share_ci": [
+     0.0,
+     0.0
+    ],
+    "verdict": "H dead"
+   },
+   "secondary": {
+    "G_all": 0.4164576500096469,
+    "G_all_ci": [
+     0.30235063178241495,
+     0.5306176197855959
+    ],
+    "G_present": 0.2885572139303482,
+    "G_present_ci": [
+     -0.07377049180327869,
+     0.9647762461292578
+    ],
+    "share": 0.30711510780588613,
+    "share_ci": [
+     -1.4268848171073174,
+     1.2020164827898616
+    ],
+    "verdict": "mixed"
+   }
+  },
+  "acc_by_label": {
+   "A": {
+    "n": 1,
+    "acc": 0.0,
+    "prior_same_q": 0.0
+   },
+   "D": {
+    "n": 1650,
+    "acc": 0.5563636363636364,
+    "prior_same_q": 0.06303030303030303
+   },
+   "R": {
+    "n": 1387,
+    "acc": 0.8053352559480894,
+    "prior_same_q": 0.044700793078586876
+   },
+   "V": {
+    "n": 358,
+    "acc": 0.8491620111731844,
+    "prior_same_q": 0.05307262569832402
+   }
+  }
+ }
+}

@@ -1,0 +1,1280 @@
+{
+ "definition": "H1, the information upper bound: on absent (A) pairs no model should beat the question-only\nprior. Every cell where accuracy is significantly ABOVE the prior is an audit error or a leak.\n\nStdlib only; no inference.\n\n    python scripts/analysis/h1_bound.py\n\nPairs: v1 = the seven default-suite models (results/full_*.jsonl) with the v1 answerability\nclasses (scripts/analysis/answerability.py, default rules: the paper's \"absent\" pairs);\nv2 = the seven expressive-suite entries of v2_multimodel.MODELS with the strict v2 classes\n(v2_analysis.classify_v2 + strictify_v2), subset models on their 1,096 subset questions.\nScore: canonical_em (scoring.py). Prior: the question-only cross-validated prior per question\n(review_common.cv_prior_per_question: template majority answer learned on half of the objects,\n20 seeds), so EM and prior are compared on identical (question, format) pairs.\n\nPer model x modality x suite: d = mean(EM - prior) over A pairs; object-cluster bootstrap\n(cluster = data_id, B=10000, random.Random(0)) two-sided 95% CI and one-sided p =\n(#{d* <= 0} + 1) / (B + 1); \"significantly above\" = one-sided p < 0.05, also reported after\nHolm correction over all cells. For every cell above the prior (raw p < 0.05): EM - prior by\n(task, format) on its A pairs and up to five correct examples.\n\nWrites scripts/analysis/h1_bound_results.json and paper_tables/tab_h1_bound.tex.\n",
+ "cells": [
+  {
+   "suite": "v1",
+   "model": "GPT-4o",
+   "modality": "tabular",
+   "n": 5058,
+   "n_obj": 156,
+   "em": 19.84974298141558,
+   "prior": 20.277777777777782,
+   "diff": -0.4280347963621983,
+   "lo": -1.9191223801143846,
+   "hi": 1.0208259203343242,
+   "p_one_sided": 0.714928507149285,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "GPT-4o",
+   "modality": "timeseries",
+   "n": 3519,
+   "n_obj": 107,
+   "em": 18.584825234441603,
+   "prior": 25.902244955953396,
+   "diff": -7.3174197215117935,
+   "lo": -9.136899776529434,
+   "hi": -5.38409965077589,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "GPT-4o",
+   "modality": "graph",
+   "n": 1177,
+   "n_obj": 36,
+   "em": 21.920135938827528,
+   "prior": 18.232795242141037,
+   "diff": 3.687340696686492,
+   "lo": -0.07342095936638024,
+   "hi": 7.0223306855019025,
+   "p_one_sided": 0.027497250274972504,
+   "by_task_format": [
+    {
+     "task": "degree_query",
+     "format": "text_only",
+     "n": 97,
+     "em": 25.77319587628866,
+     "em_minus_prior": 18.45360824742268
+    },
+    {
+     "task": "counterfactual",
+     "format": "node_link",
+     "n": 19,
+     "em": 94.73684210526316,
+     "em_minus_prior": 84.21052631578948
+    },
+    {
+     "task": "counterfactual",
+     "format": "circular_layout",
+     "n": 19,
+     "em": 94.73684210526316,
+     "em_minus_prior": 84.21052631578948
+    },
+    {
+     "task": "counterfactual",
+     "format": "text_only",
+     "n": 18,
+     "em": 88.88888888888889,
+     "em_minus_prior": 83.33333333333333
+    },
+    {
+     "task": "counterfactual",
+     "format": "adjacency_matrix",
+     "n": 19,
+     "em": 78.94736842105263,
+     "em_minus_prior": 68.42105263157895
+    },
+    {
+     "task": "community",
+     "format": "text_only",
+     "n": 87,
+     "em": 47.12643678160919,
+     "em_minus_prior": 9.137931034482758
+    },
+    {
+     "task": "centrality",
+     "format": "text_only",
+     "n": 33,
+     "em": 30.303030303030305,
+     "em_minus_prior": 9.090909090909092
+    },
+    {
+     "task": "shortest_path",
+     "format": "text_only",
+     "n": 33,
+     "em": 39.39393939393939,
+     "em_minus_prior": 8.333333333333334
+    },
+    {
+     "task": "bipartite_check",
+     "format": "text_only",
+     "n": 18,
+     "em": 66.66666666666667,
+     "em_minus_prior": 11.388888888888888
+    },
+    {
+     "task": "edge_count",
+     "format": "text_only",
+     "n": 18,
+     "em": 11.11111111111111,
+     "em_minus_prior": 8.88888888888889
+    },
+    {
+     "task": "cycle_detection",
+     "format": "text_only",
+     "n": 18,
+     "em": 88.88888888888889,
+     "em_minus_prior": 5.555555555555555
+    },
+    {
+     "task": "degree_query",
+     "format": "adjacency_matrix",
+     "n": 191,
+     "em": 12.565445026178011,
+     "em_minus_prior": 0.2617801047120418
+    },
+    {
+     "task": "diameter",
+     "format": "text_only",
+     "n": 18,
+     "em": 5.555555555555555,
+     "em_minus_prior": -4.444444444444445
+    },
+    {
+     "task": "degree_query",
+     "format": "node_link",
+     "n": 185,
+     "em": 11.35135135135135,
+     "em_minus_prior": -0.864864864864865
+    },
+    {
+     "task": "shortest_path",
+     "format": "circular_layout",
+     "n": 30,
+     "em": 20.0,
+     "em_minus_prior": -10.166666666666666
+    },
+    {
+     "task": "clustering",
+     "format": "text_only",
+     "n": 35,
+     "em": 8.571428571428571,
+     "em_minus_prior": -11.428571428571429
+    },
+    {
+     "task": "shortest_path",
+     "format": "node_link",
+     "n": 30,
+     "em": 10.0,
+     "em_minus_prior": -20.166666666666668
+    },
+    {
+     "task": "centrality",
+     "format": "node_link",
+     "n": 30,
+     "em": 0.0,
+     "em_minus_prior": -20.666666666666668
+    },
+    {
+     "task": "centrality",
+     "format": "circular_layout",
+     "n": 30,
+     "em": 0.0,
+     "em_minus_prior": -20.666666666666668
+    },
+    {
+     "task": "centrality",
+     "format": "adjacency_matrix",
+     "n": 32,
+     "em": 0.0,
+     "em_minus_prior": -22.1875
+    },
+    {
+     "task": "degree_query",
+     "format": "circular_layout",
+     "n": 185,
+     "em": 7.5675675675675675,
+     "em_minus_prior": -4.648648648648648
+    },
+    {
+     "task": "shortest_path",
+     "format": "adjacency_matrix",
+     "n": 32,
+     "em": 0.0,
+     "em_minus_prior": -30.46875
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "graph_001624::difficulty=2-hop",
+     "format": "text_only",
+     "question": "Which node has the highest degree?",
+     "key": "6",
+     "prediction": "6",
+     "prior_hit": 0.05
+    },
+    {
+     "question_id": "graph_000128::difficulty=1-hop",
+     "format": "text_only",
+     "question": "What is the degree of node 55?",
+     "key": "4",
+     "prediction": "4",
+     "prior_hit": 0.9
+    },
+    {
+     "question_id": "graph_001514::difficulty=2-hop",
+     "format": "text_only",
+     "question": "Which node has the highest degree?",
+     "key": "10",
+     "prediction": "10",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "graph_000083::difficulty=2-hop",
+     "format": "text_only",
+     "question": "Which node has the highest degree?",
+     "key": "4",
+     "prediction": "4",
+     "prior_hit": 0.85
+    },
+    {
+     "question_id": "graph_000108::difficulty=2-hop",
+     "format": "text_only",
+     "question": "Which node has the highest degree?",
+     "key": "0",
+     "prediction": "0",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "graph_000133::difficulty=2-hop",
+     "format": "text_only",
+     "question": "Which node has the highest degree?",
+     "key": "0",
+     "prediction": "0",
+     "prior_hit": 0.0
+    }
+   ],
+   "p_holm": 0.76992300769923
+  },
+  {
+   "suite": "v1",
+   "model": "Gemini-2.0-Flash",
+   "modality": "tabular",
+   "n": 5058,
+   "n_obj": 156,
+   "em": 20.502174772637407,
+   "prior": 20.277777777777782,
+   "diff": 0.22439699485962844,
+   "lo": -1.4420461186971998,
+   "hi": 1.786131601797674,
+   "p_one_sided": 0.4026597340265973,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Gemini-2.0-Flash",
+   "modality": "timeseries",
+   "n": 3519,
+   "n_obj": 107,
+   "em": 23.529411764705884,
+   "prior": 25.902244955953396,
+   "diff": -2.3728331912475134,
+   "lo": -3.597838262912462,
+   "hi": -1.0786733978542524,
+   "p_one_sided": 0.9997000299970003,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Gemini-2.0-Flash",
+   "modality": "graph",
+   "n": 1177,
+   "n_obj": 36,
+   "em": 18.776550552251486,
+   "prior": 18.232795242141037,
+   "diff": 0.5437553101104506,
+   "lo": -3.01956569664903,
+   "hi": 3.6491447649107838,
+   "p_one_sided": 0.36946305369463056,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Qwen2.5-VL-7B",
+   "modality": "tabular",
+   "n": 5058,
+   "n_obj": 156,
+   "em": 18.584420719652037,
+   "prior": 20.277777777777782,
+   "diff": -1.693357058125741,
+   "lo": -3.2650314697290104,
+   "hi": -0.14523425438123633,
+   "p_one_sided": 0.9844015598440156,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Qwen2.5-VL-7B",
+   "modality": "timeseries",
+   "n": 3519,
+   "n_obj": 107,
+   "em": 22.904234157431087,
+   "prior": 25.902244955953396,
+   "diff": -2.9980107985223077,
+   "lo": -4.4722878094121175,
+   "hi": -1.5169743358624384,
+   "p_one_sided": 0.9999000099990001,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Qwen2.5-VL-7B",
+   "modality": "graph",
+   "n": 1177,
+   "n_obj": 36,
+   "em": 11.639762107051826,
+   "prior": 18.232795242141037,
+   "diff": -6.593033135089209,
+   "lo": -10.095084524179352,
+   "hi": -3.5226808260939957,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Claude Sonnet 4",
+   "modality": "tabular",
+   "n": 5058,
+   "n_obj": 156,
+   "em": 12.238038750494267,
+   "prior": 20.277777777777782,
+   "diff": -8.039739027283511,
+   "lo": -9.520765082458784,
+   "hi": -6.4317176994766,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Claude Sonnet 4",
+   "modality": "timeseries",
+   "n": 3519,
+   "n_obj": 107,
+   "em": 12.105711849957375,
+   "prior": 25.902244955953396,
+   "diff": -13.796533105996021,
+   "lo": -16.203557502342818,
+   "hi": -11.225019283372209,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Claude Sonnet 4",
+   "modality": "graph",
+   "n": 1177,
+   "n_obj": 36,
+   "em": 19.626168224299064,
+   "prior": 18.232795242141037,
+   "diff": 1.3933729821580287,
+   "lo": -2.1841230503675164,
+   "hi": 4.589556494485927,
+   "p_one_sided": 0.20657934206579343,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Gemini-2.5-Flash",
+   "modality": "tabular",
+   "n": 5058,
+   "n_obj": 156,
+   "em": 18.544879398971926,
+   "prior": 20.277777777777782,
+   "diff": -1.732898378805852,
+   "lo": -3.397950343254447,
+   "hi": -0.0952365989753717,
+   "p_one_sided": 0.9812018798120188,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Gemini-2.5-Flash",
+   "modality": "timeseries",
+   "n": 3519,
+   "n_obj": 107,
+   "em": 20.829781187837455,
+   "prior": 25.902244955953396,
+   "diff": -5.072463768115942,
+   "lo": -6.64033531847655,
+   "hi": -3.4104417159282217,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Gemini-2.5-Flash",
+   "modality": "graph",
+   "n": 1177,
+   "n_obj": 36,
+   "em": 20.135938827527614,
+   "prior": 18.232795242141037,
+   "diff": 1.9031435853865761,
+   "lo": -1.276912381166821,
+   "hi": 4.862424215798258,
+   "p_one_sided": 0.11348865113488651,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Qwen2.5-VL-32B",
+   "modality": "tabular",
+   "n": 5058,
+   "n_obj": 156,
+   "em": 16.073546856465008,
+   "prior": 20.277777777777782,
+   "diff": -4.204230921312772,
+   "lo": -5.564423252489923,
+   "hi": -2.90260165875723,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Qwen2.5-VL-32B",
+   "modality": "timeseries",
+   "n": 3519,
+   "n_obj": 107,
+   "em": 22.25063938618926,
+   "prior": 25.902244955953396,
+   "diff": -3.6516055697641376,
+   "lo": -5.373113279337226,
+   "hi": -1.9880851868509277,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "Qwen2.5-VL-32B",
+   "modality": "graph",
+   "n": 1177,
+   "n_obj": 36,
+   "em": 20.985556499575193,
+   "prior": 18.232795242141037,
+   "diff": 2.7527612574341545,
+   "lo": -0.6082277826192493,
+   "hi": 6.192640734685051,
+   "p_one_sided": 0.05349465053494651,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "InternVL2.5-8B",
+   "modality": "tabular",
+   "n": 5058,
+   "n_obj": 156,
+   "em": 12.238038750494267,
+   "prior": 20.277777777777782,
+   "diff": -8.039739027283511,
+   "lo": -9.913781653350009,
+   "hi": -6.1222725755707454,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "InternVL2.5-8B",
+   "modality": "timeseries",
+   "n": 3519,
+   "n_obj": 107,
+   "em": 14.720090934924695,
+   "prior": 25.902244955953396,
+   "diff": -11.182154021028701,
+   "lo": -13.295234220985007,
+   "hi": -8.943568069685972,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v1",
+   "model": "InternVL2.5-8B",
+   "modality": "graph",
+   "n": 1177,
+   "n_obj": 36,
+   "em": 6.457094307561597,
+   "prior": 18.232795242141037,
+   "diff": -11.77570093457944,
+   "lo": -15.688417453839318,
+   "hi": -8.015999185200648,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-7B",
+   "modality": "tabular",
+   "n": 1594,
+   "n_obj": 156,
+   "em": 16.813048933500628,
+   "prior": 17.644291091593477,
+   "diff": -0.8312421580928482,
+   "lo": -2.63231699751861,
+   "hi": 0.9383061657061819,
+   "p_one_sided": 0.8228177182281772,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-7B",
+   "modality": "timeseries",
+   "n": 2855,
+   "n_obj": 107,
+   "em": 17.302977232924693,
+   "prior": 17.591943957968475,
+   "diff": -0.2889667250437829,
+   "lo": -1.6199125075004663,
+   "hi": 1.1365419780411563,
+   "p_one_sided": 0.6642335766423357,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-7B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-32B",
+   "modality": "tabular",
+   "n": 1594,
+   "n_obj": 156,
+   "em": 17.44040150564617,
+   "prior": 17.644291091593477,
+   "diff": -0.20388958594730242,
+   "lo": -1.898164775487543,
+   "hi": 1.5085612760015743,
+   "p_one_sided": 0.5964403559644036,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-32B",
+   "modality": "timeseries",
+   "n": 2855,
+   "n_obj": 107,
+   "em": 16.07705779334501,
+   "prior": 17.591943957968475,
+   "diff": -1.5148861646234673,
+   "lo": -3.263314934271456,
+   "hi": 0.2687812935173118,
+   "p_one_sided": 0.9531046895310469,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-32B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen3-VL-8B",
+   "modality": "tabular",
+   "n": 1594,
+   "n_obj": 156,
+   "em": 17.754077791718945,
+   "prior": 17.644291091593477,
+   "diff": 0.10978670012547048,
+   "lo": -1.6882629657448305,
+   "hi": 1.9950255567725437,
+   "p_one_sided": 0.45425457454254575,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen3-VL-8B",
+   "modality": "timeseries",
+   "n": 2855,
+   "n_obj": 107,
+   "em": 10.507880910683012,
+   "prior": 17.591943957968475,
+   "diff": -7.084063047285464,
+   "lo": -9.21960389397127,
+   "hi": -4.760201911369902,
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen3-VL-8B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2-4B",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 5.325443786982248,
+   "prior": 0.9467455621301775,
+   "diff": 4.378698224852071,
+   "lo": 1.2352852586817857,
+   "hi": 8.160992596921878,
+   "p_one_sided": 0.0012998700129987,
+   "by_task_format": [
+    {
+     "task": "value_extraction",
+     "format": "scatter_plot",
+     "n": 168,
+     "em": 4.761904761904762,
+     "em_minus_prior": 4.375
+    },
+    {
+     "task": "correlation",
+     "format": "scatter_plot",
+     "n": 1,
+     "em": 100.0,
+     "em_minus_prior": 5.000000000000004
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "tabular_000979::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'caption' in row 0?",
+     "key": "3.5",
+     "prediction": "3.5",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000706::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'En\u2192It avg' in row 0?",
+     "key": "48.13",
+     "prediction": "48.13",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001184::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Hyper parameters Num. Feature maps' in row 0?",
+     "key": "1000.0",
+     "prediction": "1000",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000858::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'MUC P' in row 0?",
+     "key": "83.0",
+     "prediction": "83.0",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000511::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Add' in row 0?",
+     "key": "0.0",
+     "prediction": "0.00",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001165::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Accuracy' in row 0?",
+     "key": "100.0",
+     "prediction": "100.0",
+     "prior_hit": 0.0
+    }
+   ],
+   "p_holm": 0.0402959704029597
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2-4B",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2-4B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2-8B",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 4.1420118343195265,
+   "prior": 0.9467455621301775,
+   "diff": 3.195266272189349,
+   "lo": 0.28895751260999236,
+   "hi": 6.382432671863924,
+   "p_one_sided": 0.0170982901709829,
+   "by_task_format": [
+    {
+     "task": "value_extraction",
+     "format": "scatter_plot",
+     "n": 168,
+     "em": 4.166666666666667,
+     "em_minus_prior": 3.7797619047619047
+    },
+    {
+     "task": "correlation",
+     "format": "scatter_plot",
+     "n": 1,
+     "em": 0.0,
+     "em_minus_prior": -95.0
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "tabular_001078::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Good' in row 0?",
+     "key": "26.0",
+     "prediction": "26",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001025::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Efficiency W' in row 0?",
+     "key": "55.0",
+     "prediction": "55.0",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001663::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of '[EMPTY]' in row 0?",
+     "key": "1.0",
+     "prediction": "1",
+     "prior_hit": 0.15
+    },
+    {
+     "question_id": "tabular_001203::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'App' in row 0?",
+     "key": "2.5",
+     "prediction": "2.50",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000858::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'MUC P' in row 0?",
+     "key": "83.0",
+     "prediction": "83.0",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000511::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Add' in row 0?",
+     "key": "0.0",
+     "prediction": "0.00",
+     "prior_hit": 0.0
+    }
+   ],
+   "p_holm": 0.4958504149585041
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2-8B",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2-8B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2.5-8B (6 tiles)",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 5.9171597633136095,
+   "prior": 0.9467455621301775,
+   "diff": 4.970414201183432,
+   "lo": 1.347305389221557,
+   "hi": 9.058823529411764,
+   "p_one_sided": 0.0030996900309969004,
+   "by_task_format": [
+    {
+     "task": "value_extraction",
+     "format": "scatter_plot",
+     "n": 168,
+     "em": 5.9523809523809526,
+     "em_minus_prior": 5.565476190476191
+    },
+    {
+     "task": "correlation",
+     "format": "scatter_plot",
+     "n": 1,
+     "em": 0.0,
+     "em_minus_prior": -95.0
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "tabular_001078::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Good' in row 0?",
+     "key": "26.0",
+     "prediction": "26",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001155::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Ours Better(%)' in row 0?",
+     "key": "62.0",
+     "prediction": "62",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000706::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'En\u2192It avg' in row 0?",
+     "key": "48.13",
+     "prediction": "48.13",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001025::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Efficiency W' in row 0?",
+     "key": "55.0",
+     "prediction": "55.0",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000887::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'MSCOCO spice' in row 0?",
+     "key": "18.4",
+     "prediction": "18.4",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000858::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'MUC P' in row 0?",
+     "key": "83.0",
+     "prediction": "83.0",
+     "prior_hit": 0.0
+    }
+   ],
+   "p_holm": 0.09299070092990701
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2.5-8B (6 tiles)",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2.5-8B (6 tiles)",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL3.5-8B",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 15.384615384615385,
+   "prior": 0.9467455621301775,
+   "diff": 14.437869822485206,
+   "lo": 9.112345269672856,
+   "hi": 20.14619883040936,
+   "p_one_sided": 9.999000099990002e-05,
+   "by_task_format": [
+    {
+     "task": "value_extraction",
+     "format": "scatter_plot",
+     "n": 168,
+     "em": 14.880952380952381,
+     "em_minus_prior": 14.494047619047619
+    },
+    {
+     "task": "correlation",
+     "format": "scatter_plot",
+     "n": 1,
+     "em": 100.0,
+     "em_minus_prior": 5.000000000000004
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "tabular_001166::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Fleiss\u2019 kappa k' in row 0?",
+     "key": "0.973",
+     "prediction": "0.973",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000979::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'caption' in row 0?",
+     "key": "3.5",
+     "prediction": "3.5",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001078::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Good' in row 0?",
+     "key": "26.0",
+     "prediction": "26",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000868::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'BiLSTM' in row 0?",
+     "key": "0.88",
+     "prediction": "0.88",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001416::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'B' in row 0?",
+     "key": "25.5",
+     "prediction": "25.5",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000950::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Batch size' in row 0?",
+     "key": "1.0",
+     "prediction": "1.0",
+     "prior_hit": 0.1
+    }
+   ],
+   "p_holm": 0.0034996500349965005
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL3.5-8B",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL3.5-8B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Gemma-4-E4B",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 20.118343195266274,
+   "prior": 0.9467455621301775,
+   "diff": 19.171597633136095,
+   "lo": 12.930912029780567,
+   "hi": 25.441241733379744,
+   "p_one_sided": 9.999000099990002e-05,
+   "by_task_format": [
+    {
+     "task": "value_extraction",
+     "format": "scatter_plot",
+     "n": 168,
+     "em": 20.238095238095237,
+     "em_minus_prior": 19.851190476190474
+    },
+    {
+     "task": "correlation",
+     "format": "scatter_plot",
+     "n": 1,
+     "em": 0.0,
+     "em_minus_prior": -95.0
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "tabular_001535::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of '# of Heads' in row 0?",
+     "key": "1.0",
+     "prediction": "1",
+     "prior_hit": 0.15
+    },
+    {
+     "question_id": "tabular_001114::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of '[EMPTY]' in row 0?",
+     "key": "1.0",
+     "prediction": "1",
+     "prior_hit": 0.1
+    },
+    {
+     "question_id": "tabular_001106::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Trial' in row 0?",
+     "key": "296.0",
+     "prediction": "296.0",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000979::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'caption' in row 0?",
+     "key": "3.5",
+     "prediction": "3.50",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001078::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Good' in row 0?",
+     "key": "26.0",
+     "prediction": "26",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001416::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'B' in row 0?",
+     "key": "25.5",
+     "prediction": "25.5",
+     "prior_hit": 0.0
+    }
+   ],
+   "p_holm": 0.0034996500349965005
+  },
+  {
+   "suite": "v2",
+   "model": "Gemma-4-E4B",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Gemma-4-E4B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-3B",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 14.201183431952662,
+   "prior": 0.9467455621301775,
+   "diff": 13.254437869822485,
+   "lo": 8.060524030110017,
+   "hi": 18.870125893994317,
+   "p_one_sided": 9.999000099990002e-05,
+   "by_task_format": [
+    {
+     "task": "value_extraction",
+     "format": "scatter_plot",
+     "n": 168,
+     "em": 13.69047619047619,
+     "em_minus_prior": 13.303571428571429
+    },
+    {
+     "task": "correlation",
+     "format": "scatter_plot",
+     "n": 1,
+     "em": 100.0,
+     "em_minus_prior": 5.000000000000004
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "tabular_001313::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'R@3' in row 0?",
+     "key": "0.4",
+     "prediction": "0.4",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001156::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'No Prefer(%)' in row 0?",
+     "key": "22.0",
+     "prediction": "22",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001106::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Trial' in row 0?",
+     "key": "296.0",
+     "prediction": "296",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000979::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'caption' in row 0?",
+     "key": "3.5",
+     "prediction": "3.50",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001078::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Good' in row 0?",
+     "key": "26.0",
+     "prediction": "26",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001416::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'B' in row 0?",
+     "key": "25.5",
+     "prediction": "25.5",
+     "prior_hit": 0.0
+    }
+   ],
+   "p_holm": 0.0034996500349965005
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-3B",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-3B",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-72B (AWQ)",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 17.75147928994083,
+   "prior": 0.9467455621301775,
+   "diff": 16.80473372781065,
+   "lo": 11.029125572384643,
+   "hi": 23.047461985688727,
+   "p_one_sided": 9.999000099990002e-05,
+   "by_task_format": [
+    {
+     "task": "value_extraction",
+     "format": "scatter_plot",
+     "n": 168,
+     "em": 17.261904761904763,
+     "em_minus_prior": 16.875
+    },
+    {
+     "task": "correlation",
+     "format": "scatter_plot",
+     "n": 1,
+     "em": 100.0,
+     "em_minus_prior": 5.000000000000004
+    }
+   ],
+   "examples": [
+    {
+     "question_id": "tabular_001156::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'No Prefer(%)' in row 0?",
+     "key": "22.0",
+     "prediction": "22",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001078::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'Good' in row 0?",
+     "key": "26.0",
+     "prediction": "26",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001416::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'B' in row 0?",
+     "key": "25.5",
+     "prediction": "25.5",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_000655::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'LR P' in row 0?",
+     "key": "0.93",
+     "prediction": "0.93",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001391::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of 'D' in row 0?",
+     "key": "0.0",
+     "prediction": "0.00",
+     "prior_hit": 0.0
+    },
+    {
+     "question_id": "tabular_001710::difficulty=1-hop",
+     "format": "scatter_plot",
+     "question": "What is the value of '0.1' in row 0?",
+     "key": "0.648",
+     "prediction": "0.648",
+     "prior_hit": 0.0
+    }
+   ],
+   "p_holm": 0.0034996500349965005
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-72B (AWQ)",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "Qwen2.5-VL-72B (AWQ)",
+   "modality": "graph",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2.5-8B (1 tile)",
+   "modality": "tabular",
+   "n": 169,
+   "n_obj": 104,
+   "em": 2.366863905325444,
+   "prior": 0.9467455621301775,
+   "diff": 1.4201183431952662,
+   "lo": -0.2453987730061349,
+   "hi": 3.562890792999636,
+   "p_one_sided": 0.05469453054694531,
+   "p_holm": 1.0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2.5-8B (1 tile)",
+   "modality": "timeseries",
+   "n": 0
+  },
+  {
+   "suite": "v2",
+   "model": "InternVL2.5-8B (1 tile)",
+   "modality": "graph",
+   "n": 0
+  }
+ ],
+ "n_cells_tested": 35,
+ "n_above_raw": 8,
+ "n_above_holm": 5
+}

@@ -1,0 +1,54 @@
+{
+ "clip_counts": {
+  "clipped_by_base_label": {
+   "D": 41,
+   "A": 5
+  },
+  "n_tab_questions": 1765,
+  "n_clipped_queried_column": 46,
+  "n_tables": 10
+ },
+ "ts_text_visible_41_sensitivity": {
+  "n_pairs_changed": 0,
+  "transitions": {}
+ },
+ "clip_41_tabular": {
+  "n": 41,
+  "prior": 23.292682926829272,
+  "acc_pooled7": 32.055749128919864,
+  "acc_per_model": {
+   "GPT-4o": 34.146341463414636,
+   "Gemini-2.0-Flash": 36.58536585365854,
+   "Qwen2.5-VL-7B": 34.146341463414636,
+   "Claude Sonnet 4": 29.26829268292683,
+   "Gemini-2.5-Flash": 41.46341463414634,
+   "Qwen2.5-VL-32B": 24.390243902439025,
+   "InternVL2.5-8B": 24.390243902439025
+  },
+  "acc_by_task": {
+   "aggregation": 9.523809523809524,
+   "filtering": 20.634920634920636,
+   "outlier_detection": 16.3265306122449,
+   "trend_analysis": 90.47619047619048
+  }
+ },
+ "graph_11": {
+  "n": 11,
+  "prior": 14.545454545454545,
+  "acc_pooled7": 12.987012987012987,
+  "acc_per_model": {
+   "GPT-4o": 18.181818181818183,
+   "Gemini-2.0-Flash": 9.090909090909092,
+   "Qwen2.5-VL-7B": 9.090909090909092,
+   "Claude Sonnet 4": 18.181818181818183,
+   "Gemini-2.5-Flash": 18.181818181818183,
+   "Qwen2.5-VL-32B": 18.181818181818183,
+   "InternVL2.5-8B": 0.0
+  },
+  "acc_by_task": {
+   "clustering": 0.0,
+   "community": 38.095238095238095,
+   "degree_query": 4.761904761904762
+  }
+ }
+}

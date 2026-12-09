@@ -1,0 +1,289 @@
+{
+ "thresholds": {
+  "supported": {
+   "share_min": 0.5,
+   "ci_low_above": 0.25
+  },
+  "rejected": {
+   "share_max": 0.2,
+   "ci_high_below": 0.4
+  }
+ },
+ "isobench": {
+  "n_items": 384,
+  "tasks": {
+   "connectivity": {
+    "audited": 121,
+    "absent": 17
+   },
+   "isomorphism": {
+    "audited": 124,
+    "absent": 54
+   },
+   "maximum flow": {
+    "audited": 123,
+    "absent": 5
+   }
+  },
+  "models": {
+   "gpt-5-nano": {
+    "n_audited": 368,
+    "n_absent": 76,
+    "gap_all": 27.445652173913043,
+    "gap_present": 25.684931506849317,
+    "share": 0.0641529906415298,
+    "share_ci": [
+     -0.03562763728404523,
+     0.1651124118329758
+    ],
+    "verdict": "rejected",
+    "per_task": {
+     "connectivity": {
+      "share": 0.03044871794871795,
+      "share_ci": [
+       -0.2222222222222221,
+       0.44495412844036697
+      ],
+      "verdict": "undecided",
+      "image_acc_absent": 0.9411764705882353,
+      "image_acc_present": 0.9519230769230769,
+      "prior": 0.5
+     },
+     "isomorphism": {
+      "share": -0.03333333333333344,
+      "share_ci": [
+       -0.2836599378881988,
+       0.19575471698113212
+      ],
+      "verdict": "rejected",
+      "image_acc_absent": 0.5555555555555556,
+      "image_acc_present": 0.5857142857142857,
+      "prior": 0.5
+     },
+     "maximum flow": {
+      "share": 0.06851785070320959,
+      "share_ci": [
+       0.015249714067861242,
+       0.1386554621848739
+      ],
+      "verdict": "rejected",
+      "image_acc_absent": 0.0,
+      "image_acc_present": 0.6440677966101694,
+      "prior": 0.1328125
+     }
+    }
+   },
+   "gemini-2.5-flash": {
+    "n_audited": 368,
+    "n_absent": 76,
+    "gap_all": 17.934782608695652,
+    "gap_present": 14.383561643835616,
+    "share": 0.19800747198007473,
+    "share_ci": [
+     0.061564235156049425,
+     0.33985799393151706
+    ],
+    "verdict": "rejected",
+    "per_task": {
+     "connectivity": {
+      "share": -0.16346153846153855,
+      "share_ci": [
+       -0.24742268041237114,
+       -0.09009009009009006
+      ],
+      "verdict": "rejected",
+      "image_acc_absent": 1.0,
+      "image_acc_present": 0.9903846153846154,
+      "prior": 0.5
+     },
+     "isomorphism": {
+      "share": 0.7165714285714286,
+      "share_ci": [
+       0.41678214330741176,
+       1.0
+      ],
+      "verdict": "supported",
+      "image_acc_absent": 0.5925925925925926,
+      "image_acc_present": 0.9285714285714286,
+      "prior": 0.5
+     },
+     "maximum flow": {
+      "share": 0.035805084745762716,
+      "share_ci": [
+       -0.023616734143049767,
+       0.11091855174273098
+      ],
+      "verdict": "rejected",
+      "image_acc_absent": 0.4,
+      "image_acc_present": 0.6864406779661016,
+      "prior": 0.1328125
+     }
+    }
+   },
+   "gemini-2.5-flash-lite": {
+    "n_audited": 368,
+    "n_absent": 76,
+    "gap_all": 28.804347826086957,
+    "gap_present": 25.0,
+    "share": 0.13207547169811318,
+    "share_ci": [
+     0.04498269896193774,
+     0.22797954795479528
+    ],
+    "verdict": "rejected",
+    "per_task": {
+     "connectivity": {
+      "share": 0.12740384615384626,
+      "share_ci": [
+       -0.05997304582210239,
+       0.352458850512682
+      ],
+      "verdict": "rejected",
+      "image_acc_absent": 0.7058823529411765,
+      "image_acc_present": 0.8461538461538461,
+      "prior": 0.5
+     },
+     "isomorphism": {
+      "share": 0.6678571428571429,
+      "share_ci": [
+       0.43953851696831714,
+       0.8812430213464694
+      ],
+      "verdict": "supported",
+      "image_acc_absent": 0.2037037037037037,
+      "image_acc_present": 0.8571428571428571,
+      "prior": 0.5
+     },
+     "maximum flow": {
+      "share": -0.0037664783427495685,
+      "share_ci": [
+       -0.04421594358789802,
+       0.03920856994234683
+      ],
+      "verdict": "rejected",
+      "image_acc_absent": 0.2,
+      "image_acc_present": 0.5084745762711864,
+      "prior": 0.1328125
+     }
+    }
+   }
+  },
+  "n_auditable": 368,
+  "supported_per_task_cells": [
+   "gemini-2.5-flash-lite|isomorphism",
+   "gemini-2.5-flash|isomorphism"
+  ]
+ },
+ "robustcqa": {
+  "model": "Qwen2.5-VL-7B",
+  "scorer": "repo_metric",
+  "n_pairs": 9388,
+  "label_counts": {
+   "U": 4022,
+   "D": 2682,
+   "V": 447,
+   "R": 2206,
+   "A": 9,
+   "C": 22
+  },
+  "n_certified_absent": 9,
+  "unmapped_question_pairs": {
+   "n": 3861,
+   "share_pct": 41.12697060076694
+  },
+  "absent_by_perturbation_family": {
+   "line_representation": 6,
+   "horizontal": 1,
+   "hatching": 1,
+   "stem_plot": 1
+  },
+  "absent_largest_family": {
+   "family": "line_representation",
+   "n": 6
+  },
+  "n_scored": 6384,
+  "n_questions_mapped": 234,
+  "annotation_gap": {
+   "est": 26.745405591559436,
+   "lo": 22.021070097993174,
+   "hi": 31.67032575686422
+  },
+  "share": 0.00026338122969771227,
+  "share_ci": [
+   0.0,
+   0.0008683145020494856
+  ],
+  "verdict": "rejected",
+  "n_contrast_pairs_with_absent": 1,
+  "post_hoc_acc_by_reading": {
+   "printed": {
+    "n": 358,
+    "acc": 0.9050279329608939,
+    "prior": 0.027932960893854747
+   },
+   "axis_quarter_tick": {
+    "n": 1387,
+    "acc": 0.7599134823359769,
+    "prior": 0.033886085075702954
+   },
+   "finer_reading": {
+    "n": 1650,
+    "acc": 0.5193939393939394,
+    "prior": 0.03515151515151515
+   }
+  },
+  "n_labelled_present_or_absent": 5344,
+  "n_gold_zero": 22,
+  "labelled_share_pct": 56.923732424371536,
+  "run": {
+   "image_pairs": 5985,
+   "question_only_items": 399,
+   "questions": 399
+  },
+  "n_contrast_pairs": 3020,
+  "absent_from_two_cell_mapping": 3,
+  "absent_identical_series": 6,
+  "secondary_split": {
+   "benchmark_scorer": {
+    "share": 0.38616031846958654,
+    "share_ci": [
+     0.22486760655596014,
+     0.5584385583879068
+    ],
+    "verdict": "undecided",
+    "n_contrast_pairs_dropped": 1694
+   },
+   "chartqa_relaxed": {
+    "share": 0.529734697573343,
+    "share_ci": [
+     0.31664685331339165,
+     0.7666156472259996
+    ],
+    "verdict": "supported",
+    "n_contrast_pairs_dropped": 1694
+   },
+   "benchmark_scorer_normalised": {
+    "share": 0.42902568563956334,
+    "share_ci": [
+     0.2698758326233695,
+     0.5944491018540481
+    ],
+    "verdict": "undecided",
+    "n_contrast_pairs_dropped": 1694
+   },
+   "chartqa_relaxed_normalised": {
+    "share": 0.5933686842826628,
+    "share_ci": [
+     0.40119609301228837,
+     0.7944608924313341
+    ],
+    "verdict": "supported",
+    "n_contrast_pairs_dropped": 1694
+   }
+  },
+  "post_hoc_prior_range": [
+   0.027932960893854747,
+   0.03515151515151515
+  ]
+ }
+}

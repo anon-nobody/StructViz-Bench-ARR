@@ -63,7 +63,7 @@ Existing benchmarks often focus on a single data type or a fixed visualization s
 
 - **Synthetic:** Programmatically generated data from parameterized templates to ensure controlled complexity.
 - **Real-world:**
-    - Tabular: Derived from SciTabAlign.
+    - Tabular: Derived from SciTabAlign+.
     - Time Series: 840 items derived from ETT (Electricity Transformer Temperature) datasets, released as a rebuild script (see "ETT-derived items" below); plus 30 NetworkX degree-sequence time-series items (Karate Club, Les Misérables, Florentine Families; `data_id` `nx_*_degree`), which carry the label `source` `ett` in the released file and are not ETT data.
     - Graph: 4 real-world social network datasets from NetworkX (Karate Club, Les Miserables, Florentine Families, Davis Southern Women) plus 12 topology-template graphs generated from standard models (Watts-Strogatz, Barabasi-Albert, Caveman, Random Geometric). Each graph carries a `source_category` field (`real_world` or `topology_template`) to distinguish provenance.
 

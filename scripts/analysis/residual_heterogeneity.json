@@ -1,0 +1,129 @@
+{
+ "B": 5000,
+ "cluster_counts": {
+  "all_pairs_models": {
+   "tabular": {
+    "n_q": 635,
+    "n_obj": 151,
+    "max_q_per_obj": 13,
+    "median_q_per_obj": 3.0
+   },
+   "graph": {
+    "n_q": 508,
+    "n_obj": 36,
+    "max_q_per_obj": 19,
+    "median_q_per_obj": 19.0
+   },
+   "tabular_nonstrict": {
+    "n_q": 803,
+    "n_obj": 151,
+    "max_q_per_obj": 14,
+    "median_q_per_obj": 5.0
+   },
+   "series3": {
+    "n_q": 1056,
+    "n_obj": 107,
+    "max_q_per_obj": 19,
+    "median_q_per_obj": 8.0
+   }
+  },
+  "subset_models": {
+   "tabular": {
+    "n_q": 185,
+    "n_obj": 68,
+    "max_q_per_obj": 10,
+    "median_q_per_obj": 1.0
+   },
+   "graph": {
+    "n_q": 508,
+    "n_obj": 36,
+    "max_q_per_obj": 19,
+    "median_q_per_obj": 19.0
+   },
+   "tabular_nonstrict": {
+    "n_q": 353,
+    "n_obj": 107,
+    "max_q_per_obj": 11,
+    "median_q_per_obj": 2.0
+   }
+  }
+ },
+ "heterogeneity": {
+  "tabular": {
+   "n_q": 635,
+   "n_obj": 151,
+   "gaps": {
+    "Qwen2.5-VL-7B": {
+     "gap": 6.93,
+     "best": "bar_chart",
+     "worst": "scatter_plot"
+    },
+    "Qwen2.5-VL-32B": {
+     "gap": 6.14,
+     "best": "bar_chart",
+     "worst": "scatter_plot"
+    },
+    "Qwen3-VL-8B": {
+     "gap": 24.72,
+     "best": "table_image",
+     "worst": "scatter_plot"
+    }
+   },
+   "pairwise_differences": {
+    "Qwen3-VL-8B minus Qwen2.5-VL-7B": {
+     "est": 17.79,
+     "lo": 11.5,
+     "hi": 24.2
+    },
+    "Qwen3-VL-8B minus Qwen2.5-VL-32B": {
+     "est": 18.58,
+     "lo": 12.0,
+     "hi": 25.1
+    },
+    "Qwen2.5-VL-7B minus Qwen2.5-VL-32B": {
+     "est": 0.79,
+     "lo": -4.6,
+     "hi": 6.2
+    }
+   }
+  },
+  "graph": {
+   "n_q": 508,
+   "n_obj": 36,
+   "gaps": {
+    "Qwen2.5-VL-7B": {
+     "gap": 5.12,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    },
+    "Qwen2.5-VL-32B": {
+     "gap": 13.58,
+     "best": "text_only",
+     "worst": "adjacency_matrix"
+    },
+    "Qwen3-VL-8B": {
+     "gap": 18.5,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    }
+   },
+   "pairwise_differences": {
+    "Qwen3-VL-8B minus Qwen2.5-VL-7B": {
+     "est": 13.38,
+     "lo": 9.4,
+     "hi": 17.7
+    },
+    "Qwen3-VL-8B minus Qwen2.5-VL-32B": {
+     "est": 4.92,
+     "lo": -0.5,
+     "hi": 10.4
+    },
+    "Qwen2.5-VL-7B minus Qwen2.5-VL-32B": {
+     "est": -8.46,
+     "lo": -13.9,
+     "hi": -3.3
+    }
+   }
+  }
+ }
+}

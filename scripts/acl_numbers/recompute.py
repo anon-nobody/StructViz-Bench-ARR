@@ -593,6 +593,8 @@ def regen_extra():
     # twin-certificate tables (formatting of twin_certificates_summary.json only)
     import twin_certificates_summary as tcs
     tcs.write_tex(J(os.path.join(AN, "twin_certificates_summary.json")), REGEN)
+    import twin_agreement_current_labels as tacl
+    tacl.write_tex(J(os.path.join(AN, "twin_agreement_current_labels.json")), REGEN)
     # tab_r3_selection / tab_r3_decomp (formatting of review_acl_r3_stats.json only)
     import review_acl_r3_tables as r3t
     old_tab = r3t.TAB

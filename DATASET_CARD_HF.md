@@ -122,7 +122,7 @@ StructViz-Bench is an **evaluation-only** benchmark and does not provide trainin
 | File | Items | Description |
 |---|---|---|
 | `base_items.jsonl` | 1,500 | Synthetic-only single-modality items (500 tabular + 500 time-series + 500 graph). |
-| `realworld_test.jsonl` | 3,795 | Full benchmark: all 1,500 synthetic items plus 2,295 real-world items (1,265 SciTabAlign tabular + 840 ETT-derived time-series (released as a rebuild script) + 30 NetworkX degree-sequence time-series labelled source 'ett' + 160 NetworkX graph). This is the primary evaluation file used for all paper results. |
+| `realworld_test.jsonl` | 3,795 | Full benchmark: all 1,500 synthetic items plus 2,295 real-world items (1,265 SciTabAlign+ tabular + 840 ETT-derived time-series (released as a rebuild script) + 30 NetworkX degree-sequence time-series labelled source 'ett' + 160 NetworkX graph). This is the primary evaluation file used for all paper results. |
 | `mixed_items.jsonl` | 600 | Cross-modal composite items (200 tab+ts, 200 tab+graph, 200 ts+graph). |
 
 Note: `realworld_test.jsonl` is a superset of `base_items.jsonl`. The name reflects that it includes real-world sources; use the `source` field (`synthetic`, `scitabalign`, `ett`, `networkx_realworld`) to filter by provenance. To separate ETT-derived items from the 30 NetworkX degree-sequence items that also carry `source` `ett`, use `data_id` (`ett_*` vs. `nx_*_degree`).
@@ -140,7 +140,7 @@ Existing multimodal benchmarks typically focus on a single data type (e.g., char
 The benchmark draws on both synthetic and real-world data sources:
 
 - **Synthetic data:** Programmatically generated from parameterized templates across multiple domains (finance, healthcare, environmental science, etc.) to ensure controlled complexity and balanced coverage of reasoning tasks.
-- **Real-world tabular data:** Derived from SciTabAlign, a collection of scientific tables with structured annotations.
+- **Real-world tabular data:** Derived from SciTabAlign+ (an extension of SciTabAlign, Apache 2.0), a collection of scientific tables with structured annotations.
 - **Real-world time-series data:** 840 items derived from the ETT (Electricity Transformer Temperature) dataset, containing multivariate sensor readings, released as a rebuild script; plus 30 NetworkX degree-sequence time-series items (Karate Club, Les Misérables, Florentine Families; `data_id` `nx_*_degree`), which carry the label `source` `ett` in the released file and are not ETT data. These items are released redacted (CC BY-ND 4.0); see "ETT-derived items" under Additional Information.
 - **Real-world graph data:** Classic and empirical graph structures generated via NetworkX, including social networks and infrastructure topologies.
 

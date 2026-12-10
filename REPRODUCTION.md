@@ -55,7 +55,7 @@ python scripts/generate_benchmark.py \
 
 - **Expected Output:** `benchmark/realworld_test.jsonl` with 3,795 items.
 - **Validation:** Verify the counts per modality:
-    - Tabular: 1,765 (500 synthetic + 1,265 SciTabAlign)
+    - Tabular: 1,765 (500 synthetic + 1,265 SciTabAlign+)
     - Time Series: 1,370 (500 synthetic + 870 with `source` `ett`: 840 ETT-derived + 30 NetworkX degree sequences, `data_id` `nx_*_degree`, which are not ETT data)
     - Graph: 660 (500 synthetic + 160 NetworkX)
 
@@ -184,6 +184,10 @@ python scripts/analysis/llava_sentence_check.py
 # Twin-certificate test: aggregate the stored search outputs in scripts/twins/out/
 python scripts/analysis/twin_behaviour_expressive.py
 python scripts/analysis/twin_certificates_summary.py
+python scripts/analysis/twin_agreement_current_labels.py   # same certificates, labels now in force
+
+# Do the residual gaps differ between models? (shared resamples, post hoc)
+python scripts/analysis/residual_heterogeneity.py
 ```
 
 - **Expected Output:** the JSON file of the same name next to each script. The shipped JSON files

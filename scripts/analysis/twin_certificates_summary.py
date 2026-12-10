@@ -21,7 +21,8 @@ produced by scripts/twins/{run_twins,global_edits,analyze,report_extras,behaviou
 check_determinism,scorer_check}.py; the two files named last come from one-off checks made with
 the rule corrections (scripts/twins/README.md). The audit labels in pairs.jsonl are the ones in
 force BEFORE the three rule corrections of 2026-12-09 (non-strict labels unless stated), which is what the
-appendix reports; agreement is deliberately not recomputed with the corrected rules.
+appendix reports as the independent test; twin_agreement_current_labels.py re-tabulates the
+certificates against the corrected labels.
 
 Stdlib only. Writes scripts/analysis/twin_certificates_summary.json (counts, shares and
 intervals only: no per-pair rows, no question text, no data values) and the two table fragments

@@ -291,6 +291,11 @@ with / without the column means). The v1 renderers are byte-identical
   one format left out (scatter plot, adjacency matrix), with an omnibus permutation test that needs
   no choice of best and worst format, and without two near-constant graph templates
   (`residual_robust.json`).
+- Differences between models: `scripts/analysis/residual_heterogeneity.py` compares the residual
+  gaps of the three models run on all expressive-suite pairs on one shared question set per
+  modality, with the same object-cluster resamples for every model, and counts the data objects
+  behind each question set (`residual_heterogeneity.json`; needs the rebuilt ETT items). The
+  comparison is post hoc and not adjusted for multiplicity.
 - Prompt-example control: `scripts/eval_local_suite.py --neutral-examples` replaces the two
   example strings of the system prompt that coincide with answer keys; it was run with Qwen2.5-VL-7B
   on `benchmark/render_v2/manifest_promptex.jsonl` (755 pairs, with and without the flag).
@@ -400,6 +405,11 @@ one-sided: an uncertified pair is not shown to be present.
   `twin_behaviour_expressive.py` → `twin_behaviour_expressive.json` aggregate the stored search
   outputs in `scripts/twins/out/`. Both run on the released files (the second needs the rebuilt
   ETT items).
+- `scripts/analysis/twin_agreement_current_labels.py` → `twin_agreement_current_labels.json`
+  re-tabulates the same certificates against the labels now in force (needs the rebuilt ETT
+  items). The rule corrections were
+  prompted by the certificates, so this table is not an independent test; the independent test
+  is the table before the corrections.
 - **Labels in the twin files are pre-correction labels.** All numbers of this test were measured
   before the three rules were corrected and use the non-strict labels; `scripts/twins/out/pairs.jsonl`
   therefore carries the earlier labels in `audit` and `audit_strict`, and the agreement is not

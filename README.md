@@ -296,6 +296,23 @@ with / without the column means). The v1 renderers are byte-identical
   modality, with the same object-cluster resamples for every model, and counts the data objects
   behind each question set (`residual_heterogeneity.json`; needs the rebuilt ETT items). The
   comparison is post hoc and not adjusted for multiplicity.
+- Sensitivity of the tabular residual gap: `scripts/analysis/sens_grid.py` recomputes the gap of
+  the three models run on all pairs under both label sets, normalised and strict exact match,
+  with and without the scatter plot, each with the naive and the cross-fitted estimate and a
+  range permutation test (`sens_grid.json`). `sens_between.py` gives the differences between
+  those models in every cell (`sens_between.json`), and `sens_tolerance.py` rescores all ten
+  models with answers within 5% of a numeric key counted as correct (`sens_tolerance.json`).
+  `sens_certified.py` and `sens_certified_addendum.py` check whether expressive-suite pairs
+  that hold a twin certificate fall in the residual question sets, and tabulate the
+  default-suite gap decomposition per modality (`sens_certified.json`,
+  `sens_certified_addendum.json`). `sens_tables.py` formats the tables. All of these need the
+  rebuilt ETT items and share `sens_common.py`. They were added after results were seen.
+- Precomputation experiment with `\boxed{}` answers unwrapped:
+  `scripts/analysis/r4_unboxed_summary.py` recomputes the summary quantities with the wrapper
+  removed for one model, two models or all models, and `r4_unboxed_null.py` repeats the
+  fixed-reading-rate counts (`r4_unboxed_summary.json`, `r4_unboxed_null.json`). Both read the
+  per-item outputs under `results/r4` to `results/r6`, which are not redistributed; the JSON
+  files hold aggregates only.
 - Prompt-example control: `scripts/eval_local_suite.py --neutral-examples` replaces the two
   example strings of the system prompt that coincide with answer keys; it was run with Qwen2.5-VL-7B
   on `benchmark/render_v2/manifest_promptex.jsonl` (755 pairs, with and without the flag).

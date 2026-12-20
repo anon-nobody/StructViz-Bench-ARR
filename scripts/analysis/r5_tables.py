@@ -55,7 +55,16 @@ def summary_rows(B, A, crit):
                    f"{sum(x['hi'] < 0 for x in ints)} & {min(ro):.0f}--{max(ro):.0f} & "
                    f"{f(sum(he) / 6)} [{f(min(he))}, {f(max(he))}] & "
                    f"{sum(x['lo'] > 0 for x in hs)} & {'yes' if m in crit else 'no'} \\\\")
+        if m == "internvl":
+            out.append(unboxed_row())
     return out
+
+
+def unboxed_row():
+    """InternVL2.5-8B with \\boxed{} answers unwrapped (r4_unboxed_summary.json)."""
+    u = json.load(open(os.path.join(HERE, "r4_unboxed_summary.json")))
+    row = u["variants"]["iv25"]["table4_rows"]["internvl"]
+    return "\\quad answers unwrapped & " + row.split(" & ", 1)[1]
 
 
 def cell_rows(B):

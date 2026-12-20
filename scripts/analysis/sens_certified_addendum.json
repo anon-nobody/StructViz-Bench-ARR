@@ -1,0 +1,295 @@
+{
+ "tabular_certified_questions": 9,
+ "why_outside_635": {
+  "some format not answerable (strict): scatter_plot": 9
+ },
+ "tabular_certified_questions_in_803": 6,
+ "tabular_certified_pairs_in_803": 23,
+ "models": {
+  "Qwen2.5-VL-7B": {
+   "nonstrict_all": {
+    "n_q": 803,
+    "n_obj": 151,
+    "best": "bar_chart",
+    "worst": "scatter_plot",
+    "naive": 21.91780821917808,
+    "naive_ci": [
+     17.787659951856075,
+     26.400024906600247
+    ],
+    "crossfit": 20.89582814445828,
+    "crossfit_ci": [
+     15.927136702608085,
+     25.73260360991103
+    ],
+    "per_format": {
+     "table_image": 72.35367372353674,
+     "text_only": 69.7384806973848,
+     "heatmap": 70.73474470734745,
+     "bar_chart": 73.10087173100872,
+     "scatter_plot": 51.18306351183063
+    }
+   },
+   "nonstrict_removed": {
+    "n_q": 797,
+    "n_obj": 151,
+    "best": "bar_chart",
+    "worst": "scatter_plot",
+    "naive": 22.082810539523212,
+    "naive_ci": [
+     17.96385603628915,
+     26.631886586981906
+    ],
+    "crossfit": 21.053136762860728,
+    "crossfit_ci": [
+     16.014669926650367,
+     25.902773336573624
+    ],
+    "per_format": {
+     "table_image": 72.89836888331241,
+     "text_only": 70.26348808030113,
+     "heatmap": 71.267252195734,
+     "bar_chart": 73.65119196988708,
+     "scatter_plot": 51.568381430363864
+    }
+   },
+   "n_removed": 6,
+   "series3": {
+    "n": 1056,
+    "n_removed": 36,
+    "all": {
+     "n_q": 1056,
+     "n_obj": 107,
+     "best": "text_only",
+     "worst": "heatmap",
+     "naive": 21.78030303030303,
+     "naive_ci": [
+      18.85726719574956,
+      24.816256197599273
+     ],
+     "crossfit": 21.780303030303024,
+     "crossfit_ci": [
+      18.8431216314262,
+      24.765522096561746
+     ],
+     "per_format": {
+      "line_plot": 22.727272727272727,
+      "heatmap": 17.518939393939394,
+      "text_only": 39.29924242424242
+     }
+    },
+    "removed": {
+     "n_q": 1020,
+     "n_obj": 107,
+     "best": "text_only",
+     "worst": "heatmap",
+     "naive": 22.254901960784313,
+     "naive_ci": [
+      19.222850896933068,
+      25.401646910221533
+     ],
+     "crossfit": 22.254901960784316,
+     "crossfit_ci": [
+      19.202807888594375,
+      25.390300415031998
+     ],
+     "per_format": {
+      "line_plot": 22.941176470588236,
+      "heatmap": 17.941176470588236,
+      "text_only": 40.19607843137255
+     }
+    }
+   }
+  },
+  "Qwen2.5-VL-32B": {
+   "nonstrict_all": {
+    "n_q": 803,
+    "n_obj": 151,
+    "best": "bar_chart",
+    "worst": "scatter_plot",
+    "naive": 21.668742216687424,
+    "naive_ci": [
+     16.565088020393162,
+     26.826661154588155
+    ],
+    "crossfit": 20.10323785803238,
+    "crossfit_ci": [
+     14.431658424094243,
+     26.67628332838793
+    ],
+    "per_format": {
+     "table_image": 71.98007471980075,
+     "text_only": 70.48567870485678,
+     "heatmap": 72.2291407222914,
+     "bar_chart": 72.6027397260274,
+     "scatter_plot": 50.933997509339974
+    }
+   },
+   "nonstrict_removed": {
+    "n_q": 797,
+    "n_obj": 151,
+    "best": "bar_chart",
+    "worst": "scatter_plot",
+    "naive": 21.831869510664994,
+    "naive_ci": [
+     16.666666666666668,
+     27.069987406920713
+    ],
+    "crossfit": 20.254579673776664,
+    "crossfit_ci": [
+     14.521745807776849,
+     26.928357939759344
+    ],
+    "per_format": {
+     "table_image": 72.5219573400251,
+     "text_only": 71.01631116687578,
+     "heatmap": 72.77289836888332,
+     "bar_chart": 73.14930991217064,
+     "scatter_plot": 51.31744040150565
+    }
+   },
+   "n_removed": 6,
+   "series3": {
+    "n": 1056,
+    "n_removed": 36,
+    "all": {
+     "n_q": 1056,
+     "n_obj": 107,
+     "best": "text_only",
+     "worst": "heatmap",
+     "naive": 20.549242424242426,
+     "naive_ci": [
+      17.104846768820785,
+      24.26335317172592
+     ],
+     "crossfit": 20.54924242424243,
+     "crossfit_ci": [
+      16.79509393290312,
+      24.219529530338544
+     ],
+     "per_format": {
+      "line_plot": 22.348484848484848,
+      "heatmap": 17.708333333333332,
+      "text_only": 38.25757575757576
+     }
+    },
+    "removed": {
+     "n_q": 1020,
+     "n_obj": 107,
+     "best": "text_only",
+     "worst": "heatmap",
+     "naive": 20.88235294117647,
+     "naive_ci": [
+      17.387125407605033,
+      24.65001360500981
+     ],
+     "crossfit": 20.882352941176467,
+     "crossfit_ci": [
+      17.032867494824018,
+      24.593744545442338
+     ],
+     "per_format": {
+      "line_plot": 22.745098039215687,
+      "heatmap": 18.235294117647058,
+      "text_only": 39.11764705882353
+     }
+    }
+   }
+  },
+  "Qwen3-VL-8B": {
+   "nonstrict_all": {
+    "n_q": 803,
+    "n_obj": 151,
+    "best": "table_image",
+    "worst": "scatter_plot",
+    "naive": 35.99003735990038,
+    "naive_ci": [
+     30.949173529919946,
+     40.90410409045812
+    ],
+    "crossfit": 35.98754669987547,
+    "crossfit_ci": [
+     29.540206522754882,
+     41.132254597563886
+    ],
+    "per_format": {
+     "table_image": 79.57658779576587,
+     "text_only": 75.093399750934,
+     "heatmap": 69.48941469489415,
+     "bar_chart": 72.47820672478207,
+     "scatter_plot": 43.586550435865504
+    }
+   },
+   "nonstrict_removed": {
+    "n_q": 797,
+    "n_obj": 151,
+    "best": "table_image",
+    "worst": "scatter_plot",
+    "naive": 36.26097867001255,
+    "naive_ci": [
+     31.17044215326658,
+     41.241634738186455
+    ],
+    "crossfit": 36.25846925972397,
+    "crossfit_ci": [
+     29.7583034842071,
+     41.46056373852521
+    ],
+    "per_format": {
+     "table_image": 80.17565872020076,
+     "text_only": 75.65872020075282,
+     "heatmap": 70.01254705144291,
+     "bar_chart": 73.02383939774153,
+     "scatter_plot": 43.9146800501882
+    }
+   },
+   "n_removed": 6,
+   "series3": {
+    "n": 1056,
+    "n_removed": 36,
+    "all": {
+     "n_q": 1056,
+     "n_obj": 107,
+     "best": "text_only",
+     "worst": "heatmap",
+     "naive": 19.03409090909091,
+     "naive_ci": [
+      16.26873563218391,
+      21.99004975124378
+     ],
+     "crossfit": 19.03409090909091,
+     "crossfit_ci": [
+      15.931435002930899,
+      21.90589451599602
+     ],
+     "per_format": {
+      "line_plot": 22.348484848484848,
+      "heatmap": 18.37121212121212,
+      "text_only": 37.40530303030303
+     }
+    },
+    "removed": {
+     "n_q": 1020,
+     "n_obj": 107,
+     "best": "text_only",
+     "worst": "heatmap",
+     "naive": 19.215686274509803,
+     "naive_ci": [
+      16.387617763038495,
+      22.291054226771234
+     ],
+     "crossfit": 19.215686274509796,
+     "crossfit_ci": [
+      15.917594576024573,
+      22.22222222222222
+     ],
+     "per_format": {
+      "line_plot": 22.647058823529413,
+      "heatmap": 18.823529411764707,
+      "text_only": 38.03921568627451
+     }
+    }
+   }
+  }
+ }
+}

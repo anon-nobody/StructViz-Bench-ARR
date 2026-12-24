@@ -1,0 +1,879 @@
+{
+ "tabular": {
+  "all_pairs": {
+   "n_q": 635,
+   "n_obj": 151,
+   "tasks": {
+    "aggregation": {
+     "n_q": 37,
+     "n_obj": 36,
+     "share": 5.826771653543307
+    },
+    "comparison": {
+     "n_q": 224,
+     "n_obj": 112,
+     "share": 35.275590551181104
+    },
+    "correlation": {
+     "n_q": 48,
+     "n_obj": 24,
+     "share": 7.559055118110236
+    },
+    "filtering": {
+     "n_q": 36,
+     "n_obj": 36,
+     "share": 5.669291338582677
+    },
+    "outlier_detection": {
+     "n_q": 114,
+     "n_obj": 78,
+     "share": 17.95275590551181
+    },
+    "ranking": {
+     "n_q": 60,
+     "n_obj": 16,
+     "share": 9.448818897637794
+    },
+    "trend_analysis": {
+     "n_q": 35,
+     "n_obj": 35,
+     "share": 5.511811023622047
+    },
+    "value_extraction": {
+     "n_q": 81,
+     "n_obj": 81,
+     "share": 12.755905511811024
+    }
+   },
+   "value_extraction_share": 12.755905511811024,
+   "value_extraction_row0": 81,
+   "answer_numeric_share": 11.968503937007874
+  },
+  "per_task_accuracy": {
+   "Qwen2.5-VL-7B": {
+    "aggregation": {
+     "n_q": 37,
+     "per_format": {
+      "table_image": 62.16216216216216,
+      "text_only": 62.16216216216216,
+      "heatmap": 72.97297297297297,
+      "bar_chart": 70.27027027027027,
+      "scatter_plot": 56.75675675675676
+     },
+     "range": 16.21621621621621,
+     "best": "heatmap",
+     "worst": "scatter_plot"
+    },
+    "comparison": {
+     "n_q": 224,
+     "per_format": {
+      "table_image": 84.82142857142857,
+      "text_only": 85.26785714285714,
+      "heatmap": 86.60714285714286,
+      "bar_chart": 91.51785714285714,
+      "scatter_plot": 75.44642857142857
+     },
+     "range": 16.07142857142857,
+     "best": "bar_chart",
+     "worst": "scatter_plot"
+    },
+    "correlation": {
+     "n_q": 48,
+     "per_format": {
+      "table_image": 41.666666666666664,
+      "text_only": 45.833333333333336,
+      "heatmap": 58.333333333333336,
+      "bar_chart": 45.833333333333336,
+      "scatter_plot": 56.25
+     },
+     "range": 16.66666666666667,
+     "best": "heatmap",
+     "worst": "table_image"
+    },
+    "filtering": {
+     "n_q": 36,
+     "per_format": {
+      "table_image": 44.44444444444444,
+      "text_only": 44.44444444444444,
+      "heatmap": 61.111111111111114,
+      "bar_chart": 58.333333333333336,
+      "scatter_plot": 33.333333333333336
+     },
+     "range": 27.77777777777778,
+     "best": "heatmap",
+     "worst": "scatter_plot"
+    },
+    "outlier_detection": {
+     "n_q": 114,
+     "per_format": {
+      "table_image": 30.70175438596491,
+      "text_only": 28.07017543859649,
+      "heatmap": 25.43859649122807,
+      "bar_chart": 34.21052631578947,
+      "scatter_plot": 24.56140350877193
+     },
+     "range": 9.649122807017541,
+     "best": "bar_chart",
+     "worst": "scatter_plot"
+    },
+    "ranking": {
+     "n_q": 60,
+     "per_format": {
+      "table_image": 53.333333333333336,
+      "text_only": 45.0,
+      "heatmap": 55.0,
+      "bar_chart": 65.0,
+      "scatter_plot": 63.333333333333336
+     },
+     "range": 20.0,
+     "best": "bar_chart",
+     "worst": "text_only"
+    },
+    "trend_analysis": {
+     "n_q": 35,
+     "per_format": {
+      "table_image": 100.0,
+      "text_only": 100.0,
+      "heatmap": 100.0,
+      "bar_chart": 100.0,
+      "scatter_plot": 100.0
+     },
+     "range": 0.0,
+     "best": "table_image",
+     "worst": "table_image"
+    },
+    "value_extraction": {
+     "n_q": 81,
+     "per_format": {
+      "table_image": 86.41975308641975,
+      "text_only": 77.77777777777777,
+      "heatmap": 50.617283950617285,
+      "bar_chart": 48.148148148148145,
+      "scatter_plot": 64.19753086419753
+     },
+     "range": 38.2716049382716,
+     "best": "table_image",
+     "worst": "bar_chart"
+    }
+   },
+   "Qwen2.5-VL-32B": {
+    "aggregation": {
+     "n_q": 37,
+     "per_format": {
+      "table_image": 91.89189189189189,
+      "text_only": 89.1891891891892,
+      "heatmap": 94.5945945945946,
+      "bar_chart": 62.16216216216216,
+      "scatter_plot": 40.54054054054054
+     },
+     "range": 54.054054054054056,
+     "best": "heatmap",
+     "worst": "scatter_plot"
+    },
+    "comparison": {
+     "n_q": 224,
+     "per_format": {
+      "table_image": 82.58928571428571,
+      "text_only": 82.14285714285714,
+      "heatmap": 86.60714285714286,
+      "bar_chart": 83.92857142857143,
+      "scatter_plot": 69.64285714285714
+     },
+     "range": 16.964285714285722,
+     "best": "heatmap",
+     "worst": "scatter_plot"
+    },
+    "correlation": {
+     "n_q": 48,
+     "per_format": {
+      "table_image": 4.166666666666667,
+      "text_only": 8.333333333333334,
+      "heatmap": 43.75,
+      "bar_chart": 47.916666666666664,
+      "scatter_plot": 79.16666666666667
+     },
+     "range": 75.0,
+     "best": "scatter_plot",
+     "worst": "table_image"
+    },
+    "filtering": {
+     "n_q": 36,
+     "per_format": {
+      "table_image": 83.33333333333333,
+      "text_only": 66.66666666666667,
+      "heatmap": 88.88888888888889,
+      "bar_chart": 61.111111111111114,
+      "scatter_plot": 27.77777777777778
+     },
+     "range": 61.11111111111111,
+     "best": "heatmap",
+     "worst": "scatter_plot"
+    },
+    "outlier_detection": {
+     "n_q": 114,
+     "per_format": {
+      "table_image": 26.31578947368421,
+      "text_only": 31.57894736842105,
+      "heatmap": 31.57894736842105,
+      "bar_chart": 50.0,
+      "scatter_plot": 35.08771929824562
+     },
+     "range": 23.68421052631579,
+     "best": "bar_chart",
+     "worst": "table_image"
+    },
+    "ranking": {
+     "n_q": 60,
+     "per_format": {
+      "table_image": 51.666666666666664,
+      "text_only": 51.666666666666664,
+      "heatmap": 45.0,
+      "bar_chart": 60.0,
+      "scatter_plot": 68.33333333333333
+     },
+     "range": 23.33333333333333,
+     "best": "scatter_plot",
+     "worst": "heatmap"
+    },
+    "trend_analysis": {
+     "n_q": 35,
+     "per_format": {
+      "table_image": 100.0,
+      "text_only": 100.0,
+      "heatmap": 100.0,
+      "bar_chart": 100.0,
+      "scatter_plot": 100.0
+     },
+     "range": 0.0,
+     "best": "table_image",
+     "worst": "table_image"
+    },
+    "value_extraction": {
+     "n_q": 81,
+     "per_format": {
+      "table_image": 91.35802469135803,
+      "text_only": 80.24691358024691,
+      "heatmap": 53.08641975308642,
+      "bar_chart": 50.617283950617285,
+      "scatter_plot": 62.96296296296296
+     },
+     "range": 40.74074074074074,
+     "best": "table_image",
+     "worst": "bar_chart"
+    }
+   },
+   "Qwen3-VL-8B": {
+    "aggregation": {
+     "n_q": 37,
+     "per_format": {
+      "table_image": 83.78378378378379,
+      "text_only": 81.08108108108108,
+      "heatmap": 89.1891891891892,
+      "bar_chart": 97.29729729729729,
+      "scatter_plot": 56.75675675675676
+     },
+     "range": 40.54054054054053,
+     "best": "bar_chart",
+     "worst": "scatter_plot"
+    },
+    "comparison": {
+     "n_q": 224,
+     "per_format": {
+      "table_image": 85.71428571428571,
+      "text_only": 85.26785714285714,
+      "heatmap": 86.16071428571429,
+      "bar_chart": 85.26785714285714,
+      "scatter_plot": 46.42857142857143
+     },
+     "range": 39.73214285714286,
+     "best": "heatmap",
+     "worst": "scatter_plot"
+    },
+    "correlation": {
+     "n_q": 48,
+     "per_format": {
+      "table_image": 64.58333333333333,
+      "text_only": 58.333333333333336,
+      "heatmap": 50.0,
+      "bar_chart": 62.5,
+      "scatter_plot": 79.16666666666667
+     },
+     "range": 29.16666666666667,
+     "best": "scatter_plot",
+     "worst": "heatmap"
+    },
+    "filtering": {
+     "n_q": 36,
+     "per_format": {
+      "table_image": 77.77777777777777,
+      "text_only": 80.55555555555556,
+      "heatmap": 66.66666666666667,
+      "bar_chart": 52.77777777777778,
+      "scatter_plot": 63.888888888888886
+     },
+     "range": 27.77777777777778,
+     "best": "text_only",
+     "worst": "bar_chart"
+    },
+    "outlier_detection": {
+     "n_q": 114,
+     "per_format": {
+      "table_image": 42.98245614035088,
+      "text_only": 27.19298245614035,
+      "heatmap": 24.56140350877193,
+      "bar_chart": 40.35087719298246,
+      "scatter_plot": 22.80701754385965
+     },
+     "range": 20.175438596491226,
+     "best": "table_image",
+     "worst": "scatter_plot"
+    },
+    "ranking": {
+     "n_q": 60,
+     "per_format": {
+      "table_image": 61.666666666666664,
+      "text_only": 53.333333333333336,
+      "heatmap": 45.0,
+      "bar_chart": 63.333333333333336,
+      "scatter_plot": 51.666666666666664
+     },
+     "range": 18.333333333333336,
+     "best": "bar_chart",
+     "worst": "heatmap"
+    },
+    "trend_analysis": {
+     "n_q": 35,
+     "per_format": {
+      "table_image": 100.0,
+      "text_only": 100.0,
+      "heatmap": 100.0,
+      "bar_chart": 100.0,
+      "scatter_plot": 100.0
+     },
+     "range": 0.0,
+     "best": "table_image",
+     "worst": "table_image"
+    },
+    "value_extraction": {
+     "n_q": 81,
+     "per_format": {
+      "table_image": 91.35802469135803,
+      "text_only": 82.71604938271605,
+      "heatmap": 43.20987654320987,
+      "bar_chart": 35.80246913580247,
+      "scatter_plot": 51.851851851851855
+     },
+     "range": 55.55555555555556,
+     "best": "table_image",
+     "worst": "bar_chart"
+    }
+   }
+  },
+  "subset": {
+   "n_q": 185,
+   "n_obj": 68,
+   "tasks": {
+    "correlation": {
+     "n_q": 47,
+     "n_obj": 24,
+     "share": 25.405405405405407
+    },
+    "outlier_detection": {
+     "n_q": 78,
+     "n_obj": 60,
+     "share": 42.16216216216216
+    },
+    "ranking": {
+     "n_q": 60,
+     "n_obj": 16,
+     "share": 32.432432432432435
+    }
+   },
+   "value_extraction_share": 0.0,
+   "value_extraction_row0": 0,
+   "answer_numeric_share": 0.0
+  }
+ },
+ "graph": {
+  "all_pairs": {
+   "n_q": 508,
+   "n_obj": 36,
+   "tasks": {
+    "bipartite_check": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "centrality": {
+     "n_q": 36,
+     "n_obj": 36,
+     "share": 7.086614173228346
+    },
+    "clustering": {
+     "n_q": 36,
+     "n_obj": 36,
+     "share": 7.086614173228346
+    },
+    "community": {
+     "n_q": 92,
+     "n_obj": 36,
+     "share": 18.11023622047244
+    },
+    "counterfactual": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "cycle_detection": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "degree_query": {
+     "n_q": 208,
+     "n_obj": 36,
+     "share": 40.94488188976378
+    },
+    "diameter": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "edge_count": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "shortest_path": {
+     "n_q": 36,
+     "n_obj": 36,
+     "share": 7.086614173228346
+    }
+   }
+  },
+  "per_task_accuracy": {
+   "Qwen2.5-VL-7B": {
+    "bipartite_check": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 60.0,
+      "circular_layout": 60.0,
+      "adjacency_matrix": 80.0,
+      "text_only": 70.0
+     },
+     "range": 20.0,
+     "best": "adjacency_matrix",
+     "worst": "node_link"
+    },
+    "centrality": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 27.77777777777778,
+      "circular_layout": 19.444444444444443,
+      "adjacency_matrix": 16.666666666666668,
+      "text_only": 16.666666666666668
+     },
+     "range": 11.11111111111111,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    },
+    "clustering": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 0.0,
+      "circular_layout": 0.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 0.0
+     },
+     "range": 0.0,
+     "best": "node_link",
+     "worst": "node_link"
+    },
+    "community": {
+     "n_q": 92,
+     "per_format": {
+      "node_link": 42.391304347826086,
+      "circular_layout": 34.78260869565217,
+      "adjacency_matrix": 36.95652173913044,
+      "text_only": 38.04347826086956
+     },
+     "range": 7.608695652173914,
+     "best": "node_link",
+     "worst": "circular_layout"
+    },
+    "counterfactual": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 10.0,
+      "circular_layout": 10.0,
+      "adjacency_matrix": 10.0,
+      "text_only": 30.0
+     },
+     "range": 20.0,
+     "best": "text_only",
+     "worst": "node_link"
+    },
+    "cycle_detection": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 90.0,
+      "circular_layout": 90.0,
+      "adjacency_matrix": 65.0,
+      "text_only": 40.0
+     },
+     "range": 50.0,
+     "best": "node_link",
+     "worst": "text_only"
+    },
+    "degree_query": {
+     "n_q": 208,
+     "per_format": {
+      "node_link": 15.865384615384615,
+      "circular_layout": 9.615384615384615,
+      "adjacency_matrix": 9.134615384615385,
+      "text_only": 16.826923076923077
+     },
+     "range": 7.692307692307692,
+     "best": "text_only",
+     "worst": "adjacency_matrix"
+    },
+    "diameter": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 0.0,
+      "circular_layout": 0.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 0.0
+     },
+     "range": 0.0,
+     "best": "node_link",
+     "worst": "node_link"
+    },
+    "edge_count": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 0.0,
+      "circular_layout": 0.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 5.0
+     },
+     "range": 5.0,
+     "best": "text_only",
+     "worst": "node_link"
+    },
+    "shortest_path": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 5.555555555555555,
+      "circular_layout": 8.333333333333334,
+      "adjacency_matrix": 0.0,
+      "text_only": 2.7777777777777777
+     },
+     "range": 8.333333333333334,
+     "best": "circular_layout",
+     "worst": "adjacency_matrix"
+    }
+   },
+   "Qwen2.5-VL-32B": {
+    "bipartite_check": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 65.0,
+      "circular_layout": 60.0,
+      "adjacency_matrix": 65.0,
+      "text_only": 75.0
+     },
+     "range": 15.0,
+     "best": "text_only",
+     "worst": "circular_layout"
+    },
+    "centrality": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 44.44444444444444,
+      "circular_layout": 22.22222222222222,
+      "adjacency_matrix": 11.11111111111111,
+      "text_only": 19.444444444444443
+     },
+     "range": 33.33333333333333,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    },
+    "clustering": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 0.0,
+      "circular_layout": 0.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 2.7777777777777777
+     },
+     "range": 2.7777777777777777,
+     "best": "text_only",
+     "worst": "node_link"
+    },
+    "community": {
+     "n_q": 92,
+     "per_format": {
+      "node_link": 79.34782608695652,
+      "circular_layout": 73.91304347826087,
+      "adjacency_matrix": 48.91304347826087,
+      "text_only": 72.82608695652173
+     },
+     "range": 30.43478260869565,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    },
+    "counterfactual": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 35.0,
+      "circular_layout": 80.0,
+      "adjacency_matrix": 20.0,
+      "text_only": 85.0
+     },
+     "range": 65.0,
+     "best": "text_only",
+     "worst": "adjacency_matrix"
+    },
+    "cycle_detection": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 90.0,
+      "circular_layout": 85.0,
+      "adjacency_matrix": 90.0,
+      "text_only": 90.0
+     },
+     "range": 5.0,
+     "best": "node_link",
+     "worst": "circular_layout"
+    },
+    "degree_query": {
+     "n_q": 208,
+     "per_format": {
+      "node_link": 16.346153846153847,
+      "circular_layout": 10.096153846153847,
+      "adjacency_matrix": 7.6923076923076925,
+      "text_only": 19.23076923076923
+     },
+     "range": 11.538461538461537,
+     "best": "text_only",
+     "worst": "adjacency_matrix"
+    },
+    "diameter": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 5.0,
+      "circular_layout": 0.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 20.0
+     },
+     "range": 20.0,
+     "best": "text_only",
+     "worst": "circular_layout"
+    },
+    "edge_count": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 0.0,
+      "circular_layout": 5.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 0.0
+     },
+     "range": 5.0,
+     "best": "circular_layout",
+     "worst": "node_link"
+    },
+    "shortest_path": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 30.555555555555557,
+      "circular_layout": 36.111111111111114,
+      "adjacency_matrix": 38.888888888888886,
+      "text_only": 38.888888888888886
+     },
+     "range": 8.333333333333329,
+     "best": "adjacency_matrix",
+     "worst": "node_link"
+    }
+   },
+   "Qwen3-VL-8B": {
+    "bipartite_check": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 45.0,
+      "circular_layout": 70.0,
+      "adjacency_matrix": 40.0,
+      "text_only": 40.0
+     },
+     "range": 30.0,
+     "best": "circular_layout",
+     "worst": "adjacency_matrix"
+    },
+    "centrality": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 30.555555555555557,
+      "circular_layout": 13.88888888888889,
+      "adjacency_matrix": 2.7777777777777777,
+      "text_only": 5.555555555555555
+     },
+     "range": 27.77777777777778,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    },
+    "clustering": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 5.555555555555555,
+      "circular_layout": 0.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 2.7777777777777777
+     },
+     "range": 5.555555555555555,
+     "best": "node_link",
+     "worst": "circular_layout"
+    },
+    "community": {
+     "n_q": 92,
+     "per_format": {
+      "node_link": 79.34782608695652,
+      "circular_layout": 83.69565217391305,
+      "adjacency_matrix": 47.82608695652174,
+      "text_only": 53.26086956521739
+     },
+     "range": 35.869565217391305,
+     "best": "circular_layout",
+     "worst": "adjacency_matrix"
+    },
+    "counterfactual": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 10.0,
+      "circular_layout": 10.0,
+      "adjacency_matrix": 10.0,
+      "text_only": 10.0
+     },
+     "range": 0.0,
+     "best": "node_link",
+     "worst": "node_link"
+    },
+    "cycle_detection": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 90.0,
+      "circular_layout": 90.0,
+      "adjacency_matrix": 80.0,
+      "text_only": 85.0
+     },
+     "range": 10.0,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    },
+    "degree_query": {
+     "n_q": 208,
+     "per_format": {
+      "node_link": 23.557692307692307,
+      "circular_layout": 12.5,
+      "adjacency_matrix": 8.173076923076923,
+      "text_only": 21.634615384615383
+     },
+     "range": 15.384615384615383,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    },
+    "diameter": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 0.0,
+      "circular_layout": 0.0,
+      "adjacency_matrix": 0.0,
+      "text_only": 0.0
+     },
+     "range": 0.0,
+     "best": "node_link",
+     "worst": "node_link"
+    },
+    "edge_count": {
+     "n_q": 20,
+     "per_format": {
+      "node_link": 20.0,
+      "circular_layout": 15.0,
+      "adjacency_matrix": 10.0,
+      "text_only": 0.0
+     },
+     "range": 20.0,
+     "best": "node_link",
+     "worst": "text_only"
+    },
+    "shortest_path": {
+     "n_q": 36,
+     "per_format": {
+      "node_link": 47.22222222222222,
+      "circular_layout": 27.77777777777778,
+      "adjacency_matrix": 2.7777777777777777,
+      "text_only": 11.11111111111111
+     },
+     "range": 44.44444444444444,
+     "best": "node_link",
+     "worst": "adjacency_matrix"
+    }
+   }
+  },
+  "subset": {
+   "n_q": 508,
+   "n_obj": 36,
+   "tasks": {
+    "bipartite_check": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "centrality": {
+     "n_q": 36,
+     "n_obj": 36,
+     "share": 7.086614173228346
+    },
+    "clustering": {
+     "n_q": 36,
+     "n_obj": 36,
+     "share": 7.086614173228346
+    },
+    "community": {
+     "n_q": 92,
+     "n_obj": 36,
+     "share": 18.11023622047244
+    },
+    "counterfactual": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "cycle_detection": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "degree_query": {
+     "n_q": 208,
+     "n_obj": 36,
+     "share": 40.94488188976378
+    },
+    "diameter": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "edge_count": {
+     "n_q": 20,
+     "n_obj": 20,
+     "share": 3.937007874015748
+    },
+    "shortest_path": {
+     "n_q": 36,
+     "n_obj": 36,
+     "share": 7.086614173228346
+    }
+   }
+  }
+ }
+}

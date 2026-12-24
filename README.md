@@ -307,6 +307,12 @@ with / without the column means). The v1 renderers are byte-identical
   default-suite gap decomposition per modality (`sens_certified.json`,
   `sens_certified_addendum.json`). `sens_tables.py` formats the tables. All of these need the
   rebuilt ETT items and share `sens_common.py`. They were added after results were seen.
+- Further post hoc checks of the same gap: `sens_allmodels.py` gives it under both scorers for
+  all ten expressive-suite models, with the range permutation test (`sens_allmodels.json`);
+  `sens_oldset.py` recomputes it on the 186 questions that the scatter-plot rule as first written
+  (`sens_oldrule_tabular.py`) marks answerable in every format (`sens_oldset.json`); and
+  `sens_composition.py` tabulates the task composition of the question sets with per-task
+  accuracy by format (`sens_composition.json`). `sens_tables.py` formats these as well.
 - Precomputation experiment with `\boxed{}` answers unwrapped:
   `scripts/analysis/r4_unboxed_summary.py` recomputes the summary quantities with the wrapper
   removed for one model, two models or all models, and `r4_unboxed_null.py` repeats the

@@ -3,9 +3,9 @@
 
     python scripts/analysis/sens_tables.py
 
-Reads sens_grid.json, sens_between.json, sens_tolerance.json and review_acl_r3_stats.json
-(s2_decomposition) and writes four fragments to acl2027/tables/: tab_sens_grid,
-tab_sens_between, tab_sens_tolerance, tab_decomp_modality. Aggregates only.
+Reads the sens_*.json files beside this script and writes seven fragments to acl2027/tables/:
+tab_sens_grid, tab_sens_between, tab_sens_tolerance, tab_decomp_modality, tab_sens_all,
+tab_sens_old, tab_sens_comp. Aggregates only.
 """
 from __future__ import annotations
 
@@ -121,11 +121,91 @@ def decomp(tab_dir):
                  + "\n".join(out) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
+def holm(ps):
+    """Holm step-down adjusted p-values, in the input order."""
+    order = sorted(range(len(ps)), key=lambda i: ps[i])
+    adj, run = [0.0] * len(ps), 0.0
+    for rank, i in enumerate(order):
+        run = max(run, min(1.0, (len(ps) - rank) * ps[i]))
+        adj[i] = run
+    return adj
+
+
+def short(m):
+    return m.replace(" (6 tiles)", "").replace(" (AWQ)", "")
+
+
+def allmodels(tab_dir):
+    d = J("sens_allmodels.json")["models"]
+    ms = list(d)
+    hp = {sc: dict(zip(ms, holm([d[m][f"{sc}|all5"]["perm_p"] for m in ms])))
+          for sc in ("norm", "strict")}
+    out = []
+    for m in ms:
+        cells = []
+        for sc in ("norm", "strict"):
+            r = d[m][f"{sc}|all5"]
+            cells.append(f"{ci(r['naive'], r['naive_ci'])} & {ci(r['crossfit'], r['crossfit_ci'])}"
+                         f" & {pval(r['perm_p'])} & {pval(hp[sc][m])}")
+        out.append(f"{short(m)} & {d[m]['norm|all5']['n_q']} & " + " & ".join(cells) + " \\\\")
+        if m == FULL[-1]:
+            out.append("\\addlinespace")
+    with open(os.path.join(tab_dir, "tab_sens_all.tex"), "w", encoding="utf-8") as fh:
+        fh.write(HEAD + "\\begin{tabular}{lrcccccccc}\n\\toprule\n"
+                 " & & \\multicolumn{4}{c}{Normalised exact match} & "
+                 "\\multicolumn{4}{c}{Strict exact match} \\\\\n"
+                 "\\cmidrule(lr){3-6}\\cmidrule(lr){7-10}\n"
+                 "Model & $n$ & naive & cross-fitted & $p$ & $p_{\\text{Holm}}$ & naive & "
+                 "cross-fitted & $p$ & $p_{\\text{Holm}}$ \\\\\n\\midrule\n" + "\n".join(out)
+                 + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def oldset(tab_dir):
+    d = J("sens_oldset.json")["models"]
+    out = []
+    for m in FULL:
+        for scat in ("all5", "no_scatter"):
+            a, b = d[m][f"norm|{scat}"], d[m][f"strict|{scat}"]
+            out.append(f"{m} & {'yes' if scat == 'all5' else 'no'} & "
+                       f"{ci(a['naive'], a['naive_ci'])} & {ci(a['crossfit'], a['crossfit_ci'])}"
+                       f" & {pval(a['perm_p'])} & {ci(b['naive'], b['naive_ci'])} & "
+                       f"{ci(b['crossfit'], b['crossfit_ci'])} & {pval(b['perm_p'])} \\\\")
+    with open(os.path.join(tab_dir, "tab_sens_old.tex"), "w", encoding="utf-8") as fh:
+        fh.write(HEAD + "\\begin{tabular}{llcccccc}\n\\toprule\n"
+                 " & & \\multicolumn{3}{c}{Normalised exact match} & "
+                 "\\multicolumn{3}{c}{Strict exact match} \\\\\n"
+                 "\\cmidrule(lr){3-5}\\cmidrule(lr){6-8}\n"
+                 "Model & Scatter & naive & cross-fitted & $p$ & naive & cross-fitted & $p$ "
+                 "\\\\\n\\midrule\n" + "\n".join(out) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def composition(tab_dir):
+    d = J("sens_composition.json")["tabular"]
+    fm = ["table_image", "text_only", "heatmap", "bar_chart", "scatter_plot"]
+    out = []
+    for t, r in d["all_pairs"]["tasks"].items():
+        sub = d["subset"]["tasks"].get(t, {"n_q": 0})["n_q"]
+        cells = []
+        for m in FULL:
+            pf = d["per_task_accuracy"][m][t]["per_format"]
+            cells.append(f"{num(max(pf[f] for f in fm[:4]))} / {num(min(pf[f] for f in fm[:4]))}"
+                         f" / {num(pf['scatter_plot'])}")
+        name = t.replace("_", " ")
+        out.append(f"{name} & {r['n_q']} & {sub} & " + " & ".join(cells) + " \\\\")
+    with open(os.path.join(tab_dir, "tab_sens_comp.tex"), "w", encoding="utf-8") as fh:
+        fh.write(HEAD + "\\begin{tabular}{lrrccc}\n\\toprule\n"
+                 "Task & $n$ & $n$ (subset) & " + " & ".join(FULL) + " \\\\\n\\midrule\n"
+                 + "\n".join(out) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
 def write_tex(tab_dir):
     grid(tab_dir)
     between(tab_dir)
     tolerance(tab_dir)
     decomp(tab_dir)
+    allmodels(tab_dir)
+    oldset(tab_dir)
+    composition(tab_dir)
 
 
 if __name__ == "__main__":

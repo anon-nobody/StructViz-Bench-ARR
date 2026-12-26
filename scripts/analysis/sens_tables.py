@@ -3,9 +3,9 @@
 
     python scripts/analysis/sens_tables.py
 
-Reads the sens_*.json files beside this script and writes seven fragments to acl2027/tables/:
+Reads the sens_*.json files beside this script and writes eight fragments to acl2027/tables/:
 tab_sens_grid, tab_sens_between, tab_sens_tolerance, tab_decomp_modality, tab_sens_all,
-tab_sens_old, tab_sens_comp. Aggregates only.
+tab_sens_old, tab_sens_comp, tab_sens_task. Aggregates only.
 """
 from __future__ import annotations
 
@@ -198,6 +198,38 @@ def composition(tab_dir):
                  + "\n".join(out) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
+def task(tab_dir):
+    """Per-task tabular gaps (normalised scorer) with and without the scatter plot."""
+    d = J("sens_task.json")
+    k, m_ = d["K_per_task"], d["M_reduced_sets"]
+    tasks = sorted({key.split("|")[2] for key in k["all5"]["tests"]})
+    out = []
+    for t in tasks:
+        cells = []
+        for m in FULL:
+            a, b = k["all5"]["tests"][f"{m}|norm|{t}"], k["no_scatter"]["tests"][f"{m}|norm|{t}"]
+            cells.append(f"{num(a['naive'])} & {pval(a['holm_family'])} & {num(b['naive'])} & "
+                         f"{pval(b['holm_family'])}")
+        n = k["all5"]["tests"][f"{FULL[0]}|norm|{t}"]["n_q"]
+        out.append(f"{t.replace('_', ' ')} & {n} & " + " & ".join(cells) + " \\\\")
+    out.append("\\addlinespace")
+    for name, lab in (("no_lookup", "all but lookups"),
+                      ("no_lookup_no_correlation", "all but lookups, correlation")):
+        cells = []
+        for m in FULL:
+            a, b = m_[f"{name}|{m}|norm|all5"], m_[f"{name}|{m}|norm|no_scatter"]
+            cells.append(f"{num(a['naive'])} & {pval(a['perm_p'])} & {num(b['naive'])} & "
+                         f"{pval(b['perm_p'])}")
+        out.append(f"{lab} & {m_[f'{name}|{FULL[0]}|norm|all5']['n_q']} & " + " & ".join(cells)
+                   + " \\\\")
+    with open(os.path.join(tab_dir, "tab_sens_task.tex"), "w", encoding="utf-8") as fh:
+        fh.write(HEAD + "\\begin{tabular}{lrcccccccccccc}\n\\toprule\n & & "
+                 + " & ".join(f"\\multicolumn{{4}}{{c}}{{{m}}}" for m in FULL) + " \\\\\n"
+                 "\\cmidrule(lr){3-6}\\cmidrule(lr){7-10}\\cmidrule(lr){11-14}\n"
+                 "Task & $n$" + " & five & $p$ & four & $p$" * 3 + " \\\\\n\\midrule\n"
+                 + "\n".join(out) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
 def write_tex(tab_dir):
     grid(tab_dir)
     between(tab_dir)
@@ -206,6 +238,7 @@ def write_tex(tab_dir):
     allmodels(tab_dir)
     oldset(tab_dir)
     composition(tab_dir)
+    task(tab_dir)
 
 
 if __name__ == "__main__":

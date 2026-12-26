@@ -313,6 +313,12 @@ with / without the column means). The v1 renderers are byte-identical
   (`sens_oldrule_tabular.py`) marks answerable in every format (`sens_oldset.json`); and
   `sens_composition.py` tabulates the task composition of the question sets with per-task
   accuracy by format (`sens_composition.json`). `sens_tables.py` formats these as well.
+- Where the tabular gap sits (split chosen after outputs were read): `sens_task.py` gives the
+  gap per task for the three models run on all pairs, with and without the scatter plot; counts
+  the value lookups that ask for a text cell and the bare-number responses per format; rescores
+  the correlation questions with increasing/decreasing read as positive/negative; and recomputes
+  the gap without the lookups, the correlation questions, and the scatter plot
+  (`sens_task.json`). `sens_tables.py` formats the per-task table.
 - Precomputation experiment with `\boxed{}` answers unwrapped:
   `scripts/analysis/r4_unboxed_summary.py` recomputes the summary quantities with the wrapper
   removed for one model, two models or all models, and `r4_unboxed_null.py` repeats the

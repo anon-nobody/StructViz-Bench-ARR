@@ -141,7 +141,7 @@ def regen_qual():
         for f in fm:
             p, ok = v2.get((qid, f), ("--", 0))
             cells.append(("\\textbf{%s}" if ok == 1 else "%s") % qe.esc(p[:14]))
-        out.append("Qwen2.5-VL-7B, corrected suite & " + " & ".join(cells) + " \\\\ \\midrule")
+        out.append("Qwen2.5-VL-7B, expressive suite & " + " & ".join(cells) + " \\\\ \\midrule")
     tex = ["% per-format predictions for three example items; bold = exact match with the key",
            "\\begin{tabular}{l" + "c" * 5 + "}", "\\toprule"] + out[:-1] + [
         out[-1].replace(" \\midrule", ""), "\\bottomrule", "\\end{tabular}"]
@@ -609,8 +609,8 @@ def inline_tables(R, C):
     """Canonical replacements for the three tables typed inline in appendix_acl.tex
     (tab:prompt, tab:answerable, tab:ensemble), same layout, into REGEN."""
     pr = R["prompt"]
-    labs = (("GPT-4o", "GPT-4o"), ("Gemini Flash", "Gemini-2.0-Flash"),
-            ("Qwen2.5-VL-7B", "Qwen2.5-VL-7B"), ("Claude Sonnet", "Claude Sonnet 4"))
+    labs = (("GPT-4o", "GPT-4o"), ("Gemini-2.0-Flash", "Gemini-2.0-Flash"),
+            ("Qwen2.5-VL-7B", "Qwen2.5-VL-7B"), ("Claude Sonnet 4", "Claude Sonnet 4"))
     L = [r"\begin{table*}[h]\centering\small",
          r"\caption{Prompt-style ablation on a stratified \num{500}-question subsample",
          r"(\num{%s} rendered instances per cell). Each entry is overall exact match (\%%) with the"
@@ -680,9 +680,9 @@ def inline_tables(R, C):
          r"correct-if-any-format-correct. The vote beats random but not the fixed format.}",
          r"\label{tab:ensemble}", r"\begin{tabular}{lccccc}", r"\toprule",
          r"Model & random & fixed (mod) & ensemble & $\Delta$ vs.\ fixed & oracle \\", r"\midrule"]
-    for lab, m in (("GPT-4o", "GPT-4o"), ("Gemini Flash", "Gemini-2.0-Flash"),
-                   ("Gemini-2.5", "Gemini-2.5-Flash"), ("Qwen2.5-VL-7B", "Qwen2.5-VL-7B"),
-                   ("Claude Sonnet", "Claude Sonnet 4"), ("Qwen2.5-VL-32B", "Qwen2.5-VL-32B"),
+    for lab, m in (("GPT-4o", "GPT-4o"), ("Gemini-2.0-Flash", "Gemini-2.0-Flash"),
+                   ("Gemini-2.5-Flash", "Gemini-2.5-Flash"), ("Qwen2.5-VL-7B", "Qwen2.5-VL-7B"),
+                   ("Claude Sonnet 4", "Claude Sonnet 4"), ("Qwen2.5-VL-32B", "Qwen2.5-VL-32B"),
                    ("InternVL2.5-8B", "InternVL2.5-8B")):
         v = en[m]
         L.append(f"{lab:14s}& {v['random']:.1f} & {v['fixed']:.1f} & {v['ensemble']:.1f} & "
@@ -730,8 +730,8 @@ def f1_fragment(R):
     """tables/tab_f1.tex: the per-format token-F1 table of sec_appendix.tex (app:f1), same
     layout, every model (Claude included) from its *_extracted.jsonl file (rc.MODELS7)."""
     f1 = R["f1"]
-    labs = (("GPT-4o", "GPT-4o"), ("Gemini Flash", "Gemini-2.0-Flash"),
-            ("Qwen2.5-VL-7B", "Qwen2.5-VL-7B"), ("Claude Sonnet", "Claude Sonnet 4"))
+    labs = (("GPT-4o", "GPT-4o"), ("Gemini-2.0-Flash", "Gemini-2.0-Flash"),
+            ("Qwen2.5-VL-7B", "Qwen2.5-VL-7B"), ("Claude Sonnet 4", "Claude Sonnet 4"))
     blocks = (("tabular", "Tabular", ["bar_chart", "heatmap", "scatter_plot", "table_image",
                                       "text_only"]),
               ("timeseries", "Time series", ["gaf", "heatmap", "line_plot", "recurrence_plot",

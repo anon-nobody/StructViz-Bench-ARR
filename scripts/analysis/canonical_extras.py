@@ -274,9 +274,9 @@ def tex_perviz(res):
 
 def tex_selector(res):
     S = res["selector"]["canonical"]
-    names = {"GPT-4o": "GPT-4o", "Gemini-2.0-Flash": "Gemini Flash",
-             "Gemini-2.5-Flash": "Gemini-2.5", "Qwen2.5-VL-7B": "Qwen2.5-VL-7B",
-             "Claude Sonnet 4": "Claude Sonnet", "Qwen2.5-VL-32B": "Qwen2.5-VL-32B",
+    names = {"GPT-4o": "GPT-4o", "Gemini-2.0-Flash": "Gemini-2.0-Flash",
+             "Gemini-2.5-Flash": "Gemini-2.5-Flash", "Qwen2.5-VL-7B": "Qwen2.5-VL-7B",
+             "Claude Sonnet 4": "Claude Sonnet 4", "Qwen2.5-VL-32B": "Qwen2.5-VL-32B",
              "InternVL2.5-8B": "InternVL2.5-8B"}
     any_m = next(iter(S.values()))
     L = ["% Canonical exact match; same layout as Table selector in tab_selector_lora.tex plus a",

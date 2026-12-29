@@ -63,18 +63,18 @@ StructViz-Bench is a unified benchmark for systematically evaluating how visuali
 ### Overall Leaderboard
 | Model | Overall EM (%) | Tabular (%) | Time Series (%) | Graph (%) |
 |---|---|---|---|---|
-| Gemini Flash | 36.2 | 42.4 | 27.2 | 39.3 |
+| Gemini-2.0-Flash | 36.2 | 42.4 | 27.2 | 39.3 |
 | GPT-4o | 34.4 | 41.4 | 21.8 | 43.6 |
 | Qwen2.5-VL-7B | 32.4 | 37.7 | 24.3 | 35.3 |
-| Claude Sonnet | 26.8 | 30.2 | 17.5 | 39.7 |
+| Claude Sonnet 4 | 26.8 | 30.2 | 17.5 | 39.7 |
 
 ### Visualization Sensitivity Gaps
 | Model | Tabular Gap (pp) | Time Series Gap (pp) | Graph Gap (pp) |
 |---|---|---|---|
-| Gemini Flash | 40.5 | 19.2 | 21.7 |
+| Gemini-2.0-Flash | 40.5 | 19.2 | 21.7 |
 | GPT-4o | 36.7 | 25.7 | 23.0 |
 | Qwen2.5-VL-7B | 37.1 | 13.6 | 14.8 |
-| Claude Sonnet | 28.4 | 12.0 | 14.7 |
+| Claude Sonnet 4 | 28.4 | 12.0 | 14.7 |
 
 
 ### Extension Experiments
@@ -107,7 +107,7 @@ StructViz-Bench
 
 - **Total items:** 3,795
 - **Rendered instances per model:** 18,315
-- **Models in the paper:** 7 (GPT-4o, Gemini Flash, Gemini-2.5, Claude Sonnet, Qwen2.5-VL-7B/32B, InternVL2.5-8B); an eighth run (`results/full_llava.jsonl`, LLaVA-OneVision) is released but not used in the paper because it is degenerate: exact match is identical across all formats of every modality and the per-question flip rate is 0%, i.e. its outputs did not depend on the image
+- **Models in the paper:** 7 (GPT-4o, Gemini-2.0-Flash, Gemini-2.5-Flash, Claude Sonnet 4, Qwen2.5-VL-7B/32B, InternVL2.5-8B); an eighth run (`results/full_llava.jsonl`, LLaVA-OneVision) is released but not used in the paper because it is degenerate: exact match is identical across all formats of every modality and the per-question flip rate is 0%, i.e. its outputs did not depend on the image
 
 ## Visualization Families
 

@@ -56,7 +56,7 @@ def main() -> None:
         for f in fm:
             p, ok = v2.get((qid, f), ("--", 0))
             cells.append(("\\textbf{%s}" if ok == 1 else "%s") % esc(p[:14]))
-        out.append("Qwen2.5-VL-7B, corrected suite & " + " & ".join(cells) + " \\\\ \\midrule")
+        out.append("Qwen2.5-VL-7B, expressive suite & " + " & ".join(cells) + " \\\\ \\midrule")
     tex = ["% per-format predictions for three example items; bold = exact match with the key",
            "\\begin{tabular}{l" + "c" * 5 + "}", "\\toprule"] + out[:-1] + [out[-1].replace(" \\midrule", ""), "\\bottomrule", "\\end{tabular}"]
     (ROOT / "paper_tables/tab_qual.tex").write_text("\n".join(tex) + "\n")

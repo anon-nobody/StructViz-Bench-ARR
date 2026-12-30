@@ -48,8 +48,8 @@ import v2_analysis as v2a  # noqa: E402
 SCORES = ("strict", "canonical")
 OUT_JSON = os.path.join(HERE, "canonical_results.json")
 TAB = os.path.join(ROOT, "paper_tables")
-SHORT = {"GPT-4o": "GPT-4o", "Gemini-2.0-Flash": "Gemini-2.0", "Qwen2.5-VL-7B": "Qwen2.5-VL-7B",
-         "Claude Sonnet 4": "Claude Son.~4", "Gemini-2.5-Flash": "Gemini-2.5",
+SHORT = {"GPT-4o": "GPT-4o", "Gemini-2.0-Flash": "Gemini-2.0-Flash", "Qwen2.5-VL-7B": "Qwen2.5-VL-7B",
+         "Claude Sonnet 4": "Claude Sonnet~4", "Gemini-2.5-Flash": "Gemini-2.5-Flash",
          "Qwen2.5-VL-32B": "Qwen2.5-VL-32B", "InternVL2.5-8B": "InternVL2.5-8B"}
 
 
